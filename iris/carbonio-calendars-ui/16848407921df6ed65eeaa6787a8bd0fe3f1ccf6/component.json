@@ -1,0 +1,13 @@
+{
+	"name": "carbonio-calendars-ui",
+	"js_entrypoint": "/static/iris/carbonio-calendars-ui/16848407921df6ed65eeaa6787a8bd0fe3f1ccf6/app.48a6ea7d1f6a603edf31.js",
+	"description": "Calendars module",
+	"version": "1.17.1",
+	"commit": "16848407921df6ed65eeaa6787a8bd0fe3f1ccf6",
+	"priority": 6,
+	"type": "carbonio",
+	"attrKey": "zimbraFeatureCalendarEnabled",
+	"icon": "CalendarModOutline",
+	"display": "Calendars",
+	"sentryDsn": ""
+}

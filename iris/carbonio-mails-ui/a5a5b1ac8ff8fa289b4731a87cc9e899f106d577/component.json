@@ -1,0 +1,13 @@
+{
+	"name": "carbonio-mails-ui",
+	"js_entrypoint": "/static/iris/carbonio-mails-ui/a5a5b1ac8ff8fa289b4731a87cc9e899f106d577/app.c5312b8438d11990c120.js",
+	"description": "Mails module",
+	"version": "1.27.0",
+	"commit": "a5a5b1ac8ff8fa289b4731a87cc9e899f106d577",
+	"priority": 5,
+	"type": "carbonio",
+	"attrKey": "zimbraFeatureMailEnabled",
+	"icon": "MailModOutline",
+	"display": "Mails",
+	"sentryDsn": ""
+}

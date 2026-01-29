@@ -1,0 +1,12 @@
+{
+    "action": {
+        "ok": "Ados",
+        "reply": "Erantzun",
+        "forward": "Birbidali",
+        "preview": "Aurrebista",
+        "edit": "Editatu",
+        "undo": "Desegin",
+        "delete": "Ezabatu",
+        "copy": "kopiatu"
+    }
+}

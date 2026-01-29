@@ -1,0 +1,13 @@
+{
+	"name": "carbonio-contacts-ui",
+	"js_entrypoint": "/static/iris/carbonio-contacts-ui/3905aae8b82e00a78db2c56e5f4ca2b35257be2d/app.d14fc66d4f244a236d2f.js",
+	"description": "Contacts module",
+	"version": "1.17.0",
+	"commit": "3905aae8b82e00a78db2c56e5f4ca2b35257be2d",
+	"priority": 7,
+	"type": "carbonio",
+	"attrKey": "zimbraFeatureContactsEnabled",
+	"icon": "ContactsModOutline",
+	"display": "Contacts",
+	"sentryDsn": ""
+}

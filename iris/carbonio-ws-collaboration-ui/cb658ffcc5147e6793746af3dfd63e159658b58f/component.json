@@ -1,0 +1,13 @@
+{
+	"name": "carbonio-ws-collaboration-ui",
+	"js_entrypoint": "/static/iris/carbonio-ws-collaboration-ui/cb658ffcc5147e6793746af3dfd63e159658b58f/app.efd5a0961c215a327d38.js",
+	"description": "Chats Module for Zextras Carbonio",
+	"version": "0.9.17",
+	"commit": "cb658ffcc5147e6793746af3dfd63e159658b58f",
+	"priority": 404,
+	"type": "carbonio",
+	"attrKey": "carbonioFeatureWscEnabled",
+	"icon": "CubeOutline",
+	"display": "Chats",
+	"sentryDsn": ""
+}

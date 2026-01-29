@@ -1,0 +1,310 @@
+{
+    "action": {
+        "preview": "Előnézet",
+        "copy": "Másolás",
+        "delete": "Törlés",
+        "edit": "Szerkesztés",
+        "forward": "Továbbítás",
+        "reply": "Válasz",
+        "forwarded": "továbbított",
+        "activateNotifications": "Értesítések aktiválása",
+        "addNewMembers": "Új tagok hozzáadása",
+        "addAttachment": "Csatolt állomány hozzáadása",
+        "addMoreAttachments": "{{counter}} melléklet hozzáadása",
+        "close": "Bezárás",
+        "create": "Létrehoz",
+        "editYourMessage": "Az üzenet szerkesztése",
+        "leave": "Távozás",
+        "muteNotifications": "Értesítések némítása",
+        "replyToSomeone": "Válasz a következőnek",
+        "replyToYourself": "Válaszolj magadnak",
+        "undo": "Visszavonás",
+        "addNewMembersTo": "Új tagok hozzáadása a következőhöz: {{roomName}}",
+        "addSingleAttachment": "{{counter}} melléklet hozzáadása",
+        "clearHistory": "Előzmények törlése",
+        "decline": "Elutasítás",
+        "declineAll": "Összes elutasítása",
+        "download": "Letöltés",
+        "editDetails": "Részletek szerkesztése",
+        "editRoom": "{{roomName}} szerkesztése",
+        "enter": "Belép",
+        "joinMeeting": "Belépés az értekezletre",
+        "newChat": "Új csevegés",
+        "removeUser": "Eltávolítás",
+        "scrollToBottom": "Görgessen az aljára",
+        "ok": "Ok",
+        "cancel": "Törlés",
+        "deleteForAll": "Törlés az összeshez",
+        "retry": "Újrapróbálás",
+        "understood": "Megértettem"
+    },
+    "conversationInfo": {
+        "email": "E-mail",
+        "name": "Név",
+        "status": "Státusz",
+        "messages": "Üzenetek",
+        "actionAccordionTitle": "Műveletek",
+        "info": "Információ",
+        "title": "Cím",
+        "topic": "Témakör"
+    },
+    "status": {
+        "offline": "Nem elérhető",
+        "online": "Online"
+    },
+    "settings": {
+        "notifications": {
+            "title": "Értesítések",
+            "subtitle": {
+                "general": "Általános"
+            }
+        },
+        "save": "A szerkesztések mentése sikeres",
+        "recording": {
+            "title": "Rögzítés"
+        }
+    },
+    "tooltip": {
+        "clear": "Törlés",
+        "messageSent": "Elküldött üzenetek",
+        "close": "Bezárás",
+        "collapseCarousel": "Összecsukás",
+        "expandCarousel": "Kibontás",
+        "messageRead": "Olvasott",
+        "muteForAll": "Némítás mindenki számára",
+        "pinVideo": "Videó rögzítése",
+        "unpinVideo": "Videó rögzítésének feloldása"
+    },
+    "message": {
+        "draft": "piszkozat",
+        "edited": "szerkesztve",
+        "deletedMessage": "Törölt üzenet"
+    },
+    "attachments": {
+        "addFromLocal": "Hozzáadás a helyi mappából",
+        "attachLinkFiles": "Nyilvános hivatkozás csatolása fájlokból",
+        "integrations": {
+            "chooseFile": "Fájl kiválasztása",
+            "shareLink": "Nyilvános hivatkozás megosztása"
+        },
+        "dragAndDrop": "Drag&Drop mód",
+        "errorUploadingFile": "Hiba történt a (z) {{file}} feltöltése során",
+        "uploadAborted": "A feltöltés megszakadt",
+        "stopUpload": "Feltöltés megállítása",
+        "dropHereDescription": "Húzza ide a mellékleteket, hogy gyorsan hozzáadhassa őket ehhez a csevegéshez"
+    },
+    "modal": {
+        "showPreviousConversationHistory": "Korábbi beszélgetési előzmények megjelenítése",
+        "creation": {
+            "newChat": "Új csevegés"
+        },
+        "removeMember": "Tag eltávolítása",
+        "deleteRoom": "Szoba törlése",
+        "deleteUserDescription": "Biztos benne, hogy törli ezt a tagot?",
+        "leaveGroup": "Kilépés a csoportból"
+    },
+    "notification": {
+        "meeting": {
+            "ended": "Az értekezlet véget ért"
+        }
+    },
+    "meeting": {
+        "interactions": {
+            "cameraEnabled": "Kamera engedélyezve",
+            "cameraDisabled": "Kamera letiltva",
+            "disableMicrophone": "Mikrofon letiltása",
+            "title": {
+                "devices": "Eszközök",
+                "videoEffect": "Videó effektus"
+            },
+            "option": {
+                "applyBlur": "Elmosódási hatás alkalmazása",
+                "removeBlur": "Elmosódási hatás eltávolítása"
+            },
+            "userHint": "Videóeffektus kiválasztásához kapcsolja be a kamerát",
+            "enableMicrophone": "Mikrofon engedélyezése",
+            "enableScreen": "Képernyőmegosztás engedélyezése",
+            "enableCamera": "Kamera engedélyezése",
+            "gridView": "Rácsnézet",
+            "leaveMeeting": "Kilépés a találkozóból",
+            "microphoneEnabled": "Mikrofon engedélyezve",
+            "playMic": "Mikrofon tesztelésének indítása",
+            "stopMic": "Mikrofon tesztelés leállítása",
+            "microphoneDisabled": "Mikrofon letiltva",
+            "selectedDeviceTooltip": "Kiválasztott eszköz",
+            "enableFullScreen": "Teljes képernyő engedélyezése",
+            "cinemaView": "Mozi nézet",
+            "disableCamera": "Kamera letiltása",
+            "disableFullScreen": "Teljes képernyő letiltása",
+            "disableScreen": "Képernyőmegosztás letiltása",
+            "leaveConfirmation": "Kilép a találkozóból?"
+        },
+        "joinMeeting": "Belépés az értekezletre",
+        "virtual": {
+            "deleteTooltip": "Virtuális szoba törlése",
+            "creationInput": "Új virtuális szoba neve",
+            "buttonLabel": "virtuális szobái",
+            "emptyState": "Itt jelennek majd meg az Ön által létrehozott virtuális szobák.",
+            "nameRequiredTooltip": "Virtuális szoba nevének megadása kötelező",
+            "createTooltip": "Új virtuális szoba létrehozása",
+            "copyLinkSnackbar": "Virtuális szoba linkje másolva",
+            "invalidNameTooltip": "Érvénytelen név",
+            "deleteModalDescription": "Amennyiben törli ezt a virtuális szobát, és abban aktív értekezletek vannak, úgy azok megszakadnak, és senki sem férhet hozzájuk többé. Folytatja?",
+            "deleteSnackbar": "Virtuális szoba törlése sikeres",
+            "deleteModalTitle": "{{roomName}} virtuális szoba törlése"
+        },
+        "snackbar": {
+            "waitingInfo": "Úgy tűnik, van valaki a váróban"
+        },
+        "waitingRoom": {
+            "hangUp": "Vonal bontása",
+            "title": "Hogyan szeretne csatlakozni a (z) {{meetingName}} értekezlethez?"
+        },
+        "sidebar": {
+            "recording": {
+                "title": "Rögzítés",
+                "description": "A felvétel annak a moderátornak a Fájlok mezőjébe kerül mentésre, aki leállította.",
+                "additionalDescription": "Hiba esetén a felvétel annak a moderátornak a Files tárhelyére kerül mentésre, aki elindította.",
+                "moderatorInfo": "megkezdte a felvételt",
+                "action": {
+                    "start": "Rögzítés indítása",
+                    "stop": "Rögzítés leállítása"
+                }
+            },
+            "waitingList": "Várólista",
+            "waitingCaption": "Várakozás a belépésre",
+            "tooltip": {
+                "waitingAccept": "Felhasználó beengedése",
+                "waitingReject": "Felhasználó elutasítása"
+            }
+        },
+        "recordingHint": "Az értekezlet rögzítése folyamatban van",
+        "recordingStart": {
+            "failureSnackbar": "Nem lehet elindítani a regisztrációt, kérjük, lépjen kapcsolatba a rendszergazdával."
+        },
+        "recordingModal": {
+            "title": "Felvétel leállítása",
+            "description": "Leállítja a felvételt. Bármikor kezdhet egy újat.",
+            "inputLabel": "Név rögzítése"
+        },
+        "minimizeChat": "Csevegés minimalizálása",
+        "collapseChat": "Csevegés összecsukása",
+        "collapseParticipantsMeetingTooltip": "Résztvevők listájának összezárása",
+        "continueActiveSession": "Folytassa a találkozót új ablakban",
+        "extendChat": "Csevegés kiterjesztése",
+        "joinMeetingDescription": "Hogyan szeretne csatlakozni ehhez az értekezlethez?",
+        "activeMeetingTooltip": "Van egy aktív értekezlet ehhez a csevegéshez",
+        "expandChat": "Csevegés kibontása",
+        "expandParticipantsListTooltip": "Résztvevők listájának kibontása",
+        "startModal": {
+            "enterOneToOneMeetingTitle": "Csatlakozzon {{meetingTitle}} találkozójához",
+            "audioAndVideoLoading": "Eszközök betöltése folyamatban",
+            "enterRoomMeetingTitle": "Részvétel {{meetingTitle}} találkozón"
+        },
+        "ongoingOneToOneMeetingTooltip": "Már van egy aktív találkozója {{name}} felhasználóval",
+        "newMeetingNotification": {
+            "writeAMessageToSendIt": "Üzenet írása",
+            "sendMessage": "Üzenet küldése",
+            "userIsInvitingYou": "<strong>{{name}}</strong> meghívott téged",
+            "sendAQuickMessage": "Küldj gyorsüzenetet"
+        },
+        "noMoreActiveSession": "Ugyanazon értekezletnek nem lehet egynél több aktív munkamenete",
+        "noTwoActiveSession": "Ugyanazon értekezlet két aktív ülése nem létezhet egyidejűleg",
+        "ongoingGroupMeetingTooltip": "Ön már részt vesz ezen a találkozón",
+        "browserNotification": {
+            "waitingMessage": "Új felhasználó várakozik az értekezletbe való belépésre"
+        },
+        "rejoinMeeting": "Csatlakozzon újra az értekezlethez",
+        "presentActiveSession": "Van egy másik aktív munkamenet",
+        "openedInAnotherWindow": "Ez az értekezlet már meg van nyitva egy másik ablakban",
+        "restartMeeting": "Értekezlet újraindítása",
+        "setInputDescription": "Állítsa be a beviteli eszközöket a legördülő menüből történő kiválasztással",
+        "startMeeting": "Megbeszélés indítása",
+        "participantsList": {
+            "title_one": "Egy értekezlet résztvevője",
+            "title_other": "{{count}} találkozó résztvevői"
+        },
+        "tooltip": {
+            "activeSessionTooltip": "Aktív foglalkozása van ezen a találkozón"
+        },
+        "waitingParticipants": "Várakozás a résztvevők csatlakozására…"
+    },
+    "external": {
+        "nobodyInTheRoom": "Úgy tűnik, senki sincs ebben a szobában",
+        "roomIsEmpty": "Ez a szoba üres"
+    },
+    "feedback": {
+        "notificationsActivatedForThisChat": "Értesítések aktiválva ehhez a csevegéshez",
+        "notificationsMutedForThisChat": "Értesítések elnémítva ehhez a csevegéshez",
+        "historyCleared": "Előzmények sikeresen törölve!",
+        "networkProblem": {
+            "xmpp": "Hiba történt az XMPP-hez való csatlakozás során",
+            "wsc": "Hiba történt a WSC-hez való csatlakozás során",
+            "websocket": "Hiba történt a WebSockethez való kapcsolódás közben"
+        },
+        "messageCopied": "Üzenet másolva",
+        "networkProblems": "Problémák merülhetnek fel a modul használatával, kérjük, próbálja meg frissíteni az oldalt."
+    },
+    "meetings": {
+        "interactions": {
+            "yourCamIsDisabled": "A kamera ki van kapcsolva"
+        }
+    },
+    "conversation": {
+        "keepInTouchTitle": "Maradjunk kapcsolatban!",
+        "selectionMode": {
+            "exit": "Kilépés a kiválasztási módból",
+            "multipleForward": "{{numberOfMessages}} üzenet továbbítása",
+            "maxSelected": "Elérte az egyszerre továbbítható üzenetek maximális számát. Szüntesse meg a beszélgetés kijelölését a módosításhoz."
+        },
+        "emptyListDescription": "Itt jelennek majd meg a csevegések és a csoportok",
+        "emptyListTitle": "Ez a lista üres",
+        "mockCreateChatTitle": "Új csevegés létrehozása a létrehozás gombbal",
+        "newMessages": "Új üzenetek",
+        "newMessage": "Új üzenet",
+        "longCaption": {
+            "modal": {
+                "description": "Ez a szöveg túl hosszú, és nem használható mellékletfeliratként.",
+                "additionalDetails": "Ha folytatja a műveletet, a felesleg eltávolításra kerül az eredeti szövegből. Folytatja?",
+                "title": "Az üzenet túl hosszú a képaláíráshoz",
+                "action": "Csatolás mindenképpen"
+            }
+        }
+    },
+    "date": {
+        "yesterday": "Tegnap",
+        "today": "Ma"
+    },
+    "editModal": {
+        "confirm": "Részletek szerkesztése",
+        "groupDescriptionDetails": "Leírja a Csoport témáját",
+        "groupNameDetails": "Kötelező, és azonosítja a Csoportot",
+        "nameTooLong": "A cím maximális hossza 128 karakter",
+        "topicTooLong": "A téma maximális hossza 256 karakter",
+        "nameTooShort": "A cím alapvető információ",
+        "confirmDisabled": "Semmit nem módosított.",
+        "errorDisabled": "Ellenőrizze a megadott információkat"
+    },
+    "snackbar": {
+        "mutedByModerator": "Egy moderátor elnémított, hallgattasd el magad, hogy megszólalhass"
+    },
+    "affiliationMessages": {
+        "member": {
+            "Added": "{{userName}} hozzáadva ide: {{roomName}}.",
+            "Removed": "{{userName}} már nem tagja a (z) {{roomName}} szobának."
+        },
+        "user": {
+            "Removed": "Már nem tagja a {{roomName}} szobának.",
+            "Added": "Hozzáadtunk a (z) {{roomName}} szobához."
+        },
+        "groupCreated": "{{roomName}} létrehozva!",
+        "oneToOneCreated": "Új csevegés létrehozva!"
+    },
+    "conversationFilter": {
+        "filterTooltip": "Szűrőlista",
+        "closeTooltip": "Szűrő bezárása",
+        "label": "Írja be a szűrőlistához"
+    },
+    "chat": "Csevegés",
+    "keepInTouchWithColleagues": "Tartsa a kapcsolatot kollégáival, vagy csatlakozzon csoportjai tárgyalótermeihez"
+}

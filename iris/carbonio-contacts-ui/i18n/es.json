@@ -1,0 +1,585 @@
+{
+    "label": {
+        "save": "Guardar",
+        "cancel": "Cancelar",
+        "edit": "Editar",
+        "share": "Compartir",
+        "edit_access": "Editar permisos",
+        "resend": "Enviar de nuevo",
+        "revoke": "Revocar",
+        "edit_folder_properties": "Editar propiedades de {{name}}",
+        "contact_setting": "Ajustes de contactos",
+        "create": "Crear",
+        "revoke_share": "Dejar de compartir {{title}}",
+        "shares_folder_edit": "Uso compartido de esta libreta de direcciones",
+        "delete": "Eliminar",
+        "edit_access_name": "Editar permisos de {{name}}",
+        "email": "E-mail",
+        "notes": "Notas",
+        "of": "de",
+        "restore": "Restaurar",
+        "results_for": "Resultados para:",
+        "revoke_with_standard_msg": "Revocar acceso enviando la notificación estándar",
+        "revoke_with_custom_msg": "Revocar acceso enviando una notificación personalizada",
+        "type": "Tipo",
+        "undo": "Deshacer",
+        "contacts": "Contactos",
+        "empty": "Vaciar",
+        "error_try_again": "Algo salió mal. Intenta nuevamente",
+        "move": "Mover",
+        "revoke_without_notification": "Revocar acceso sin enviar una notificación",
+        "root": "Raíz",
+        "activate_selection_mode": "Activar modo de selección",
+        "discard_changes": "DESCARTAR CAMBIOS",
+        "address_book_restored": "Libreta de direcciones restaurada",
+        "new_address_book": "Nueva libreta de direcciones",
+        "new_contact_created": "Nuevo contacto creado",
+        "search_activate_selection_mode": "El modo de selección no está disponible para los resultados de la búsqueda",
+        "folder_name": "Nombre de la carpeta",
+        "app_name": "Contactos",
+        "add_share": "Compartir",
+        "note": "Nota:",
+        "options": "Opciones",
+        "share_with": "Compartir con",
+        "new_contact": "Nuevo contacto",
+        "cannot_move": "Ya está en esta carpeta",
+        "select_color": "Seleccionar color",
+        "edit_invalid_email": "La dirección de e-mail no es válida. Haz clic para editarla",
+        "edit_email": "Editar correo",
+        "tags": "Etiquetas",
+        "tag_name": "Nombre de la etiqueta",
+        "tag_max_length": "Máximo 128 caracteres permitidos",
+        "tag": "Etiqueta",
+        "no_special_char_allowed": "El nombre no puede contener caracteres especiales",
+        "new_tag": "Nueva etiqueta",
+        "edit_tag_name": "Editar etiqueta \"{{name}}\"",
+        "edit_tag": "Editar etiqueta",
+        "delete_tag_name": "Eliminar etiqueta \"{{name}}\"",
+        "delete_tag": "Eliminar etiqueta",
+        "create_tag": "Nueva Etiqueta",
+        "no_name": "Sin Nombre",
+        "no_data": "Sin datos",
+        "contact_created_in_folder": "El contacto será creado en la carpeta \"{{name}}\"",
+        "destination_address_book": "Libreta de direcciones de destino",
+        "autocomplete": "Autocompletar",
+        "include_shared_folders": "Incluir libretas compartidas",
+        "import_address_book": "Importar archivo cvs",
+        "find_share": "Encontrar compartidos",
+        "new_folder": "Carpeta nueva",
+        "edit_contacts": "Editar contactos",
+        "errors": {
+            "upload_failed_generic": "Subida fallida para el archivo \"{{filename}}\""
+        },
+        "export_address_book": "Exportar archivo cvs",
+        "update": "Actualizar",
+        "select_all_addresses_one": "Elegir dirección",
+        "select_all_addresses_many": "Elegir todas las {{count}} direcciones",
+        "select_all_addresses_other": "Elegir todas las {{count}} direcciones",
+        "filter_folders": "Filtrar carpetas",
+        "advanced_filter_one": "{{count}} filtro avanzado",
+        "advanced_filter_many": "{{count}} filtros avanzados",
+        "advanced_filter_other": "{{count}} filtros avanzados",
+        "discard": "desechar",
+        "groups_app_name": "Contactar grupos y listas de distribución",
+        "newContactGroup": "Nuevo grupo de contactos",
+        "website_one": "Página web",
+        "website_many": "Páginas web",
+        "website_other": "Páginas web",
+        "show_more": "mostrar más",
+        "export_contact": "Exportar archivo vCard",
+        "keyword": "Teclado",
+        "find_shares": "ENCONTRAR COMPARTIDOS"
+    },
+    "share": {
+        "none": "Ninguno",
+        "add": "Añadir",
+        "admin": "Admin",
+        "owner": "Propietario",
+        "read": "Leído",
+        "options": {
+            "share_calendar_with": {
+                "external_guests": "Invitados externos (solo ver)",
+                "internal_users_groups": "Usuarios o grupos internos",
+                "public": "Público (solo ver, no necesita contraseña)"
+            }
+        },
+        "administer": "Administrador",
+        "allowed_actions": "Acciones permitidas",
+        "contact_folder": "Libreta de direcciones",
+        "filter_user": "Encontrar usuarios",
+        "recipients_address": "E-mails de los destinatarios",
+        "find_contact_shares": "Encontrar contactos compartidos",
+        "find_shares": "Encontrar usos compartidos",
+        "find_shares_label": "Elige las libretas de direcciones compartidas que quieres ver",
+        "insert": "Insertar",
+        "manager": "Controlador",
+        "remove_from_this_list": "Remover de la lista",
+        "role": "Permisos",
+        "send_notification": "Enviar notificación sobre este uso compartido",
+        "share_note": "El mensaje estándar muestra tu nombre, el nombre del recurso compartido, los permisos otorgados a los usuarios y la información de acceso.",
+        "standard_message": "Añadir una nota al mensaje estándar",
+        "share_added_succesfully": "Se ha añadido el uso compartido",
+        "share_info": "Información sobre el uso compartido de la libreta",
+        "share_removed_succesfully": "Los permisos han sido anulados",
+        "shared_folders": "Libretas de direcciones compartidas",
+        "shared_item": "Elemento compartido",
+        "shared_items": "Libretas compartidas de {{value}}",
+        "viewer": "Visualizador",
+        "workflow": "Flujo de trabajo",
+        "write": "Escribir",
+        "link_name": "{{shareName}} de {{ownerName}}"
+    },
+    "action": {
+        "search": "Buscar",
+        "delete_permanently": "Eliminar permanentemente",
+        "goto_folder": "Ir a la carpeta",
+        "reset_filters": "Restablecer campos",
+        "share_folder": "Compartir carpeta",
+        "send_msg": "Enviar e-mail",
+        "contactGroup": {
+            "delete": "Eliminar"
+        },
+        "copy": "Copiar",
+        "delete": "Eliminar",
+        "edit_distribution_list": "Editar",
+        "edit": "Editar",
+        "mail": "Enviar e-mail",
+        "add_shared_address_books": "Añadir compartidos"
+    },
+    "folder": {
+        "modal": {
+            "delete": {
+                "body": {
+                    "message1": "¿Quieres eliminar la libreta seleccionada? Al hacerlo, su contenido será borrado y los contactos ya no se podrán recuperar.",
+                    "message2": "¿Quieres eliminar la libreta seleccionada de forma permanente? Al hacerlo, su contenido será borrado y los contactos ya no se podrán recuperar."
+                },
+                "title": "Borrar {{addressBookName}}"
+            },
+            "edit": {
+                "body": {
+                    "item": {
+                        "empty": "No hay ruta disponible"
+                    }
+                }
+            },
+            "move": {
+                "body": {
+                    "message3": "Elige la carpeta hacia donde moverás la seleccionada:",
+                    "message1": "Elige la libreta hacia donde moverás la seleccionada:"
+                },
+                "input": {
+                    "filter": "Filtrar libreta de direcciones"
+                },
+                "title": "Mover {{addressBookName}}"
+            },
+            "new": {
+                "create_footer": "Crear y mover",
+                "body": {
+                    "message1": "Nombre de la libreta",
+                    "message2": "Selecciona la libreta de direcciones que contendrá a la recién creada:"
+                },
+                "input": {
+                    "name": "Ingresa el nombre de la libreta",
+                    "name_exist": "El nombre ya existe en esta ruta"
+                },
+                "title2": "Creación de nueva carpeta",
+                "title": "Crear nueva libreta de direcciones"
+            },
+            "restore": {
+                "create_footer": "Crear y restaurar"
+            },
+            "footer": {
+                "go_back": "Atrás"
+            },
+            "empty": {
+                "body": {
+                    "message1": "¿Quieres vaciar la libreta seleccionada?",
+                    "message2": "Al vaciarla todo su contenido se moverá a la Papelera."
+                },
+                "message1": "¿Quieres vaciar la libreta seleccionada?",
+                "message2": "Todos los contactos serán eliminados permanentemente y no se podrán recuperar.",
+                "message3": "¿Quieres vaciar la Papelera?",
+                "message4": "Todo su contenido será eliminado permanentemente y no se podrá recuperar.",
+                "title": "Vaciar {{addressBookName}}"
+            },
+            "item": {
+                "empty": "No hay elementos disponibles"
+            }
+        },
+        "action": {
+            "empty": {
+                "trash": "Vaciar Papelera",
+                "folder": "Vaciar libreta de direcciones"
+            },
+            "delete": "Eliminar libreta de direcciones",
+            "delete_permanently": "Eliminar permanentemente",
+            "edit": "Editar libreta de direcciones",
+            "move": "Mover",
+            "moved": "La libreta ha sido movida",
+            "deleteContactGroup": "Borrar \"{{contactGroupTitle}}\""
+        },
+        "share_folder": "Compartir libreta de direcciones",
+        "snackbar": {
+            "address_book_moved_to_trash": "Libreta de direcciones movida a la Papelera",
+            "folder_new": "Nueva libreta de direcciones creada",
+            "trash_empty": "La Papelera ha sido vaciada",
+            "folder_empty": "Se ha vaciado la libreta de direcciones",
+            "address_book_permanently_deleted": "Libreta eliminada permanentemente"
+        },
+        "type": "Carpeta de Contactos"
+    },
+    "job": {
+        "company": "Organización",
+        "department": "Departamento",
+        "title": "Cargo"
+    },
+    "name": {
+        "nickName": "Apodo",
+        "first_name": "Nombre",
+        "last_name": "Apellido",
+        "middle_name": "Segundo nombre",
+        "prefix": "Título personal",
+        "suffix": "Complem. del nombre"
+    },
+    "section": {
+        "field": {
+            "country": "País",
+            "state": "Provincia",
+            "city": "Ciudad",
+            "number": "Número",
+            "postalCode": "Código postal",
+            "street": "Calle",
+            "website": "Página web"
+        },
+        "title": {
+            "mail": "Dirección de e-mail",
+            "phone_number": "Teléfono",
+            "address_one": "Dirección",
+            "address_many": "Direcciones",
+            "address_other": "Direcciones"
+        }
+    },
+    "message": {
+        "snackbar": {
+            "settings_saved": "Se han guardado los cambios"
+        },
+        "delete_tag_message2": "Una vez eliminada, será removida de cada elemento marcado con ella.",
+        "delete_tag_message1": "¿Seguro que quieres eliminar la etiqueta \"{{name}}\"?",
+        "require_field": "Rellena al menos uno de los campos obligatorios (*)",
+        "new_contact": "Este contacto será creado en la carpeta \"Contactos\""
+    },
+    "messages": {
+        "snackbar": {
+            "address_book_moved": "Libreta de direcciones movida a la carpeta de destino",
+            "contact_deleted_permanently": "Contacto eliminado permanentemente",
+            "contact_moved": "Contacto movido",
+            "contact_moved_to_trash": "Contacto movido a la Papelera",
+            "contact_restored": "Contacto restaurado",
+            "tag_updated": "La etiqueta ha sido actualizada",
+            "tag_not_updated": "Algo salió mal, la etiqueta no pudo ser actualizada. Intenta nuevamente.",
+            "tag_deleted": "Se ha eliminado la etiqueta \"{{name}}\"",
+            "tag_created": "Se ha creado la etiqueta \"{{name}}\"",
+            "conversation_move": "Conversación movida con éxito",
+            "folder_moved": "Carpeta movida con éxito",
+            "message_move": "Mensaje movido con éxito"
+        },
+        "modal": {
+            "delete": {
+                "if_delete_lost_forever": "Si eliminas este contacto de forma permanente ya no podrás recuperarlo, ¿continuar?",
+                "sure_delete_contact_one": "¿Seguro que quieres borrar este contacto?",
+                "sure_delete_contact_many": "¿Seguro que quieres borrar estos contactos?",
+                "sure_delete_contact_other": "¿Seguro que quieres borrar estos contactos?"
+            }
+        }
+    },
+    "modal": {
+        "address_book_name": "Nombre de la libreta de direcciones",
+        "destination": "Carpeta de destino",
+        "cancel": "cancelar",
+        "close": {
+            "tooltip": "Cerrar"
+        },
+        "delete": {
+            "contactGroup": {
+                "body1": "¿Seguro que quieres borrar el grupo de contacto seleccionado?",
+                "body2": "Si lo borras se perderá para siempre.",
+                "header": "Borrar \"{{contactGroupName}}\""
+            },
+            "button": {
+                "confirm": "borrar"
+            }
+        },
+        "edit_distribution_list": {
+            "title": "Editar \"{{displayName}}\""
+        },
+        "initializeError": {
+            "title": "Algo salió mal",
+            "content": "Por favor, recarga la página o prueba de nuevo más tarde. Puede que otros módulos sigan disponibles aunque con una funcionalidad limitada.",
+            "buttonConfirm": "RECARGAR"
+        }
+    },
+    "select": {
+        "default": "Tipo"
+    },
+    "settings": {
+        "contacts": {
+            "checkbox": {
+                "add_contact_to_emailed_contacts": "Añadir nuevos contactos a \"Contactos respondidos\"",
+                "autocomplete_on_comma": "Autocompletar dirección de e-mail escribiendo una coma",
+                "incl_addrs_in_glbl_addrs_list": "Incluir direcciones de la Lista Global de Direcciones",
+                "include_add_in_shared_contact": "Mostrar direcciones de contactos compartidos",
+                "srch_glbl_addrs_list": "Buscar primero en la GAL al mostrar las sugerencias de contactos"
+            }
+        }
+    },
+    "snackbar": {
+        "folder_edited": "Se ha editado la libreta de direcciones",
+        "folder_shared": "Libreta de direcciones compartida",
+        "share_resend": "Se ha reenviado la invitación de uso compartido",
+        "share_revoke": "Permiso de uso compartido revocado",
+        "share_updated": "Permisos de acceso actualizados",
+        "tag_removed": "Etiqueta \"{{tag}}\" removida",
+        "tag_applied": "Etiqueta \"{{tag}}\" aplicada",
+        "delete_contact_group": {
+            "confirm": {
+                "success": "Grupo de contacto borrado con éxito"
+            }
+        },
+        "edit_distribution_list": {
+            "save": {
+                "success": "Ediciones en la lista de distribución {{displayName}} guardados correctamente"
+            }
+        },
+        "email_copied_to_clipboard": "Email copiado al portapapeles.",
+        "import_contacts_success_one": "{{number}} contacto importado y añadido al listín de direcciones seleccionado",
+        "import_contacts_success_many": "{{number}} contactos importados y añadidos al listín de direcciones seleccionado",
+        "import_contacts_success_other": "{{number}} contactos importados y añadidos al listín de direcciones seleccionado"
+    },
+    "title": {
+        "advanced_filters": "Filtros avanzados"
+    },
+    "tooltip": {
+        "resend": "Enviar una notificación por correo sobre este uso compartido",
+        "revoke": "Revocar acceso",
+        "address_book_sharing_status_one": "Compartido con {{count}} persona",
+        "address_book_sharing_status_many": "Compartido con {{count}} personas",
+        "address_book_sharing_status_other": "Compartido con {{count}} personas",
+        "folder_linked_status": "Compartido conmigo",
+        "list_trash": {
+            "deletePermanently": "Borrar contacto permanentemente"
+        }
+    },
+    "types": {
+        "home": "Casa",
+        "mobile": "Móvil",
+        "other": "Otro",
+        "work": "Trabajo"
+    },
+    "displayer": {
+        "title5": "Selecciona un contacto",
+        "description2": "Haz clic en el botón \"NUEVO\" para crear un contacto.",
+        "description5": "Descubre todas las formas en que puedes conectarte con otros usuarios.",
+        "search_description1": "O utiliza los \"Filtros avanzados\" para refinar la búsqueda.",
+        "search_list_title1": "No hay resultados. ¡Sigue buscando!",
+        "search_title4": "Selecciona uno o más resultados para realizar acciones o mostrar detalles.",
+        "description3": "Haz clic en el botón \"NUEVO\" para crear un grupo de contactos.",
+        "description4": "Crea uno haciendo clic en el botón \"NUEVO\".",
+        "description6": "Utiliza la opción \"Editar\" para añadir una nota personalizada.",
+        "description7": "Crea un grupo de contactos haciendo clic en el botón \"NUEVO\".",
+        "description8": "Elige un contacto o grupo de contactos para enviar un e-mail.",
+        "list_title1": "Parece que aún no hay contactos",
+        "list_title2": "La Papelera está vacía",
+        "search_description2": "Intenta iniciar otra búsqueda.",
+        "search_description3": "Verifica la ortografía y las opciones de los filtros o intenta con otra palabra.",
+        "search_list_title2": "No se encontraron elementos que coincidan con la búsqueda.",
+        "search_title1": "Efectúa otra búsqueda",
+        "search_title2": "No hay resultados para la búsqueda efectuada",
+        "search_title3": "No hay resultados para la búsqueda.",
+        "title1": "Crea uno nuevo haciendo clic en el botón \"NUEVO\".",
+        "title10": "Selecciona y restaura contactos de la Papelera",
+        "title2": "Comparte tus trabajos con tus contactos.",
+        "title3": "Mantente en contacto con tus compañeros.",
+        "title4": "Personaliza tus contactos añadiendo notas descriptivas",
+        "title6": "Personalizar contacto",
+        "title7": "Mantente en contacto con tus compañeros",
+        "title9": "Haz clic en el icono de la Papelera para eliminar el contacto.",
+        "title8": "Enviar e-mail",
+        "distribution_list": {
+            "member_not_visible": "No tienes permiso para ver los miembros de esta lista de distribución. Para más información, preguntar al administrador.",
+            "no_details": "No existen detalles adicionales para esta lista de distribución. Para más información, preguntar al administrador.",
+            "no_details_owner": "No hay detalles adicionales para esta lista de distribución. Edita la lista de distribución para añadirlos o pregunta al administrador.",
+            "placeholder": {
+                "filter_member": "Filtrar una dirección"
+            },
+            "label": {
+                "filter_hint": "Puedes filtrar esta lista buscando por el nombre de un miembro específico.",
+                "manager_total": "Lista de administrador {{total}}",
+                "description": "Descripción",
+                "member_total": "Lista de miembros {{total}}"
+            },
+            "empty_displayer": "Elige una lista de distribución o contacta con el Administrador para obtener una."
+        }
+    },
+    "contact_restored": "Contacto restaurado",
+    "folders": {
+        "trash": "Papelera",
+        "root": "Raíz",
+        "contacts": "Contactos",
+        "auto_contacts": "Contactos respondidos"
+    },
+    "search": {
+        "shared_folders_note": "Incluir libretas compartidas en las búsquedas."
+    },
+    "board": {
+        "editContactGroup": {
+            "snackbar": {
+                "contact_group_edited": "Grupo actualizado con éxito",
+                "error": "Algo fue mal mientras se guardaban las ediciones, prueba de nuevo"
+            }
+        },
+        "newContactGroup": {
+            "input": {
+                "name_input": {
+                    "error": {
+                        "required": "Es necesario un nombre de grupo, introduce un nombre para proceder",
+                        "max_length": "La longitud máxima permitida es de 256 caracteres"
+                    },
+                    "name": {
+                        "label": "Nombre del grupo*"
+                    }
+                },
+                "contact_input": {
+                    "error": {
+                        "invalid_already_present_addresses": "Dirección inválida y ya presente",
+                        "address_already_present_one": "Dirección ya presente",
+                        "address_already_present_many": "Direcciones ya presentes",
+                        "address_already_present_other": "Direcciones ya presentes",
+                        "invalid_address_one": "Dirección no válida",
+                        "invalid_address_many": "Direcciones no válidas",
+                        "invalid_address_other": "Direcciones no válidas"
+                    },
+                    "title": "Lista de direcciones",
+                    "placeholder": "Introduce una dirección, haz clic en \"+\" para añadir al grupo"
+                }
+            },
+            "name": "Grupo nuevo",
+            "title": "Nuevo grupo",
+            "snackbar": {
+                "contact_group_created": "Grupo de contacto creado con éxito"
+            },
+            "addresses": {
+                "label": "Direcciones"
+            }
+        },
+        "label": {
+            "description": "Descripción"
+        }
+    },
+    "contactGroupList": {
+        "addressCount_one": "{{count}} dirección",
+        "addressCount_many": "{{count}} direcciones",
+        "addressCount_other": "{{count}} direcciones",
+        "emptyList": "No se han creado grupos de contacto aún"
+    },
+    "contactGroupDisplayer": {
+        "label": {
+            "members_total": "Dirección: {{count}}"
+        }
+    },
+    "contacts": {
+        "importAction": {
+            "modalButton": "IMPORTAR",
+            "modalTitle": "Importar contactos"
+        }
+    },
+    "edit_dl_component": {
+        "placeholder": {
+            "filter_member": "Filtrar una dirección",
+            "add_members": "Introduce una dirección, haz clic en + para añadir a la lista de distribución"
+        },
+        "error": {
+            "duplicated_address_one": "Dirección ya presente",
+            "duplicated_address_many": "Direcciones ya presentes",
+            "duplicated_address_other": "Direcciones ya presentes",
+            "invalid_address_one": "Dirección inválida",
+            "invalid_address_many": "Direcciones inválidas",
+            "invalid_address_other": "Direcciones inválidas",
+            "invalid_and_duplicated_addresses": "Direcciones inválidas y ya presentes"
+        },
+        "input": {
+            "description": {
+                "label": "Descripción"
+            },
+            "name": {
+                "error": {
+                    "max_length": "La longitud máxima permitida es de 256 caracteres"
+                },
+                "label": "Nombre de lista de distribución"
+            }
+        },
+        "label": {
+            "dl_email": "Lista de distribución",
+            "hint": "Puedes filtrar esta lista buscando por el nombre de un miembro en concreto y añadir nuevos editando la Lista de distribución.",
+            "members_total": "Lista de miembros {{total}}"
+        }
+    },
+    "import_contacts": {
+        "modal": {
+            "confirm": "Importar",
+            "description": "Los contactos dentro del archivo {{fileName}} serán importados dentro del listín de direcciones seleccionado en la carpeta {{folderName}}.",
+            "title": "Importar contactos"
+        },
+        "snackbar": {
+            "import_contacts_success_one": "{{count}} contacto importado y añadido al listín de direcciones seleccionado",
+            "import_contacts_success_many": "{{count}} contactos importados y añadidos al listín de direcciones seleccionado",
+            "import_contacts_success_other": "{{count}} contactos importados y añadidos al listín de direcciones seleccionado"
+        }
+    },
+    "secondaryBar": {
+        "distributionLists": "Listas de distribución",
+        "distributionListsManager": "Administrador",
+        "distributionListsMember": "Miembro",
+        "myContactGroups": "Mis Grupos de Contactos",
+        "contextualMenu": {
+            "new_contact_group_creation_action": "Nuevo grupo de contacto"
+        },
+        "contactGroups": "Grupos de contacto"
+    },
+    "contact": {
+        "modal": {
+            "move_single": {
+                "title": "Mover contacto de {{contactDesc}}"
+            },
+            "restore_single": {
+                "title": "Restaurar contacto de {{contactDesc}}"
+            },
+            "restore_multiple": {
+                "title": "Restaurar {{count}} contactos"
+            },
+            "move_multiple": {
+                "title": "Mover {{count}} contactos"
+            }
+        }
+    },
+    "distribution_list": {
+        "label": {
+            "empty_message": "Aún no hay listas de distribución."
+        },
+        "tabs": {
+            "details": "Detalles",
+            "managers": "Lista de administradores",
+            "members": "Lista de miembros"
+        }
+    },
+    "emptyDisplayer": {
+        "contactGroup": {
+            "hint": "Haz clic en el botón \"NUEVO\" para crear un nuevo grupo de contactos."
+        }
+    },
+    "members_list_item_component": {
+        "button": {
+            "remove": "eliminar"
+        }
+    },
+    "expand_distribution_list": "Ampliar lista de direcciones"
+}

@@ -1,0 +1,13 @@
+{
+	"name": "carbonio-tasks-ui",
+	"js_entrypoint": "/static/iris/carbonio-tasks-ui/5d4e2eca8f40eba4396b974a84511ac8596a5075/app.7b4c8d257e7e8e94e130.js",
+	"description": "Tasks module",
+	"version": "0.0.17",
+	"commit": "5d4e2eca8f40eba4396b974a84511ac8596a5075",
+	"priority": 10,
+	"type": "carbonio",
+	"attrKey": "carbonioFeatureTasksEnabled",
+	"icon": "CheckmarkCircle2Outline",
+	"display": "Tasks",
+	"sentryDsn": ""
+}

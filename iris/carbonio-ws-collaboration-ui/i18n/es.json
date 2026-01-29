@@ -1,0 +1,651 @@
+{
+    "action": {
+        "clearHistory": "Borrar historial",
+        "close": "Cerrar",
+        "copy": "Copiar",
+        "create": "Crear",
+        "delete": "Eliminar",
+        "editYourMessage": "Editar mensaje",
+        "undo": "Deshacer",
+        "activateNotifications": "Activar notificaciones",
+        "addAttachment": "Añadir adjuntos",
+        "addNewMembers": "Añadir participantes",
+        "download": "Download",
+        "edit": "Editar",
+        "forward": "Reenviar",
+        "forwarded": "Reenviado",
+        "leave": "Abandonar",
+        "muteNotifications": "Silenciar notificaciones",
+        "preview": "Vista previa",
+        "removeUser": "Eliminar",
+        "reply": "Responder",
+        "replyToSomeone": "Responder a",
+        "replyToYourself": "Responderme a mi mismo",
+        "addMoreAttachments": "Agregar {{counter}} adjuntos",
+        "addNewMembersTo": "Agregar miembros a {{roomName}}",
+        "addSingleAttachment": "Agregar {{counter}} adjunto",
+        "editDetails": "Editar detalles",
+        "editRoom": "Editar {{roomName}}",
+        "newChat": "Nuevo chat",
+        "scrollToBottom": "Desplazar hacia abajo",
+        "decline": "Rechazar",
+        "enter": "Entrar",
+        "joinMeeting": "Unirse a la reunión",
+        "ok": "Ok",
+        "cancel": "Cancelar",
+        "declineAll": "Rechazar todo",
+        "deleteForAll": "Eliminar para todos",
+        "retry": "Reintentar",
+        "understood": "Entendido",
+        "newVirtual": "Nueva Sala Virtual"
+    },
+    "attachments": {
+        "addFromLocal": "Adjuntar desde Mi PC",
+        "stopUpload": "Detener carga",
+        "attachLinkFiles": "Adjuntar enlace público desde Files",
+        "dragAndDrop": "Arrastrar y soltar",
+        "dropHereDescription": "Selecciona y arrastra tus archivos para agregarlos rápidamente a este chat",
+        "errorUploadingFile": "Algo ha salido mal al cargar {{file}}",
+        "uploadAborted": "La carga se ha interrumpido",
+        "integrations": {
+            "chooseFile": "Seleccionar archivo",
+            "shareLink": "Compartir enlace público"
+        }
+    },
+    "conversationInfo": {
+        "status": "Estado",
+        "actionAccordionTitle": "Acciones",
+        "email": "E-mail",
+        "info": "Información",
+        "messages": "Mensajes",
+        "name": "Nombre",
+        "title": "Título",
+        "topic": "Tema"
+    },
+    "feedback": {
+        "historyCleared": "¡El historial ha sido borrado!",
+        "notificationsActivatedForThisChat": "Notificaciones activadas para este chat",
+        "notificationsMutedForThisChat": "Notificaciones silenciadas para este chat",
+        "messageCopied": "Mensaje copiado",
+        "networkProblem": {
+            "websocket": "Algo salió mal al conectar con WEBSOCKET",
+            "xmpp": "Algo salió mal al conectar con XMPP",
+            "wsc": "Algo salió mal mientras al conectar con WSC"
+        },
+        "networkProblems": "Pueden haber problemas al utilizar este módulo, por favor, prueba a refrescar la página.",
+        "connectionReestabilished": "Conexión restablecida, la reunión puede continuar sin interrupciones."
+    },
+    "message": {
+        "draft": "Borrador",
+        "deletedMessage": "Mensaje borrado",
+        "edited": "editado",
+        "forwardedMultipleTimes": "Reenviado varias veces",
+        "originallySentBy": "<strong>Enviado originalmente por:</strong>{{forwardUsername}}{{messageDate}} - {{messageTime}}"
+    },
+    "participantsList": {
+        "closeSearch": "Cerrar búsqueda",
+        "moreMembersAccordionTitle": "Miembros",
+        "oneMemberAccordionTitle": "Un miembro",
+        "searchMembers": "Buscar miembros",
+        "noMatch": {
+            "all": "No hay usuarios que coincidan con esta búsqueda en tus chats existentes o en tu compañía.",
+            "chatList": "No hay usuarios que coincidan con esta búsqueda en tus chats existentes."
+        },
+        "creationList": {
+            "title": "Crear nuevo chat con:",
+            "searchFailure": "Parece que hay un problema con tu búsqueda, por favor, prueba de nuevo."
+        },
+        "searchParticipants": "Buscar participantes"
+    },
+    "tooltip": {
+        "clear": "Borrar",
+        "close": "Cerrar",
+        "goToPrivateChat": "Ir al chat individual",
+        "leaveConversation": "Abandonar conversación",
+        "messageComposer": "Compositor de mensajes",
+        "messageRead": "Leído",
+        "messageSent": "Enviado",
+        "room": {
+            "uploadPicture": "Cargar imagen",
+            "resetPicture": "Restablecer imagen",
+            "updatePicture": "Actualizar imagen"
+        },
+        "selectEmoji": "Seleccionar emoji",
+        "sendMessage": "Enviar mensaje",
+        "uploading": "Cargando",
+        "demoteModerator": "Remover moderador",
+        "disableModalButton": "Selecciona al menos una dirección",
+        "forwardedMessage": "Mensaje reenviado desde otro chat",
+        "iAmModerator": "Eres un moderador",
+        "leaveAndDelete": "Abandonar y eliminar la conversación",
+        "memberIsModerator": "Este miembro es un moderador",
+        "messageActions": "Acciones del mensaje",
+        "messageReceived": "Recibido",
+        "promoteModerator": "Promover a moderador",
+        "promoteSomeoneElseToModerator": "Antes de salir, tienes que proponer a otra persona como moderador",
+        "showConversationList": "Mostrar lista de conversaciones",
+        "uploadAttachment": "Cargar un adjunto",
+        "userAvatar": {
+            "resetAvatar": "Restablecer avatar",
+            "updateAvatar": "Actualizar avatar",
+            "uploadAvatar": "Cargar avatar"
+        },
+        "writeToSend": "Escribe un mensaje",
+        "muteForAll": "Silenciar para todos",
+        "collapseCarousel": "Contraer",
+        "expandCarousel": "Expandir",
+        "pending": "Pendiente",
+        "pinVideo": "Anclar video",
+        "unpinVideo": "Desanclar video",
+        "participantMuted": "Este participante está silenciado",
+        "scrollDown": "Desplazarse hacia abajo",
+        "topOfList": "Parte superior de la lista",
+        "youAreAlreadyMuted": "Estás silenciado",
+        "bottomOfList": "Fin de la lista",
+        "scrollUp": "Desplazarse hacia arriba",
+        "collapseSidebar": "Contraer barra lateral",
+        "expandSidebar": "Expandir barra lateral",
+        "removeToAddNewOne": "Quita a alguien para añadir miembros nuevos",
+        "moreReactions": "Más reacciones",
+        "reactions": "Reacciones"
+    },
+    "conversation": {
+        "keepInTouchTitle": "¡Mantengámonos en contacto!",
+        "newMessage": "Nuevo mensaje",
+        "emptyListDescription": "Los chats individuales y los grupos aparecerán aquí",
+        "mockCreateChatTitle": "Crea un nuevo chat desde el botón Crear",
+        "emptyListTitle": "La lista está vacía",
+        "newMessages": "Nuevos mensajes",
+        "selectionMode": {
+            "exit": "Salir de selección múltiple",
+            "maxSelected": "Has alcanzado el número máximo de mensajes que pueden ser reenviados de una vez. Deselecciona un mensaje para cambiar tu elección.",
+            "multipleForward": "renviar {{numberOfMessages}} mensajes"
+        },
+        "longCaption": {
+            "modal": {
+                "action": "Adjuntar de igual modo",
+                "title": "Mensaje demasiado largo para subtitular",
+                "description": "Este texto es demasiado largo y no puede ser utilizado como subtítulo del elemento adjunto.",
+                "additionalDetails": "Si sigues con la operación, el exceso será eliminado del texto original. ¿Proceder?"
+            }
+        },
+        "emptyList": {
+            "displayer": {
+                "title": "Crea un nuevo chat desde el botón Crear",
+                "description": "Al crear un chat, tendrás la posibilidad de elegir a más de una persona y de crear un grupo."
+            },
+            "list": {
+                "title": "No hay nada aquí",
+                "description": "Los Chats y los Grupos aparecerán listados aquí."
+            }
+        },
+        "displayer": {
+            "title": "Elige un chat para empezar a enviar mensajes",
+            "description": "Interactuar, comunicarse y colaborar con tus compañeros compartiendo información y archivos adjuntos."
+        }
+    },
+    "date": {
+        "yesterday": "Ayer",
+        "today": "Hoy"
+    },
+    "editModal": {
+        "groupDescriptionDetails": "Describe el tema del grupo",
+        "confirm": "Editar detalles",
+        "confirmDisabled": "No se ha cambiado nada",
+        "errorDisabled": "Verifica la información introducida",
+        "groupNameDetails": "Es necesario para identificar el grupo",
+        "nameTooLong": "La longitud máxima es de 128 caracteres",
+        "nameTooShort": "Es necesario introducir el título",
+        "topicTooLong": "La longitud máxima del título es 256 caracteres"
+    },
+    "modal": {
+        "creation": {
+            "newGroup": "Nuevo Grupo",
+            "contactList": "Elige más usuarios para crear un grupo",
+            "description": "Los Chats son conversaciones individuales que te permitirán comunicarte con tus colegas. Para incluir más personas puedes crear un Grupo",
+            "inputPlaceholder": "Comienza a escribir o selecciona una dirección",
+            "newChat": "Nuevo Chat",
+            "addUserLimit": {
+                "users_one": "Puedes añadir un último miembro",
+                "users_many": "Puedes añadir otros {{count}} miembros",
+                "users_other": "Puedes añadir otros {{count}} miembros",
+                "limitReached": "Has elegido el número máximo de miembros para un grupo"
+            }
+        },
+        "deleteRoom": "Eliminar sala",
+        "deleteUserDescription": "¿Seguro que quieres remover a este miembro?",
+        "leaveGroup": "Abandonar Grupo",
+        "removeMember": "Quitar miembro",
+        "showPreviousConversationHistory": "Mostrar historial de conversaciones",
+        "clearHistoryDescription": "Estás a punto de eliminar el historial de conversaciones. Esta acción no se puede deshacer. El historial de los otros miembros permanecerá intacto.",
+        "deleteGroup": "Eliminar grupo",
+        "deleteGroupLabel": "Esta acción afectará a todos los miembros del grupo y no puede ser deshecha. ¿Seguro que quieres borrar este grupo?",
+        "deleteMessageTitle": "¿Eliminar el mensaje seleccionado?",
+        "deleteMessageTitleDescription": "Estás borrando el mensaje, este ya no estará disponible",
+        "deleteRoomLabel": "¿Estás seguro que quieres eliminar esta sala?",
+        "forward": {
+            "chooseAtLeastOneChat": "Selecciona al menos un chat",
+            "description": "Selecciona el chat hacia donde reenviarás el mensaje",
+            "inputPlaceholder": "Comienza a escribir o selecciona un chat",
+            "title": "Reenviar mensaje desde {{chatName}}"
+        },
+        "leaveAndDelete": "Abandonar y eliminar el grupo",
+        "leaveGroupLabel": "¿Estás seguro que quieres abandonar el grupo?",
+        "leaveRoom": "Abandonar sala",
+        "leaveRoomLabel": "¿Estás seguro que quieres abandonar la sala?",
+        "deleteGroupMeetingOngoingLabel": "Hay una reunión activa en este momento. Borrar el grupo terminará la reunión sin advertencia previa.",
+        "muteForAllDescription": "Al silenciar al usuario, todos los participantes dejarán de escucharlo. Solo el usuario silenciado puede dejar de estarlo ¿Proceder?"
+    },
+    "settings": {
+        "notifications": {
+            "title": "Notificaciones",
+            "description": "Establece tus preferencias para las notificaciones de los chats.",
+            "subtitle": {
+                "general": "General",
+                "waitingRoom": "Notificaciones de acceso de la Sala de espera"
+            },
+            "checkbox": {
+                "desktop": "Permitir notificaciones de escritorio",
+                "waitingRoom": "Permitir notificaciones"
+            },
+            "toggleSounds": {
+                "desktop": "Activar sonidos de notificación de escritorio",
+                "waitingRoom": "Habilitar sonidos de notificación"
+            }
+        },
+        "profile": {
+            "errorGenericResponse": "Algo salió mal. Por favor, reintentar",
+            "title": "Perfil",
+            "deletedUserImageCorrectly": "Se ha redefinido el avatar al original",
+            "description": "Selecciona un avatar para mostrar a los demás usuarios. La imagen será centrada automáticamente.",
+            "maximumDimension": "Dimensión máxima: {{size}} kb",
+            "pictureSizeTooLarge": "Algo ha salido mal. Recuerda que el tamaño máximo del avatar es de {{size}} kb",
+            "statusLabel": "Tu estado aparecerá aquí",
+            "updatedPictureCorrectly": "El avatar se ha cargado correctamente"
+        },
+        "save": "Se han guardado los cambios",
+        "title": "Preferencias de Chats",
+        "room": {
+            "deletedImageCorrectly": "El avatar del grupo ha sido restablecido al original",
+            "deletedUserImageCorrectly": "El avatar ha sido restablecido al original",
+            "pictureSizeTooLarge": "Algo ha salido mal. El tamaño máximo del avatar del grupo es de {{size}} kb",
+            "updatedPictureCorrectly": "El avatar ha sido cargado correctamente"
+        },
+        "meetings": {
+            "title": "Reuniones",
+            "description": "Configura tus preferencias de audio y vídeo para entrar en las reuniones. Siempre podrás configurar tus preferencias antes de entrar en cualquier reunión."
+        },
+        "recording": {
+            "inputLabel": "Carpeta de destino",
+            "title": "Grabando",
+            "browseAction": "NAVEGAR",
+            "description": "Establecer una carpeta personalizada en la que guardar las grabaciones de las reuniones que detengas.",
+            "resetAction": "REINICIAR"
+        },
+        "export": {
+            "snackbar": {
+                "success": "¡Chat exportado con éxito, comprueba tus descargas!"
+            },
+            "tooltip": {
+                "noOneSelected": "Elige uno de tus chats para exportarlo",
+                "ongoingExport": "Ya estás exportando un chat, espera hasta que termine la exportación."
+            },
+            "caption": "Exportar chats con mucho contenido puede tardar un rato.",
+            "title": "Exportar chat",
+            "emptySpace": {
+                "noMatch": {
+                    "title": "Probar con otra solicitud.",
+                    "description": "No hay coincidencias para la búsqueda en tus chats existentes."
+                },
+                "firstAccess": {
+                    "description": "Tus chats individuales y grupos aparecerán listados aquí.",
+                    "title": "No hay nada por aquí.",
+                    "callToAction": "¡Ve a los chats y empieza a colaborar!"
+                }
+            },
+            "description": "Durante la exportación puedes navegar por Carbonio sin preocupaciones, si refrescas la página entonces la exportación será interrumpida.",
+            "filterInput": "Lista de filtro",
+            "subHead": "Elige uno de tus chats para exportar los mensajes a un archivo de texto. Recuerda que eres responsable de cómo utilizas los datos exportados.",
+            "action": "EXPORTAR CHAT SELECCIONADO"
+        }
+    },
+    "status": {
+        "lastSeen": "Visto por última vez {{lastSeen}}",
+        "offline": "Desconectado",
+        "online": "Online",
+        "areTyping": "están escribiendo…",
+        "isTyping": "está escribiendo…",
+        "goToPrivateChat": "Ir a un chat privado para enviar un mensaje personal",
+        "Anonymous": "Usuario anónimo",
+        "you": "Tú",
+        "nameAndNumberOfPeopleAreTyping": "{{userName}} y otros {{numberOfUsers}} usuarios están escribiendo…",
+        "numberOfPeopleAreTyping": "{{numberOfUsers}} personas están escribiendo…"
+    },
+    "affiliationMessages": {
+        "groupCreated": "¡{{roomName}} creado!",
+        "oneToOneCreated": "¡Nuevo chat creado!",
+        "member": {
+            "Removed": "{{userName}} ya no es miembro de {{roomName}}.",
+            "Added": "{{userName}} ha sido añadido a {{roomName}}"
+        },
+        "user": {
+            "Removed": "Ya no eres miembro de {{roomName}}.",
+            "Added": "Has sido añadido a {{roomName}}."
+        }
+    },
+    "conversationFilter": {
+        "closeTooltip": "Cerrar filtro",
+        "filterTooltip": "Filtrar lista",
+        "label": "Escribe para filtrar"
+    },
+    "titlePlaceholder": "Título del grupo",
+    "chat": "Chat",
+    "external": {
+        "nobodyInTheRoom": "En este momento no hay nadie en la Sala",
+        "roomIsEmpty": "La sala está vacía"
+    },
+    "meeting": {
+        "interactions": {
+            "cameraDisabled": "Cámara apagada",
+            "cameraEnabled": "Cámara encendida",
+            "enableCamera": "Activar cámara",
+            "enableMicrophone": "Activar micrófono",
+            "microphoneEnabled": "Micrófono encendido",
+            "gridView": "Vista de cuadrícula",
+            "disableCamera": "Desactivar cámara",
+            "leaveMeeting": "Abandonar reunión",
+            "microphoneDisabled": "Micrófono deshabilitado",
+            "stopMic": "Parar la prueba de micrófono",
+            "leaveConfirmation": "¿Abandonar reunión?",
+            "playMic": "Empezar a probar el micrófono",
+            "title": {
+                "devices": "Dispositivos",
+                "videoEffect": "Efecto de vídeo"
+            },
+            "option": {
+                "removeBlur": "Eliminar efecto difuminado",
+                "applyBlur": "Aplicar efecto difuminado"
+            },
+            "selectedDeviceTooltip": "Dispositivo seleccionado",
+            "userHint": "Encender la cámara para elegir un efecto de vídeo",
+            "cinemaView": "Vista cinematográfica",
+            "enableFullScreen": "Habilitar pantalla completa",
+            "enableScreen": "Habilitar compartir pantalla",
+            "disableFullScreen": "Desactivar pantalla completa",
+            "disableMicrophone": "Desactivar micrófono",
+            "disableScreen": "Desactivar compartir pantalla",
+            "disabled": "Hay problemas de conexión, por favor, prueba más tarde."
+        },
+        "joinMeeting": "Unirse a la reunión",
+        "newMeetingNotification": {
+            "sendMessage": "Enviar mensaje",
+            "writeAMessageToSendIt": "Escribe un mensaje",
+            "sendAQuickMessage": "Enviar un mensaje rápido",
+            "userIsInvitingYou": "<strong>{{name}}</strong> te está invitando"
+        },
+        "virtual": {
+            "deleteTooltip": "Eliminar Sala Virtual",
+            "creationInput": "Nombre de una nueva sala virtual",
+            "buttonLabel": "tus salas virtuales",
+            "deleteSnackbar": "Sala Virtual eliminada correctamente",
+            "deleteModalTitle": "Borrar Sala Virtual {{roomName}}",
+            "deleteModalDescription": "Estás borrando esta Sala Virtual, si la sala tiene reuniones activas, serán interrumpidas y nadie podrá acceder a la Sala nunca más. ¿Proceder?",
+            "copyLinkSnackbar": "Enlace de la Sala Virtual copiado",
+            "createTooltip": "Crear una nueva Sala Virtual",
+            "invalidNameTooltip": "Nombre no válido",
+            "emptyState": "Las salas virtuales que crees se mostrarán aquí.",
+            "nameRequiredTooltip": "Se necesita un nombre para la Sala Virtual",
+            "participants": {
+                "onlyUser": "Tu eres el único participante activo.",
+                "singleActive": "Un participante activo.",
+                "userWithOthers": "Tu y otros {{numberOfParticipants}} participantes activos.",
+                "multipleActive": "{{numberOfParticipants}} participantes activos."
+            },
+            "startPrompt": "Iniciar una reunión en esta Sala Virtual.",
+            "modal": {
+                "description": "Ponle un nombre reconocible a esta reunión, para que los asistentes sepan por qué se están reuniendo.",
+                "invalidNameCaption": "Por favor, introduce un nombre más corto.",
+                "moderator": {
+                    "description": "Serás el moderador de esta Sala. El moderador adicional será añadido como colaborador con los mismos privilegios.",
+                    "input": "Moderadores de la Sala"
+                }
+            },
+            "moderators": {
+                "onlyUser": "Tu eres el único moderador.",
+                "onlyModerator": "es el único moderador.",
+                "singleAdditional": "y otro moderador.",
+                "multipleAdditional": "y otros {{numberOfModerators}} moderadores."
+            }
+        },
+        "sidebar": {
+            "tooltip": {
+                "waitingAccept": "Aceptar participante",
+                "waitingReject": "Rechazar usuario"
+            },
+            "waitingCaption": "Esperando para entrar",
+            "recording": {
+                "title": "Grabando",
+                "description": "La grabación se guardará en una carpeta en Files del moderador que la detuvo.",
+                "action": {
+                    "start": "EMPEZAR A GRABAR",
+                    "stop": "DEJAR DE GRABAR"
+                },
+                "moderatorInfo": "ha empezado a grabar",
+                "additionalDescription": "Si algo va mal, la grabación se guardará en el espacio Files del moderador que la inició."
+            },
+            "waitingList": "Lista de espera"
+        },
+        "snackbar": {
+            "waitingInfo": "Parece que hay alguien en la sala de espera {{roomName}}."
+        },
+        "browserNotification": {
+            "waitingMessage": "Un nuevo usuario está esperando para entrar a la reunión"
+        },
+        "waitingRoom": {
+            "hangUp": "Colgar",
+            "ready": "Preparado para participar",
+            "readyCaption": "¡Todo está configurado! Ponte cómodo.",
+            "userIsReady": "¡Estás preparado!",
+            "nextStep": "Un moderador te dejará entrar a la reunión lo antes posible.",
+            "title": "¿Quieres unirte a la reunión {{meetingName}}?",
+            "setInputs": "Configura tus dispositivos de entrada eligiéndolos del menú desplegable",
+            "welcomeHint": "Haz clic en \"PREPARADO PARA PARTICIPAR\" para entrar en la reunión",
+            "readyHint": "Entrarás en la reunión en unos momentos",
+            "welcomeCaption": "Cuando estés preparado, ponte cómodo."
+        },
+        "recordingHint": "Esta reunión está siendo grabada",
+        "recordingModal": {
+            "description": "Estás a punto de detener la grabación. Puedes comenzar a grabar de nuevo en cualquier momento.",
+            "title": "Detener grabación",
+            "inputLabel": "Nombre del archivo",
+            "caption": "La grabación será guardada en la carpeta {{folderName}} en Files. Ve Ajustes > Chats > Grabaciones para cambiar la carpeta de destino.",
+            "requiredNameError": "Se necesita un nombre de archivo para la grabación",
+            "exceededCharsError": "El nombre de archivo no debe exceder los 128 caracteres",
+            "confirmationAction": "DETENER"
+        },
+        "recordingStart": {
+            "failureSnackbar": "No es posible iniciar la grabación. Contacta con el administrador del sistema.",
+            "successSnackbar": {
+                "participants": "{{userName}} inició el registro de esta reunión",
+                "starter": "Has iniciado el registro de esta reunión"
+            }
+        },
+        "infoPage": {
+            "title": {
+                "hangUp": "¡Abandonaste la sala de espera!",
+                "rejected": "Tu acceso ha sido rechazado",
+                "meetingNotFound": "La reunión que buscas no existe",
+                "notAuthenticatedUser": "No estás autentificado",
+                "invalidWaiting": "No hay ningún moderador en la reunión",
+                "generalError": "¡Vaya! Abandonaste la reunión."
+            },
+            "slogan": {
+                "hangUp": "Tal vez la próxima vez",
+                "rejected": "Tal vez la próxima vez",
+                "meetingNotFound": "Prueba luego",
+                "notAuthenticatedUser": "INICIA SESIÓN PARA ACCEDER A LA REUNIÓN",
+                "invalidWaiting": "Probar de nuevo más tarde",
+                "generalError": "POR FAVOR, PRUEBA A UNIRTE DE NUEVO"
+            },
+            "description": {
+                "hangUp": "Estamos deseando verte participar en futuras reuniones",
+                "rejected": "El moderador ha decidido denegarte el acceso a la reunión",
+                "meetingNotFound": "Por favor, comprueba el enlace de la reunión y prueba de nuevo",
+                "notAuthenticatedUser": "No puedes unirte a la reunión si no te has identificado con tu cuenta",
+                "invalidWaiting": "Debes ser moderador aprobado para unirte a esta reunión.",
+                "generalError": "Algo salió mal."
+            },
+            "feedback": {
+                "caption": "Nos ayuda a seguir mejorando :-)",
+                "description": "¡Tu opinión es importante para nosotros!"
+            }
+        },
+        "restartMeeting": "Reiniciar reunión",
+        "recordingStop": {
+            "successSnackbar": {
+                "stopper": "Encontrarás {{recordingName}} en {{folderName}} tan pronto como esté disponible",
+                "participants": "{{userName}} detuvo el registro de esta reunión"
+            },
+            "failureSnackbar": "No es posible detener el registro, por favor, contacta con tu administrador del sistema."
+        },
+        "rejoinMeeting": "Reconectarse a la reunión",
+        "collapseChat": "Contraer chat",
+        "collapseParticipantsMeetingTooltip": "Contraer lista de participantes",
+        "noMoreActiveSession": "No puede haber más de una sesión activa para la misma reunión",
+        "noTwoActiveSession": "No pueden coexistir dos sesiones activas de la misma reunión",
+        "ongoingOneToOneMeetingTooltip": "Ya tienes una reunión activa con {{name}}",
+        "openedInAnotherWindow": "Esta reunión ya está abierta en otra ventana",
+        "presentActiveSession": "Hay otra sesión activa",
+        "startModal": {
+            "audioAndVideoLoading": "Los activos están cargando",
+            "enterOneToOneMeetingTitle": "Unirse a la reunión {{meetingTitle}}",
+            "enterRoomMeetingTitle": "Participar en la reunión {{meetingTitle}}"
+        },
+        "tooltip": {
+            "activeSessionTooltip": "Tienes una sesión activa en esta reunión"
+        },
+        "waitingParticipants": "Esperando que los participantes se unan…",
+        "ongoingGroupMeetingTooltip": "Ya estás participando en esta reunión",
+        "activeMeetingTooltip": "Hay una reunión activa para este chat",
+        "joinMeetingDescription": "¿Cómo quieres unirte a esta reunión?",
+        "minimizeChat": "Minimizar chat",
+        "continueActiveSession": "Continuar la reunión en la ventana nueva",
+        "participantsList": {
+            "title_one": "Un participante de la reunión",
+            "title_many": "{{count}} participantes de la reunión",
+            "title_other": "{{count}} participantes de la reunión"
+        },
+        "setInputDescription": "Configura tus dispositivos de entrada, seleccionándolos del menú desplegable",
+        "startMeeting": "Iniciar reunión",
+        "expandParticipantsListTooltip": "Ampliar la lista de participantes",
+        "extendChat": "Ampliar el chat",
+        "expandChat": "Ampliar chat",
+        "durationTooltip": "Duración de la reunión",
+        "visualEffects": {
+            "default": "Ninguno",
+            "title": "Efectos visuales",
+            "blur": "Difuminar"
+        }
+    },
+    "meetings": {
+        "interactions": {
+            "yourCamIsDisabled": "Su cámara está apagada",
+            "yourMicIsDisabled": "Tu micrófono está apagado"
+        }
+    },
+    "notification": {
+        "meeting": {
+            "ended": "Reunión finalizada"
+        }
+    },
+    "thanksForParticipating": "Gracias por participar",
+    "tryLater": "Inténtalo más tarde",
+    "snackbar": {
+        "mutedByModerator": "Has sido silenciado por un moderador. Reactiva tu micrófono para hablar"
+    },
+    "configurationMessages": {
+        "user": {
+            "roomTopicRemoved": "Has eliminado el tema de {{roomName}}.",
+            "roomNameChanged": "Has cambiado el título de este grupo en \"<i>{{roomName}}</i>\".",
+            "roomPictureDeleted": "Has restaurado la imagen por defecto de {{roomName}}.",
+            "roomPictureUpdated": "Has cambiado la imagen de {{roomName}}.",
+            "roomTopicChanged": "Has cambiado el tema de {{roomName}} en \"<i>{{topicName}}</i>\"."
+        },
+        "member": {
+            "roomPictureDeleted": "{{name}} restauró la imagen por defecto de {{roomName}}.",
+            "roomNameChanged": "{{name}} cambió el título de este grupo en \"<i>{{roomName}}</i>\".",
+            "roomPictureUpdated": "{{name}} cambió la imagen de {{roomName}}.",
+            "roomTopicChanged": "{{name}} cambió el asunto de {{roomName}} en \"<i>{{topicName}}</i>\".",
+            "roomTopicRemoved": "{{name}} eliminó el asunto de {{roomName}}"
+        }
+    },
+    "welcomePage": {
+        "loginTitle": "¿Tienes una cuenta?",
+        "loginButton": "IR A TU PÁGINA DE INICIO DE SESIÓN",
+        "joinButton": "Unirse a la reunión",
+        "loginDescription": "Elige libremente si quieres ir a la página de inicio de sesión o acceder a la reunión con tu nombre.",
+        "journeyDescription": "Serás redirigido a la sala de espera en la que un moderador aprobará tu acceso.",
+        "description": "¿Cómo te gustaría presentarte?",
+        "nameInput": "Introduce aquí tu nombre",
+        "blob": "¡Hola forastero!"
+    },
+    "keepInTouchWithColleagues": "Mantente en contacto con tus colegas o únete a las salas de reunión de tus grupos",
+    "interactions": {
+        "micDevice": "Dispositivo micrófono",
+        "camDevice": "Dispositivo cámara"
+    },
+    "appointment": {
+        "input": {
+            "defaultValue": "No se ha elegido ninguna Sala virtual.",
+            "limitedOption": "Acceso limitado"
+        },
+        "placeholder": {
+            "title": "Puedes acceder a los Chats y crear una Sala Virtual para hospedar tu cita.",
+            "description": "Encontrarás tus Salas Virtuales cuando vuelvas."
+        }
+    },
+    "readOnly": {
+        "toBeMigrate": {
+            "title": "Duplicar al nuevo Módulo de Chats",
+            "callToAction": "GRUPO DE COPIA",
+            "description": "Esta acción crea una copia del grupo, incluyendo su título, los miembros y el papel del moderador."
+        },
+        "alreadyMigrate": {
+            "title": "Este grupo ya está duplicado",
+            "callToAction": "VER EN EL NUEVO MÓDULO DE CHATS",
+            "description": "Haz clic en el botón para ser redirigido al nuevo módulo y utilizar el duplicado de este grupo."
+        },
+        "modal": {
+            "subtitle": "Estás a punto de crear una copia del grupo en el nuevo módulo de Chats.",
+            "warning": "Importante: estás copiando el grupo y con ello el título, los miembros y el rol del moderador. Esta acción <strong>no crea</strong> una copia del <strong>historial de la conversación.</strong>",
+            "callToAction": "CONTINUAR",
+            "title": "Crear una copia de grupo \"{{roomName}}\"",
+            "caption": "Cuando la copia se complete, serás redirigido automáticamente al módulo nuevo."
+        },
+        "feedback": {
+            "error": "Algo salió mal, por favor, prueba de nuevo o recarga esta página."
+        },
+        "room": {
+            "toBeMigrate": {
+                "title": "Convertir a Grupo en el módulo nuevo",
+                "callToAction": "CONVERTIR A GRUPO",
+                "description": "Esta acción convierte este elemento en un grupo, copiando su título, tema de conversación, miembros y rol del moderador.",
+                "tooltip": "Deben haber al menos dos miembros aparte de ti.",
+                "moreMembersNeeded": "Para convertir este elemento en un grupo, debe tener al menos otros dos miembros aparte de ti."
+            },
+            "modal": {
+                "caption": "Cuando termine la conversión, serás redirigido automáticamente al módulo nuevo.",
+                "subtitle": "Estás a punto de convertir este elemento e un grupo en el nuevo módulo de Chats.",
+                "title": "Convertir \"{{roomName}}\" a Grupo.",
+                "warning": "Importante: estás creando un grupo nuevo que tendrá el mismo título, tema, miembros y rol de moderador que el grupo original. Sin embargo, esta acción <strong>no realiza</strong> una copia del <strong>historial de conversaciones.</strong>"
+            },
+            "alreadyMigrate": {
+                "title": "El elemento ya ha sido convertido",
+                "description": "Haz clic en el botón para ser redirigido al nuevo módulo y utilizar el duplicado de este elemento."
+            }
+        }
+    },
+    "readBy": {
+        "title": "Visto por:"
+    }
+}

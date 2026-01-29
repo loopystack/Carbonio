@@ -1,0 +1,513 @@
+{
+    "action": {
+        "editYourMessage": "Mesajınızı düzenleyin",
+        "forward": "İlet",
+        "activateNotifications": "Bildirimleri etkinleştir",
+        "addAttachment": "Eklenti ekle",
+        "addNewMembers": "Yeni üyeler ekle",
+        "clearHistory": "Geçmişi temizle",
+        "close": "Kapat",
+        "copy": "Kopyala",
+        "create": "Oluştur",
+        "delete": "Sil",
+        "download": "İndir",
+        "edit": "Düzenle",
+        "forwarded": "iletildi",
+        "leave": "Ayrıl",
+        "muteNotifications": "Bildirimleri kapat",
+        "preview": "Önizleme",
+        "removeUser": "Kaldır",
+        "reply": "Yanıtla",
+        "replyToSomeone": "Yanıtla",
+        "replyToYourself": "Kendine yanıtla",
+        "undo": "Geri al",
+        "scrollToBottom": "En alta git",
+        "newChat": "Yeni Sohbet",
+        "editRoom": "{{roomName}} odasını düzenle",
+        "editDetails": "Detayları düzenle",
+        "addSingleAttachment": "{{counter}} eklenti ekle",
+        "addNewMembersTo": "{{roomName}} odasına yeni üyeler ekle",
+        "addMoreAttachments": "{{counter}} eklenti ekle",
+        "decline": "Reddet",
+        "joinMeeting": "Toplantıya katıl",
+        "enter": "Giriş",
+        "declineAll": "Tümünü reddet",
+        "understood": "Anlaşıldı",
+        "ok": "Tamam",
+        "cancel": "İptal",
+        "deleteForAll": "Tümü için sil",
+        "retry": "Yeniden dene"
+    },
+    "attachments": {
+        "addFromLocal": "Lokalden ekle",
+        "attachLinkFiles": "Dosyalar'dan genel bağlantı ekle",
+        "stopUpload": "Yüklemeyi durdur",
+        "dragAndDrop": "Sürükle ve Bırak Modu",
+        "dropHereDescription": "Bu sohbete hızlı bir şekilde eklemek için eklerinizi buraya bırakın",
+        "errorUploadingFile": "{{file}} yüklenirken bir sorun oluştu",
+        "uploadAborted": "Yükleme kesintiye uğradı",
+        "integrations": {
+            "chooseFile": "Dosya seçin",
+            "shareLink": "Genel bağlantı paylaş"
+        }
+    },
+    "conversation": {
+        "keepInTouchTitle": "Haberleşelim!",
+        "newMessage": "Yeni mesaj",
+        "emptyListDescription": "Sohbetler ve Gruplar burada listelenir",
+        "emptyListTitle": "Bu liste boş",
+        "mockCreateChatTitle": "Oluştur düğmesini kullanarak yeni bir sohbet oluşturun",
+        "newMessages": "Yeni mesajlar",
+        "selectionMode": {
+            "exit": "Seçme modundan çık",
+            "multipleForward": "{{numberOfMessages}} mesaj ilet",
+            "maxSelected": "Bir kerede iletilebilecek maksimum ileti sayısına ulaştınız. Seçeneğinizi değiştirmek için bir mesajı kaldırın."
+        },
+        "longCaption": {
+            "modal": {
+                "action": "Yine de ekle",
+                "title": "Mesaj altyazı için çok uzun",
+                "additionalDetails": "İşleme devam ederseniz, fazlalık orijinal metinden kaldırılacak. Devam edilsin mi?",
+                "description": "Bu metin çok uzun ve ek alt yazısı olarak kullanılamaz."
+            }
+        }
+    },
+    "conversationInfo": {
+        "actionAccordionTitle": "Eylemler",
+        "email": "E-Posta",
+        "info": "Bilgi",
+        "messages": "Mesajlar",
+        "name": "Ad",
+        "status": "Durum",
+        "title": "Başlık",
+        "topic": "Konu tanımı"
+    },
+    "date": {
+        "yesterday": "Dün",
+        "today": "Bugün"
+    },
+    "editModal": {
+        "groupDescriptionDetails": "Grubun konusunu açıklar",
+        "confirm": "Detayları düzenle",
+        "confirmDisabled": "Değişiklik yapmadınız",
+        "errorDisabled": "Girilen bilgileri kontrol edin",
+        "groupNameDetails": "Gereklidir ve Grubu tanımlar",
+        "nameTooLong": "Maksimum başlık uzunluğu 128 karakterdir",
+        "topicTooLong": "Maksimum başlık uzunluğu 128 karakterdir",
+        "nameTooShort": "Başlık önemli bir bilgidir"
+    },
+    "feedback": {
+        "historyCleared": "Geçmiş başarıyla temizlendi!",
+        "notificationsActivatedForThisChat": "Bu sohbet için bildirimler etkinleştirildi",
+        "notificationsMutedForThisChat": "Bu sohbet için bildirimler kapatıldı",
+        "messageCopied": "Mesaj kopyalandı",
+        "networkProblem": {
+            "wsc": "WSC ile bağlantı kurulurken bir hata oluştu",
+            "xmpp": "XMPP ile bağlantı kurulurken bir hata oluştu",
+            "websocket": "WEBSOCKET ile bağlantı kurulurken bir hata oluştu"
+        },
+        "networkProblems": "Bu modülü kullanırken sorunlar olabilir, lütfen sayfayı yenilemeyi deneyin."
+    },
+    "message": {
+        "deletedMessage": "Silinmiş mesaj",
+        "draft": "taslak",
+        "edited": "düzenlendi",
+        "forwardedMultipleTimes": "Birden çok kez iletildi",
+        "originallySentBy": "<strong>İlk gönderen:</strong> {{forwardUsername}} ({{messageDate}} - {{messageTime}})"
+    },
+    "modal": {
+        "deleteRoom": "Odayı Sil",
+        "deleteUserDescription": "Bu üyeyi çıkartmak istediğinize emin misiniz?",
+        "leaveGroup": "Gruptan ayrıl",
+        "removeMember": "Üyeyi kaldır",
+        "showPreviousConversationHistory": "Önceki görüşme geçmişini göster",
+        "creation": {
+            "newChat": "Yeni Sohbet",
+            "contactList": "Grup oluşturmak için bir adresten fazlasını seçin",
+            "inputPlaceholder": "Yazmaya başlayın veya bir adres seçin",
+            "newGroup": "Yeni Grup",
+            "description": "Sohbetler, kişilerinizle iletişimde kalmanıza yardımcı olan bire bir konuşmalardır. İkiden fazla adres ekleyerek Grup oluşturabilirsiniz",
+            "addUserLimit": {
+                "limitReached": "Bir grup için maksimum üye sayısını seçtiniz",
+                "users_one": "Son bir üye ekleyebilirsiniz",
+                "users_other": "Diğer {{count}} üyeleri ekleyebilirsiniz"
+            }
+        },
+        "deleteGroup": "Grubu Sil",
+        "deleteGroupLabel": "Bu eylem tüm Grup üyelerini etkiler ve geri alınamaz. Bu Grubu silmek istediğinizden emin misiniz?",
+        "deleteMessageTitle": "Seçili mesaj silinsin mi?",
+        "deleteRoomLabel": "Bu Oda'yı silmek istediğinizden emin misiniz?",
+        "forward": {
+            "chooseAtLeastOneChat": "En az bir sohbet seçin",
+            "description": "Mesajı iletmek için bir hedef sohbet seçin",
+            "inputPlaceholder": "Yazmaya başlayın veya bir sohbet seçin",
+            "title": "{{chatName}} adlı kişiden mesajı ilet"
+        },
+        "leaveAndDelete": "Gruptan ayrıl ve sil",
+        "leaveGroupLabel": "Grup'tan ayrılmak istediğinize emin misiniz?",
+        "leaveRoom": "Odadan Çık",
+        "leaveRoomLabel": "Odadan ayrılmak istediğinize emin misiniz?",
+        "deleteMessageTitleDescription": "Mesajı siliyorsunuz, artık kullanılamayacak",
+        "clearHistoryDescription": "Konuşma geçmişinizi temizlemek üzeresiniz, bu işlemin geri alınamayacağını unutmayın. Geçmiş bilgisi sizin için silinecek, diğer üyelerin geçmiş bilgisi silinmeyecek.",
+        "deleteGroupMeetingOngoingLabel": "Şu anda aktif bir toplantı var. Grubu silerseniz toplantı uyarı vermeden sonlandırılacak.",
+        "muteForAllDescription": "Kullanıcıyı sessize aldığınızda, tüm katılımcılar artık kullanıcıyı duymaz. Sadece bu kullanıcı sesini yeniden açabilir. Devam edilsin mi?"
+    },
+    "participantsList": {
+        "closeSearch": "Aramayı kapat",
+        "moreMembersAccordionTitle": "Üyeler",
+        "oneMemberAccordionTitle": "Bir Üye",
+        "searchMembers": "Üyeleri Ara",
+        "searchParticipants": "Katılımcıları ara",
+        "noMatch": {
+            "all": "Mevcut sohbetlerinizde veya şirketinizde bu aramayla eşleşen kullanıcı yok.",
+            "chatList": "Mevcut sohbetlerinizde bu aramayla eşleşen kullanıcı yok."
+        },
+        "creationList": {
+            "title": "Yeni sohbet oluşturun:",
+            "searchFailure": "Aramanızla ilgili bir sorun var gibi görünüyor, lütfen yeniden deneyin."
+        }
+    },
+    "settings": {
+        "notifications": {
+            "title": "Bildirimler",
+            "description": "Sohbet bildirimleri için tercihlerinizi belirleyin.",
+            "subtitle": {
+                "general": "Genel",
+                "waitingRoom": "Bekleme Odası erişim bildirimleri"
+            },
+            "checkbox": {
+                "desktop": "Masaüstü bildirimlerine izin ver",
+                "waitingRoom": "Bildirimlere İzin Ver"
+            },
+            "toggleSounds": {
+                "desktop": "Masaüstü bildirim seslerini etkinleştir",
+                "waitingRoom": "Bildirim seslerini etkinleştir"
+            }
+        },
+        "profile": {
+            "errorGenericResponse": "Bir sorun oluştu. Lütfen tekrar deneyin",
+            "title": "Profil",
+            "deletedUserImageCorrectly": "Profil resmi başarıyla orijinaline sıfırlandı",
+            "maximumDimension": "Maksimum boyut: {{size}}kb",
+            "pictureSizeTooLarge": "Bir sorun oluştu, profil resmi için maksimum boyutun {{size}}kb olduğunu unutmayın",
+            "statusLabel": "Durumunuz burada görünecek",
+            "updatedPictureCorrectly": "Yeni profil resmi başarıyla yüklendi",
+            "description": "Diğer kullanıcıların göreceği bir profil resmi seçin, resim otomatik olarak ortalanacak."
+        },
+        "save": "Değişiklikler başarıyla kaydedildi",
+        "title": "Sohbet ayarları",
+        "room": {
+            "deletedImageCorrectly": "Grup profil resmi başarıyla orijinaline sıfırlandı",
+            "deletedUserImageCorrectly": "Profil resmi başarıyla orijinaline sıfırlandı",
+            "pictureSizeTooLarge": "Bir sorun oluştu, Grup profil resmi için maksimum boyutun {{size}}kb olduğunu unutmayın",
+            "updatedPictureCorrectly": "Yeni profil resmi başarıyla yüklendi"
+        },
+        "meetings": {
+            "title": "Toplantılar",
+            "description": "Toplantılara katılırken kullanacağınız ses ve görüntü tercihlerinizi ayarlayın. Her toplantıya katılmadan önce tercihlerinizi değiştirebilirsiniz."
+        },
+        "recording": {
+            "inputLabel": "Hedef klasör",
+            "title": "Kayıt yapılıyor",
+            "description": "Durdurduğunuz toplantıların kayıtlarının kaydedileceği özel bir klasör ayarlayın.",
+            "browseAction": "GÖZAT",
+            "resetAction": "SIFIRLA"
+        },
+        "export": {
+            "title": "Sohbeti dışa aktarma",
+            "filterInput": "Listeyi filtrele",
+            "tooltip": {
+                "noOneSelected": "Dışa aktarmak için sohbetlerinizden birini seçin",
+                "ongoingExport": "Zaten bir sohbeti dışa aktarıyorsunuz, dışa aktarma işleminin bitmesini bekleyin."
+            },
+            "caption": "Çok fazla içeriğe sahip sohbetleri dışa aktarmak biraz zaman alabilir.",
+            "subHead": "Mesajları bir metin dosyasına aktarmak için sohbetlerinizden birini seçin. Aktarılan verinin nasıl kullanılacağından sizin sorumlu olduğunuzu lütfen unutmayın.",
+            "emptySpace": {
+                "noMatch": {
+                    "description": "Mevcut sohbetlerinizde bu arama için eşleşme yok.",
+                    "title": "Başka bir sorgu deneyin."
+                },
+                "firstAccess": {
+                    "description": "Tek sohbetleriniz ve gruplarınız burada listelenmiş olarak görünecektir.",
+                    "title": "Orada bir şey yok.",
+                    "callToAction": "Sohbetler'e gidin ve işbirliğine başlayın!"
+                }
+            },
+            "description": "Dışa aktarma sırasında Carbonio'ya kullanmaya devam edebilirsiniz. Ancak, sayfayı yenilerseniz dışa aktarım kesilebilir.",
+            "snackbar": {
+                "success": "Sohbet başarıyla dışa aktarıldı, indirmelerinizi kontrol edin!"
+            },
+            "action": "SEÇİLİ SOHBETİ DIŞA AKTAR"
+        }
+    },
+    "status": {
+        "lastSeen": "Son görülme {{lastSeen}}",
+        "offline": "Çevrimdışı",
+        "online": "Çevrim içi",
+        "areTyping": "yazıyorlar…",
+        "isTyping": "yazıyor…",
+        "goToPrivateChat": "Kişisel mesaj göndermek için özel sohbete gidin",
+        "you": " Siz",
+        "Anonymous": "Anonim kullanıcı",
+        "nameAndNumberOfPeopleAreTyping": "{{userName}} ve {{numberOfUsers}} diğerleri yazıyor…",
+        "numberOfPeopleAreTyping": "{{numberOfUsers}} kişi yazıyor…"
+    },
+    "tooltip": {
+        "clear": "Temizle",
+        "close": "Kapat",
+        "goToPrivateChat": "Özel sohbete git",
+        "leaveConversation": "Görüşmeden çık",
+        "messageComposer": "Mesaj hazırlayıcı",
+        "messageRead": "Okunmuş",
+        "messageSent": "Gönderildi",
+        "room": {
+            "uploadPicture": "Resim yükle",
+            "resetPicture": "Resmi sıfırla",
+            "updatePicture": "Resmi güncelle"
+        },
+        "selectEmoji": "Emoji seç",
+        "sendMessage": "Mesaj gönder",
+        "uploading": "Yükleniyor",
+        "demoteModerator": "Moderatör yetkisini düşür",
+        "disableModalButton": "En az bir adres seçin",
+        "forwardedMessage": "Başka bir sohbetten iletilen mesaj",
+        "iAmModerator": "Moderatörsünüz",
+        "leaveAndDelete": "Ayrıl ve görüşmeyi sil",
+        "memberIsModerator": "Bu üye bir moderatördür",
+        "messageActions": "Mesaj işlemleri",
+        "messageReceived": "Alındı",
+        "promoteModerator": "Moderatör yetkileri ver",
+        "promoteSomeoneElseToModerator": "Ayrılmadan önce başka birini moderatör olarak belirlemeniz gerekir",
+        "uploadAttachment": "Bir eklenti yükle",
+        "userAvatar": {
+            "resetAvatar": "Profil resmini sıfırla",
+            "updateAvatar": "Profil resmini güncelle",
+            "uploadAvatar": "Profil resmi yükle"
+        },
+        "showConversationList": "Konuşma listesini göster",
+        "writeToSend": "Göndermek için bir mesaj yazın",
+        "muteForAll": "Herkes için sessiz",
+        "pending": "Bekliyor",
+        "pinVideo": "Görüntüyü Sabitle",
+        "unpinVideo": "Videoyu sabitleme",
+        "collapseCarousel": "Küçült",
+        "expandCarousel": "Genişlet",
+        "bottomOfList": "Listenin sonu",
+        "collapseSidebar": "Kenar çubuğunu daralt",
+        "expandSidebar": "Kenar Çubuğunu genişlet",
+        "removeToAddNewOne": "Yeni üye eklemek için birini kaldırın",
+        "scrollDown": "Aşağı kaydır",
+        "scrollUp": "Yukarı kaydır",
+        "topOfList": "Listenin başı",
+        "participantMuted": "Bu katılımcının sesi kapatıldı",
+        "youAreAlreadyMuted": "Sesiniz kapatıldı"
+    },
+    "affiliationMessages": {
+        "groupCreated": "{{roomName}} oluşturuldu!",
+        "oneToOneCreated": "Yeni Sohbet oluşturuldu!",
+        "member": {
+            "Removed": "{{userName}} artık {{roomName}} üyesi değil.",
+            "Added": "{{userName}}, {{roomName}} odasına eklendi."
+        },
+        "user": {
+            "Added": "{{roomName}} odasına eklendiniz.",
+            "Removed": "Artık {{roomName}} üyesi değilsiniz."
+        }
+    },
+    "conversationFilter": {
+        "closeTooltip": "Filtreyi Kapat",
+        "label": "Listeyi filtrelemek için yazın",
+        "filterTooltip": "Listeyi filtrele"
+    },
+    "titlePlaceholder": "Grubunuzun başlığı",
+    "chat": "Sohbet",
+    "external": {
+        "nobodyInTheRoom": "Bu Oda'da kimse yok",
+        "roomIsEmpty": "Bu Oda boş"
+    },
+    "meeting": {
+        "interactions": {
+            "cameraDisabled": "Kamera kapalı",
+            "cameraEnabled": "Kamera açık",
+            "enableCamera": "Kamerayı etkinleştir",
+            "enableMicrophone": "Mikrofonu etkinleştir",
+            "microphoneEnabled": "Mikrofon açık",
+            "cinemaView": "Sinema görünümü",
+            "disableCamera": "Kamerayı devre dışı bırak",
+            "disableMicrophone": "Mikrofonu devre dışı bırak",
+            "disableScreen": "Ekran paylaşımını devre dışı bırak",
+            "enableScreen": "Ekran paylaşımını etkinleştir",
+            "gridView": "Izgara Görünüm",
+            "leaveMeeting": "Toplantıdan Ayrıl",
+            "microphoneDisabled": "Mikrofon kapalı",
+            "playMic": "Mikrofon testini başlat",
+            "stopMic": "Mikrofon testini durdur",
+            "disableFullScreen": "Tam ekran modunu devre dışı bırak",
+            "enableFullScreen": "Tam ekran modunu etkinleştir",
+            "leaveConfirmation": "Toplantıdan çıkılsın mı?",
+            "title": {
+                "videoEffect": "Video efekti",
+                "devices": "Cihazlar"
+            },
+            "option": {
+                "removeBlur": "Bulanıklaştırma efektini kaldır",
+                "applyBlur": "Bulanıklaştırma efekti uygula"
+            },
+            "userHint": "Bir video efekti seçmek için kamerayı açın",
+            "selectedDeviceTooltip": "Seçilen cihaz"
+        },
+        "joinMeeting": "Toplantıya katıl",
+        "newMeetingNotification": {
+            "sendMessage": "Mesaj gönder",
+            "writeAMessageToSendIt": "Göndermek için bir mesaj yazın",
+            "sendAQuickMessage": "Hızlı mesaj gönderin",
+            "userIsInvitingYou": "<strong>{{name}}</strong> sizi davet ediyor"
+        },
+        "activeMeetingTooltip": "Bu Sohbet için aktif bir toplantı var",
+        "collapseChat": "Sohbeti daralt",
+        "collapseParticipantsMeetingTooltip": "Katılımcı listesini daralt",
+        "expandChat": "Sohbeti genişlet",
+        "expandParticipantsListTooltip": "Katılımcı listesini genişlet",
+        "extendChat": "Sohbeti uzat",
+        "joinMeetingDescription": "Bu toplantıya nasıl katılmak istiyorsunuz?",
+        "minimizeChat": "Sohbeti simge durumuna",
+        "ongoingGroupMeetingTooltip": "Bu toplantıya zaten katılıyorsunuz",
+        "ongoingOneToOneMeetingTooltip": "{{name}} ile zaten etkin bir toplantınız var",
+        "setInputDescription": "Giriş cihazlarınızı açılır menüden seçerek ayarlayın",
+        "startMeeting": "Toplantıyı Başlat",
+        "startModal": {
+            "audioAndVideoLoading": "Varlıklar yükleniyor",
+            "enterOneToOneMeetingTitle": "{{meetingTitle}} ile toplantıya başla",
+            "enterRoomMeetingTitle": "{{meetingTitle}} toplantısına katıl"
+        },
+        "waitingParticipants": "Katılımcıların katılması bekleniyor…",
+        "virtual": {
+            "deleteTooltip": "Sanal Odayı sil",
+            "createTooltip": "Yeni Sanal Oda Oluştur",
+            "invalidNameTooltip": "Geçersiz ad",
+            "deleteSnackbar": "Sanal Oda başarıyla silindi",
+            "buttonLabel": "sanal odalarınız",
+            "emptyState": "Oluşturduğunuz Sanal Odalar burada gösterilecektir.",
+            "nameRequiredTooltip": "Sanal Oda'nın adı gereklidir",
+            "copyLinkSnackbar": "Sanal Oda'nın bağlantısı kopyalandı",
+            "deleteModalTitle": "{{roomName}} Sanal Odayı Sil",
+            "creationInput": "Yeni Sanal Oda'nın adı",
+            "deleteModalDescription": "Bu Sanal Odayı siliyorsunuz, aktif toplantılar varsa kesintiye uğrayacak ve artık kimse erişemeyecek. Devam edilsin mi?"
+        },
+        "continueActiveSession": "Toplantıya yeni pencerede devam edin",
+        "openedInAnotherWindow": "Bu toplantı zaten başka bir pencerede açık",
+        "presentActiveSession": "Başka bir aktif oturum var",
+        "rejoinMeeting": "Toplantıya yeniden katıl",
+        "tooltip": {
+            "activeSessionTooltip": "Bu toplantıda etkin bir oturumunuz var"
+        },
+        "restartMeeting": "Toplantıyı yeniden başlat",
+        "noMoreActiveSession": "Aynı toplantının birden fazla etkin oturumu olamaz",
+        "noTwoActiveSession": "Aynı toplantının iki etkin oturumu bir arada bulunamaz",
+        "sidebar": {
+            "waitingCaption": "Girmek için bekleniyor",
+            "tooltip": {
+                "waitingAccept": "Kullanıcı girişine izin ver",
+                "waitingReject": "Kullanıcıyı reddet"
+            },
+            "waitingList": "Bekleme listesi",
+            "recording": {
+                "title": "Kayıt yapılıyor",
+                "description": "Ses Kayıt dosyası kayıt işlemini durduran moderatörün Dosyalar alanına kaydedilecek.",
+                "additionalDescription": "Bir hata oluşursa, kayıt onu başlatan moderatörün Dosyalar alanına kaydedilecektir.",
+                "moderatorInfo": "kayda başladı",
+                "action": {
+                    "start": "KAYDI BAŞLAT",
+                    "stop": "KAYDI DURDUR"
+                }
+            }
+        },
+        "snackbar": {
+            "waitingInfo": "{{roomName}} Bekleme Odasında bekleyen kişi var."
+        },
+        "browserNotification": {
+            "waitingMessage": "Yeni kullanıcı toplantıya girmek için bekliyor"
+        },
+        "waitingRoom": {
+            "setInputs": "Giriş cihazlarınızı açılır menüden seçerek ayarlayın",
+            "hangUp": "Kapat",
+            "title": "{{meetingName}} toplantısına nasıl katılmak istersiniz?",
+            "welcomeHint": "Toplantıya girmek için \"KATILMAYA HAZIR\" a tıklayın",
+            "readyHint": "Toplantıya birkaç dakika içinde gireceksiniz",
+            "ready": "Katılmaya hazır",
+            "welcomeCaption": "Hazır olduğunuzda.",
+            "nextStep": "Bir moderatör en kısa sürede toplantıya girmenize izin verecektir.",
+            "readyCaption": "Her şey hazır! Rahatınıza bakın.",
+            "userIsReady": "Hazırsınız!"
+        },
+        "infoPage": {
+            "title": {
+                "hangUp": "Kapattınız!",
+                "rejected": "Erişiminiz reddedildi",
+                "invalidWaiting": "Toplantıda moderatör yok",
+                "notAuthenticatedUser": "Kimliğiniz doğrulanmadı",
+                "meetingNotFound": "Aradığınız toplantı bulunamadı"
+            },
+            "slogan": {
+                "hangUp": "Bir dahaki sefere artık",
+                "notAuthenticatedUser": "TOPLANTIYA ERİŞMEK İÇİN OTURUM AÇIN",
+                "invalidWaiting": "Daha sonra tekrar deneyin",
+                "rejected": "Bir dahaki sefere artık",
+                "meetingNotFound": "Sonra deneyin"
+            },
+            "description": {
+                "hangUp": "Gelecekteki toplantılara katılmanızı dört gözle bekliyoruz",
+                "rejected": "Moderatörler toplantıya erişiminizi reddetmeye karar verdi",
+                "meetingNotFound": "Lütfen toplantı bağlantısını kontrol edin ve tekrar deneyin",
+                "invalidWaiting": "Bu toplantıya katılmak için bir moderatör tarafından onaylanmanız gerekir.",
+                "notAuthenticatedUser": "Hesabınızla kimliğiniz doğrulanmadıysa toplantıya katılamazsınız"
+            }
+        },
+        "recordingHint": "Bu toplantı kayıt ediliyor",
+        "recordingStart": {
+            "failureSnackbar": "Kayıt işlemi başlatılamadı, lütfen sistem yöneticinizle görüşün.",
+            "successSnackbar": {
+                "participants": "{{userName}} bu toplantının kaydını başlattı",
+                "starter": "Bu toplantının kaydını başlattınız"
+            }
+        },
+        "recordingModal": {
+            "title": "Ses kaydını durdur",
+            "description": "Ses kayıt işlemini durduruyorsunuz. İstediğiniz zaman yeni kayıt başlatabilirsiniz.",
+            "inputLabel": "Ses Kayıt Adı",
+            "caption": "Kayıt, Dosyalar'daki {{folderName}} klasörüne kaydedilecektir. Hedef klasörü değiştirmek için Ayarlar > Sohbetler > Kayıt bölümüne gidin.",
+            "exceededCharsError": "Kayıt dosyası adı 128 karakteri aşmamalıdır",
+            "confirmationAction": "DURDUR",
+            "requiredNameError": "Kayıt dosyası adı gereklidir"
+        },
+        "recordingStop": {
+            "successSnackbar": {
+                "participants": "{{userName}} bu toplantının kaydını durdurdu",
+                "stopper": "{{recordingName}} öğesini kullanılabilir olduğu anda {{folderName}} içinde bulacaksınız"
+            },
+            "failureSnackbar": "Kaydı durdurmak mümkün değil, lütfen sistem yöneticinize başvurun."
+        },
+        "durationTooltip": "Toplantı süresi",
+        "participantsList": {
+            "title_one": "Bir toplantı katılımcısı",
+            "title_other": "{{count}} toplantı katılımcısı"
+        }
+    },
+    "meetings": {
+        "interactions": {
+            "yourCamIsDisabled": "Kameranız kapalı",
+            "yourMicIsDisabled": "Mikrofonunuz kapalı"
+        }
+    },
+    "notification": {
+        "meeting": {
+            "ended": "Toplantı Bitti"
+        }
+    },
+    "tryLater": "Sonra deneyin",
+    "thanksForParticipating": "Katıldığınız için teşekkürler",
+    "keepInTouchWithColleagues": "İş arkadaşlarınızla iletişimde kalın veya gruplarınızın toplantı odalarına katılın",
+    "snackbar": {
+        "mutedByModerator": "Moderatör tarafından sesiniz kapatıldı, konuşmak için sesinizi açın"
+    }
+}

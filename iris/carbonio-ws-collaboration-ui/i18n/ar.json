@@ -1,0 +1,711 @@
+{
+    "action": {
+        "copy": "نسخ",
+        "delete": "حذف",
+        "edit": "تعديل",
+        "forward": "اعاده توجيهها",
+        "reply": "الرد على الرسالة",
+        "cancel": "إلغاء",
+        "preview": "معاينتها",
+        "ok": "حسناً",
+        "create": "أنشئ",
+        "activateNotifications": "تفعيل الإشعارات",
+        "addNewMembers": "أضف أعضاء جدد",
+        "close": "أغلق",
+        "leave": "مغادرة",
+        "muteNotifications": "كتم الإشعارات",
+        "replyToSomeone": "الرد على",
+        "replyToYourself": "الرد على نفسك",
+        "editYourMessage": "عَدِل رسالتك",
+        "undo": "تراجع",
+        "deleteForAll": "الحذف للجميع",
+        "addMoreAttachments": "أضف {{counter}} مرفقات",
+        "editRoom": "تحرير {{roomName}}",
+        "decline": "رَفَضَ",
+        "declineAll": "رَفَضَ الكل",
+        "enter": "دخول",
+        "forwarded": "معاد توجيهها",
+        "joinMeeting": "انضم إلى الاجتماع",
+        "newChat": "دردشة جديدة",
+        "removeUser": "إزالة",
+        "scrollToBottom": "انتقل إلى الأسفل",
+        "understood": "مفهوم",
+        "retry": "إعادة المحاولة",
+        "addAttachment": "إضافة مرفق",
+        "addNewMembersTo": "إضافة أعضاء جدد إلى {{roomName}}",
+        "addSingleAttachment": "أضف {{counter}} مرفقًا",
+        "editDetails": "تعديل التفاصيل",
+        "clearHistory": "مسح التاريخ",
+        "download": "تنزيل",
+        "newVirtual": "غرفة افتراضية جديدة",
+        "virtual": {
+            "deleteRoom": "حذف الغرفة الإفتراضية",
+            "editRoom": "تعديل الغرفة الإفتراضية",
+            "copyLink": "نسخ رابط الغرفة الافتراضية"
+        },
+        "save": "حفظ"
+    },
+    "conversationInfo": {
+        "email": "البريد الإلكتروني",
+        "name": "الاسم",
+        "status": "الحالة",
+        "messages": "الرسائل",
+        "title": "العنوان",
+        "topic": "الموضوع",
+        "actionAccordionTitle": "الإجراءات",
+        "info": "المعلومات"
+    },
+    "settings": {
+        "notifications": {
+            "title": "إعلامات",
+            "subtitle": {
+                "general": "عام",
+                "waitingRoom": "إشعارات الدخول إلى غرفة الانتظار"
+            },
+            "toggleSounds": {
+                "desktop": "تمكين صوت إشعارات سطح المكتب",
+                "waitingRoom": "تمكين صوت الإشعارات"
+            },
+            "checkbox": {
+                "waitingRoom": "السماح بالإشعارات",
+                "desktop": "السماح بإشعارات سطح المكتب"
+            },
+            "description": "قم بتعيين إعدادت إشعارات الدردشات."
+        },
+        "profile": {
+            "title": "ملف التعريف",
+            "errorGenericResponse": "حدث خطأ ما. يرجى إعادة المحاولة",
+            "description": "اختر الصورة الرمزية التي سوف يراها المستخدمون الآخرون، وسيتم توسيط الصورة تلقائيًا.",
+            "pictureSizeTooLarge": "حدث خطأ ما، تذكر أن الحد الأقصى لحجم صورة الصورة الرمزية هو {{size}} كيلوبايت",
+            "statusLabel": "ستظهر حالتك هنا",
+            "updatedPictureCorrectly": "تم تحميل الصورة الرمزية الجديدة بنجاح",
+            "deletedUserImageCorrectly": "تم إعادة تعيين الصورة الرمزية بنجاح إلى الصورة الأصلية",
+            "maximumDimension": "الحجم الأقصى : {{size}} كيلوبايت"
+        },
+        "export": {
+            "filterInput": "قائمة التصفية",
+            "emptySpace": {
+                "firstAccess": {
+                    "callToAction": "انتقل إلى الدردشات وابدأ التعاون!",
+                    "description": "ستظهر محادثاتك الفردية ومجموعاتك مدرجة هنا.",
+                    "title": "لا يوجد شيء هناك."
+                },
+                "noMatch": {
+                    "description": "لا يوجد تطابقات لهذا البحث في الدردشات الحالية لديك.",
+                    "title": "حاول استعلامًا آخر."
+                }
+            },
+            "caption": "قد يستغرق تصدير الدردشات التي تحتوي على قدر كبير من المحتوى بعض الوقت.",
+            "title": "تصدير الدردشة",
+            "action": "تصدير الدردشة المحددة",
+            "tooltip": {
+                "noOneSelected": "حدد إحدى الدردشات الخاصة بك لتصديرها",
+                "ongoingExport": "لقد قمت بالفعل بتصدير الدردشة، انتظر حتى تنتهي عملية التصدير."
+            },
+            "subHead": "اختر إحدى محادثاتك لتصدير الرسائل إلى ملف نصي. تذكر أنك مسؤول عن كيفية استخدام البيانات المصدرة.",
+            "description": "أثناء عملية التصدير، يمكنك تصفح كاربونيو دون قلق. ولكن، إذا قمت بتحديث الصفحة، فسيتم قطع عملية التصدير.",
+            "snackbar": {
+                "success": "تم تصدير الدردشة بنجاح، تحقق من مجلد التنزيلات الخاصة بك!"
+            }
+        },
+        "title": "إعدادات الدردشات",
+        "meetings": {
+            "title": "الاجتماعات",
+            "description": "اضبط إعدادات الصوت والصورة الخاصة بك للدخول إلى الاجتماعات. يمكنك دائمًا تخصيص الإعدادات قبل الانضمام إلى كل اجتماع."
+        },
+        "room": {
+            "deletedImageCorrectly": "تم إعادة تعيين الصورة الرمزية للمجموعة بنجاح إلى الصورة الأصلية",
+            "deletedUserImageCorrectly": "تم إعادة تعيين الصورة الرمزية بنجاح إلى الصورة الأصلية",
+            "pictureSizeTooLarge": "حدث خطأ ما، تذكر أن الحد الأقصى لحجم صورة الرمز الخاصة بالمجموعة هو {{size}} ميجابايت",
+            "updatedPictureCorrectly": "تم تحميل الصورة الرمزية الجديدة بنجاح"
+        },
+        "save": "تم حفظ التعديلات بشكل صحيح",
+        "recording": {
+            "title": "التسجيل",
+            "description": "قم بتعيين مجلد مخصص لحفظ تسجيلات الاجتماعات التي توقفها.",
+            "inputLabel": "مجلد الحفظ",
+            "browseAction": "تصفح",
+            "resetAction": "إعادة ضبط",
+            "dialog": {
+                "title": "حدد المجلد"
+            },
+            "homeFolder": "المجلد الرئيسي"
+        }
+    },
+    "status": {
+        "online": "متصل",
+        "lastSeen": "آخر ظهور {{lastSeen}}",
+        "offline": "غير متصل",
+        "you": "أنت",
+        "areTyping": "يكتب…",
+        "goToPrivateChat": "انتقل إلى الدردشة الخاصة لإرسال رسالة شخصية",
+        "isTyping": "يكتب…",
+        "Anonymous": "مستخدم مجهول",
+        "numberOfPeopleAreTyping": "{{numberOfUsers}} من الأشخاص يكتبون…",
+        "nameAndNumberOfPeopleAreTyping": "{{userName}} و{{numberOfUsers}} آخرين يكتبون…"
+    },
+    "tooltip": {
+        "clear": "مسح",
+        "goToPrivateChat": "انتقل إلى الدردشة الخاصة",
+        "messageComposer": "مؤلف الرسالة",
+        "close": "أغلق",
+        "selectEmoji": "إختر الرمز التعبيري -إيموجي-",
+        "sendMessage": "أرسل رسالة",
+        "reactions": "ردود الفعل",
+        "moreReactions": "المزيد من ردود الفعل",
+        "unpinVideo": "إلغاء تثبيت الصور المتحركة (الفيديو)",
+        "uploading": "جاري التحميل",
+        "expandSidebar": "توسيع الشريط الجانبي",
+        "forwardedMessage": "الرسالة المعاد توجيهها من دردشة أخرى",
+        "iAmModerator": "أنت المشرف",
+        "messageRead": "مقروءة",
+        "userAvatar": {
+            "updateAvatar": "تحديث الصورة الرمزية",
+            "resetAvatar": "إعادة تعيين الصورة الرمزية",
+            "uploadAvatar": "تحميل الصورة الرمزية"
+        },
+        "youAreAlreadyMuted": "تم كتم صوتك",
+        "muteForAll": "كتم الصوت للجميع",
+        "bottomOfList": "أسفل القائمة",
+        "collapseCarousel": "طي",
+        "collapseSidebar": "طي الشريط الجانبي",
+        "demoteModerator": "تخفيض رتبة المشرف",
+        "disableModalButton": "اختر عنوان واحد على الأقل",
+        "leaveAndDelete": "مغادرة وحذف الدردشة",
+        "leaveConversation": "مغادرة المجموعة",
+        "memberIsModerator": "هذا العضو هو المشرف",
+        "messageActions": "إجراءات الرسالة",
+        "messageReceived": "مستلمة",
+        "messageSent": "مرسلة",
+        "participantMuted": "تم كتم صوت هذا المشارك",
+        "pending": "قيد الانتظار",
+        "pinVideo": "تثبيت الفيديو",
+        "promoteModerator": "الترقية لمشرف",
+        "promoteSomeoneElseToModerator": "قبل المغادرة يجب عليك ترقية شخص آخر ليكون مشرف",
+        "removeToAddNewOne": "أزل شخص لإضافة أعضاء جدد",
+        "room": {
+            "resetPicture": "إعادة تعيين الصورة",
+            "updatePicture": "تحديث الصورة",
+            "uploadPicture": "تحميل الصورة"
+        },
+        "scrollDown": "انتقل تحت",
+        "scrollUp": "انتقل فوق",
+        "topOfList": "أعلى القائمة",
+        "writeToSend": "اكتب رسالة لإرسالها",
+        "expandCarousel": "توسيع",
+        "showConversationList": "إظهار قائمة الدردشة",
+        "uploadAttachment": "تحميل مرفق",
+        "virtualActions": "إجراءات الغرفة الافتراضية",
+        "moreActions": "المزيد من الإجراءات"
+    },
+    "attachments": {
+        "attachLinkFiles": "إرفاق رابط عام من الملفات",
+        "addFromLocal": "أضف من جهازك",
+        "stopUpload": "إيقاف التحميل",
+        "dragAndDrop": "وضع السحب والإفلات",
+        "dropHereDescription": "قم بإسقاط مرفقاتك هنا لإضافتها بسرعة إلى هذه الدردشة",
+        "errorUploadingFile": "لقد حدث خطأ أثناء تحميل {{file}}",
+        "integrations": {
+            "chooseFile": "اختر الملف",
+            "shareLink": "مشاركة الرابط العام"
+        },
+        "uploadAborted": "لقد تم مقاطعة التحميل",
+        "upload": {
+            "tooLarge": "الصورة المحددة كبيرة جدًا. يُرجى تحميل ملف أصغر من {{size}} ميجابايت.",
+            "genericError": "حدث خطأ أثناء تحميل الصورة. يُرجى المحاولة مرة أخرى."
+        }
+    },
+    "external": {
+        "nobodyInTheRoom": "يبدو أنه لا يوجد أحد في هذه الغرفة",
+        "roomIsEmpty": "هذه الغرفة فارغة"
+    },
+    "feedback": {
+        "notificationsActivatedForThisChat": "الإشعارات نُشطت لهذه الدردشة",
+        "notificationsMutedForThisChat": "الإشعارات كُتمت لهذه الدردشة",
+        "historyCleared": "تم مسح التاريخ بنجاح!",
+        "messageCopied": "تم نسخ الرسالة",
+        "networkProblem": {
+            "websocket": "لقد حدث خطأ أثناء الاتصال بمنفذ الويب -WEBSOCKET-",
+            "wsc": "لقد حدث خطأ أثناء الاتصال بـ WSC",
+            "xmpp": "لقد حدث خطأ أثناء الاتصال بـ XMPP"
+        },
+        "networkProblems": "قد تكون هناك مشاكل عند استخدام هذه الوحدة، يرجى محاولة تحديث الصفحة.",
+        "connectionReestabilished": "تم إعادة الاتصال، ويمكن أن يستمر الاجتماع دون انقطاع."
+    },
+    "meeting": {
+        "interactions": {
+            "cameraEnabled": "الكاميرا ممكنةٌ",
+            "cameraDisabled": "الكاميرا معطلةٌ",
+            "disableMicrophone": "تعطيل لاقط الصوت (ميكروفون)",
+            "cinemaView": "العرض السينمائي",
+            "disableScreen": "تعطيل مشاركة الشاشة",
+            "enableCamera": "تمكين آلة التصوير ( الكاميرا)",
+            "leaveMeeting": "مغادرة الاجتماع",
+            "userHint": "قم بتشغيل آلة التصوير (الكاميرا) لتحديد تأثير الصورة المتحركة (الفيديو)",
+            "stopMic": "إيقاف اختبار لاقط الصوت",
+            "leaveConfirmation": "هل تريد مغادرة الاجتماع؟",
+            "title": {
+                "devices": "اﻷجهزة",
+                "videoEffect": "مؤثرات الصورة المتحركة ( الفيديو)"
+            },
+            "option": {
+                "removeBlur": "إزالة تأثير التمويه",
+                "applyBlur": "تطبيق تأثير التمويه"
+            },
+            "disableCamera": "تعطيل آلة التصوير (الكاميرا)",
+            "microphoneDisabled": "تم تعطيل لاقط الصوت (مايكروفون)",
+            "microphoneEnabled": "تم تمكين لاقط الصوت (ميكروفون)",
+            "playMic": "بدء اختبار لاقط الصوت",
+            "selectedDeviceTooltip": "الجهاز المحدد",
+            "disableFullScreen": "تعطيل ملء الشاشة",
+            "enableFullScreen": "تمكين ملء الشاشة",
+            "enableScreen": "تمكين مشاركة الشاشة",
+            "enableMicrophone": "تمكين لاقط الصوت (ميكروفون)",
+            "gridView": "العرض الشبكي",
+            "disabled": "هناك مشاكل في الاتصال، يرجى المحاولة مرة أخرى لاحقًا.",
+            "unknownDevice": "جهاز غير معروف",
+            "handDown": "اخفض يدك",
+            "handUp": "ارفع يدك",
+            "browserPermission": "منح صلاحيات المتصفح لتمكين الموارد"
+        },
+        "sidebar": {
+            "waitingList": "قائمة الانتظار",
+            "waitingCaption": "في انتظار الدخول",
+            "tooltip": {
+                "waitingAccept": "السماح للمستخدم بالدخول",
+                "waitingReject": "رفض المستخدم",
+                "lowerUserHand": "خفض يد {{memberName}}"
+            },
+            "recording": {
+                "title": "التسجيل",
+                "moderatorInfo": "بدأ بالتسجيل",
+                "action": {
+                    "start": "بدء التسجيل",
+                    "stop": "إيقاف التسجيل"
+                },
+                "description": "سيتم حفظ التسجيل في مساحة الملفات الخاصة بالمشرف الذي أوقفه.",
+                "additionalDescription": "إذا حدث خطأ ما، سيتم حفظ التسجيل في مساحة الملفات الخاصة بالمشرف الذي بدأه."
+            },
+            "lowerAllHands": "اخفض جميع الأيدي المرفوعة",
+            "raiseHand": "{{numberOfHandRaised}} يد/أيد مرفوعة"
+        },
+        "expandChat": "توسيع الدردشة",
+        "waitingRoom": {
+            "readyHint": "سوف تدخل الاجتماع بعد لحظات",
+            "setInputs": "قم بضبط أجهزة الإدخال الخاصة بك عن طريق اختيارها من القائمة المنسدلة",
+            "welcomeCaption": "عندما تكون مستعدًا، إجعل نفسك مرتاحًا.",
+            "nextStep": "سيسمح لك المنسق بالدخول إلى الاجتماع في أقرب وقت ممكن.",
+            "userIsReady": "أنت جاهز!",
+            "hangUp": "أنه",
+            "ready": "جاهز للمشاركة",
+            "readyCaption": "كل شيء جاهز! إجعل نفسك مرتاحًا.",
+            "title": "كيف تريد الانضمام إلى الاجتماع {{meeting Name}}؟",
+            "welcomeHint": "انقر على \"جاهز للمشاركة\" للدخول إلى الاجتماع"
+        },
+        "activeMeetingTooltip": "هناك اجتماع نشط لهذه الدردشة",
+        "joinMeetingDescription": "كيف تريد الانضمام إلى هذا الاجتماع؟",
+        "newMeetingNotification": {
+            "userIsInvitingYou": "<strong>{{name}}</strong> يدعوك",
+            "sendMessage": "أرسل رسالة",
+            "writeAMessageToSendIt": "اكتب رسالة لإرسالها",
+            "sendAQuickMessage": "أرسل رسالة سريعة"
+        },
+        "noTwoActiveSession": "لا يمكن أن تتواجد جلستان نشطتان في نفس الاجتماع معًا",
+        "waitingParticipants": "في انتظار المشاركين للانضمام…",
+        "virtual": {
+            "deleteTooltip": "حذف الغرفة الافتراضية",
+            "createTooltip": "إنشاء غرفة افتراضية جديدة",
+            "deleteSnackbar": "تم حذف الغرفة الافتراضية بنجاح",
+            "deleteModalTitle": "حذف الغرفة الافتراضية {{roomName}}",
+            "creationInput": "اسم الغرفة الافتراضية",
+            "nameRequiredTooltip": "اسم الغرفة الافتراضية مطلوب",
+            "invalidNameTooltip": "اسم غير صالح",
+            "copyLinkSnackbar": "تم نسخ رابط الغرفة الافتراضية",
+            "buttonLabel": "غرفك الافتراضية",
+            "emptyState": "ستظهر هنا الغرف الافتراضية التي قمت بإنشائها.",
+            "deleteModalDescription": "أنت تقوم بحذف هذه الغرفة الافتراضية، إذا كانت تحتوي على اجتماعات نشطة، فسيتم إيقافها ولن يتمكن أي شخص من الوصول إلى الغرفة بعد الآن. هل تريد المتابعة؟",
+            "participants": {
+                "onlyUser": "أنت المشارك النشط الوحيد.",
+                "singleActive": "مشارك واحد نشط.",
+                "userWithOthers": "أنت و{{number Of Participants}} من المشاركين النشطين الآخرين.",
+                "multipleActive": "{{numberOfParticipants}} من المشاركين النشطين.",
+                "widget": "المشاركين النشطين:"
+            },
+            "startPrompt": "ابدأ اجتماعًا في هذه الغرفة الافتراضية.",
+            "modal": {
+                "description": "أعط هذه الغرفة اسمًا واضحًا حتى يتمكن الحضور من معرفة ما يتوقعون الاجتماع بشأنه.",
+                "invalidNameCaption": "الرجاء إدخال اسم أقصر.",
+                "moderator": {
+                    "description": "أنت من سيدير هذه الغرفة الافتراضية. سيتم إضافة المشرف الإضافي كمتعاون بنفس الامتيازات.",
+                    "input": "مشرفو الغرفة الافتراضية"
+                },
+                "edit": {
+                    "tile": "عدل الغرفة الإفتراضية \"{{roomName}}\"",
+                    "title": "عدل الغرفة الإفتراضية \"{{roomName}}\""
+                }
+            },
+            "moderators": {
+                "onlyUser": "أنت المشرف الوحيد.",
+                "onlyModerator": "هو المشرف الوحيد.",
+                "singleAdditional": "ومشرف آخر.",
+                "multipleAdditional": "و <strong>{{numberOfModerators}} مشرف/مشرفين</strong> آخرين.",
+                "widget": "المشرفون على الغرفة الافتراضية:"
+            },
+            "newRoom": "إنشاء غرفة افتراضية جديدة"
+        },
+        "infoPage": {
+            "title": {
+                "rejected": "لقد تم رفض دخولك",
+                "meetingNotFound": "الاجتماع الذي تبحث عنه غير موجود",
+                "hangUp": "لقد غادرت غرفة الانتظار!",
+                "generalError": "آآآه! لقد غادرت الاجتماع.",
+                "notAuthenticatedUser": "أنت غير موثق",
+                "invalidWaiting": "لا يوجد مشرفين في الاجتماع"
+            },
+            "slogan": {
+                "generalError": "من فضلك حاول الانضمام مرة أخرى",
+                "hangUp": "ربما في المرة القادمة",
+                "meetingNotFound": "حاول لاحقا",
+                "invalidWaiting": "حاول مرة أخرى لاحقًا",
+                "rejected": "ربما في المرة القادمة",
+                "notAuthenticatedUser": "سجل الدخول للوصول إلى الاجتماع"
+            },
+            "description": {
+                "generalError": "لقد حدث خطأ ما.",
+                "hangUp": "نتطلع إلى رؤيتكم تشاركون في الاجتماعات المستقبلية",
+                "meetingNotFound": "يرجى التحقق من رابط الاجتماع والمحاولة مرة أخرى",
+                "rejected": "لقد قرر المشرفون منعك من الوصول إلى الاجتماع",
+                "notAuthenticatedUser": "لا يمكنك الانضمام إلى الاجتماع إذا لم يتم التحقق من هويتك باستخدام حسابك",
+                "invalidWaiting": "يجب أن تتم الموافقة عليك من قبل المشرف للانضمام إلى هذا الاجتماع."
+            },
+            "feedback": {
+                "caption": "يساعدنا على الاستمرار في التحسين :)",
+                "description": "رأيك مهم لنا!",
+                "title": "أخبرنا ما رأيك في تجربتك مع نظام الاجتماعات.",
+                "thankYou": "شكرا على تعليقاتك!"
+            }
+        },
+        "rejoinMeeting": "إعادة الانضمام إلى الاجتماع",
+        "collapseParticipantsMeetingTooltip": "طوي قائمة المشاركين",
+        "ongoingOneToOneMeetingTooltip": "لديك بالفعل اجتماع نشط مع {{name}}",
+        "setInputDescription": "قم بضبط أجهزة الإدخال الخاصة بك عن طريق اختيارها من القائمة المنسدلة",
+        "tooltip": {
+            "activeSessionTooltip": "لديك جلسة نشطة في هذا الاجتماع"
+        },
+        "startModal": {
+            "enterRoomMeetingTitle": "المشاركة في الاجتماع {{meetingTitle}}",
+            "audioAndVideoLoading": "جاري تحميل اﻷجهزة",
+            "enterOneToOneMeetingTitle": "انضم إلى الاجتماع {{meetingTitle}}"
+        },
+        "collapseChat": "انهيار الدردشة",
+        "continueActiveSession": "متابعة الاجتماع في النافذة الجديدة",
+        "snackbar": {
+            "waitingInfo": "يبدو أن هناك شخصًا في غرفة انتظار {{roomName}}.",
+            "autoHandDown": "يبدو أنك تقول شيئًا ، لذلك سوف يتم خفض يدك.",
+            "someoneRaisedHand": "رفع أحدهم يده",
+            "handLoweredByModerator": "لقد خفض أحد المشرفين يدك"
+        },
+        "browserNotification": {
+            "waitingMessage": "المستخدم الجديد ينتظر الدخول إلى الاجتماع"
+        },
+        "extendChat": "تمديد الدردشة",
+        "joinMeeting": "انضم إلى الاجتماع",
+        "expandParticipantsListTooltip": "توسيع قائمة المشاركين",
+        "noMoreActiveSession": "لا يمكن أن يكون هناك أكثر من جلسة نشطة لنفس الاجتماع",
+        "restartMeeting": "إعادة الاجتماع",
+        "startMeeting": "بدء الاجتماع",
+        "minimizeChat": "تقليل الدردشة",
+        "ongoingGroupMeetingTooltip": "أنت مشارك بالفعل في هذا الاجتماع",
+        "openedInAnotherWindow": "هذا الاجتماع مفتوح مسبقاً في نافذة أخرى",
+        "presentActiveSession": "هناك جلسةٌ نشطةٌ أخرى",
+        "participantsList": {
+            "title_zero": "0 مشارك في الإجتماع",
+            "title_one": "1 مشارك في الإجتماع",
+            "title_two": "مشاركان {{count}} في الإجتماع",
+            "title_few": "{{count}} مشاركون في الإجتماع",
+            "title_many": "{{count}} مشارك في الإجتماع",
+            "title_other": "{{count}} مشارك في الإجتماع"
+        },
+        "recordingModal": {
+            "description": "سوف تقوم بإيقاف التسجيل. يمكنك بدء تسجيل جديد في أي وقت.",
+            "caption": "سيتم حفظ التسجيل في المجلد {{folderName}} في الملفات. انتقل إلى الإعدادات > الدردشات > التسجيل لتغيير مجلد الحفظ.",
+            "title": "إيقاف التسجيل",
+            "inputLabel": "اسم التسجيل",
+            "confirmationAction": "قف",
+            "requiredNameError": "اسم ملف التسجيل مطلوب",
+            "exceededCharsError": "يجب ألا يتجاوز اسم ملف التسجيل 128 حرفًا"
+        },
+        "visualEffects": {
+            "title": "المؤثرات البصرية",
+            "default": "بدون",
+            "blur": "ضبابي"
+        },
+        "recordingStart": {
+            "successSnackbar": {
+                "participants": "بدأ {{userName}} تسجيل هذا الاجتماع",
+                "starter": "لقد بدأت تسجيل هذا الاجتماع"
+            },
+            "failureSnackbar": "لا يمكن البدء بالتسجيل، يرجى الاتصال بمسؤول النظام الخاص بك."
+        },
+        "recordingStop": {
+            "failureSnackbar": "ليس من الممكن إيقاف التسجيل، يرجى الاتصال بمسؤول النظام الخاص بك.",
+            "successSnackbar": {
+                "stopper": "ستجد {{recordingName}} في{{folderName}} بمجرد توفره",
+                "participants": "أوقف {{userName}} تسجيل هذا الاجتماع"
+            }
+        },
+        "durationTooltip": "مدة الاجتماع",
+        "recordingHint": "يتم تسجيل هذا الاجتماع",
+        "pip": {
+            "noTalking": "لا أحد يتحدث الآن.",
+            "trigger": "تشغيل الهوية الشخصية -PiP-",
+            "close": "إيقاف الهوية الشخصية -PiP-",
+            "speaking": "{{userName}} يتحدث."
+        }
+    },
+    "message": {
+        "edited": "محررةٌ",
+        "deletedMessage": "الرسالة محذوفة",
+        "draft": "مسودة",
+        "forwardedMultipleTimes": "تم إعادة توجيهها عدة مرات",
+        "originallySentBy": "<strong>أرسلت بواسطة:</strong> {{forwardUsername}} ({{messageDate}} - {{messageTime}})"
+    },
+    "notification": {
+        "meeting": {
+            "ended": "انتهى الاجتماع"
+        }
+    },
+    "tryLater": "حاول لاحقا",
+    "thanksForParticipating": "شكرا على المشاركة",
+    "affiliationMessages": {
+        "oneToOneCreated": "تم إنشاء دردشة جديدة!",
+        "member": {
+            "Removed": "{{userName}} لم يعد عضوًا في {{roomName}}.",
+            "Added": "تمت إضافة {{userName}} إلى {{roomName}}."
+        },
+        "user": {
+            "Removed": "أنت لم تعد عضوًا في {{roomName}}.",
+            "Added": "لقد تمت إضافتك إلى {{roomName}}."
+        },
+        "groupCreated": "{{roomName}} أنشأت!"
+    },
+    "keepInTouchWithColleagues": "ابق على تواصل مع زملائك أو انضم إلى غرف اجتماعات مجموعاتك",
+    "date": {
+        "today": "اليوم",
+        "yesterday": "الأمس"
+    },
+    "conversation": {
+        "emptyListDescription": "ستظهر الدردشات والمجموعات مدرجة هنا",
+        "longCaption": {
+            "modal": {
+                "action": "أرفق على أية حال",
+                "title": "الرسالة طويلة جدًا لا يمكن شرحها",
+                "description": "هذا النص طويل جدًا ولا يمكن استخدامه كعنوان مرفق.",
+                "additionalDetails": "إذا تابعت العملية، سيتم إزالة الفائض من النص الأصلي. هل تريد المتابعة؟"
+            }
+        },
+        "emptyListTitle": "هذه القائمة فارغة",
+        "keepInTouchTitle": "دعونا نبقى على تواصل!",
+        "mockCreateChatTitle": "إنشاء محادثة جديدة باستخدام زر الإنشاء",
+        "newMessage": "رسالة جديدة",
+        "newMessages": "الرسائل الجديدة",
+        "selectionMode": {
+            "maxSelected": "لقد وصلت إلى الحد الأقصى لعدد الرسائل التي يمكن إعادة توجيهها في المرة الواحدة. قم بإلغاء تحديد رسالة لإعادة التوجيه.",
+            "multipleForward": "إعادة توجيه {{numberOfMessages}} رسالة",
+            "exit": "الخروج من وضع الاختيار"
+        },
+        "displayer": {
+            "title": "اختر دردشة لبدء إرسال الرسائل",
+            "description": "التفاعل والتواصل والتعاون مع زملائك من خلال مشاركة المعلومات والمرفقات."
+        },
+        "emptyList": {
+            "displayer": {
+                "title": "إنشاء محادثة جديدة باستخدام زر الإنشاء",
+                "description": "عند إنشاء دردشة سيكون لديك إمكانية اختيار أكثر من شخص وإنشاء مجموعة."
+            },
+            "list": {
+                "title": "لا يوجد شيء هناك",
+                "description": "ستظهر الدردشات والمجموعات مدرجة هنا."
+            }
+        }
+    },
+    "chat": "دردشة",
+    "conversationFilter": {
+        "label": "اكتب لقائمة التصفية",
+        "filterTooltip": "قائمة التصفية",
+        "closeTooltip": "إغلاق التصفيات"
+    },
+    "editModal": {
+        "confirm": "تعديل التفاصيل",
+        "confirmDisabled": "لم تغير شيئا",
+        "errorDisabled": "التحقق من المعلومات المدخلة",
+        "groupNameDetails": "مطلوب ويعرف المجموعة",
+        "nameTooLong": "الحد الأقصى لطول العنوان هو 128 حرفًا",
+        "nameTooShort": "العنوان هو معلومة أساسية",
+        "topicTooLong": "الحد الأقصى لطول الموضوع هو 256 حرفًا",
+        "groupDescriptionDetails": "يصف موضوع المجموعة"
+    },
+    "appointment": {
+        "input": {
+            "defaultValue": "لم يتم تحديد غرفة افتراضية.",
+            "limitedOption": "الوصول محدود",
+            "label": "غرفة افتراضية"
+        },
+        "placeholder": {
+            "title": "بإمكانك الذهاب إلى الدردشات وإنشاء غرفة افتراضية لاستضافة موعدك.",
+            "description": "ستجد غرفك الافتراضية هنا عند عودتك."
+        },
+        "virtual": {
+            "managementHint": "يمكنك تعديل أو حذف غرفك الافتراضية في وحدة الدردشة."
+        }
+    },
+    "configurationMessages": {
+        "user": {
+            "roomTopicChanged": "لقد قمت بتغيير موضوع {{roomName}} في \"<i>{{topicName}}</i>\".",
+            "roomNameChanged": "لقد قمت بتغيير عنوان هذه المجموعة في \"<i>{{roomName}}</i>\".",
+            "roomPictureDeleted": "لقد قمت باستعادة الصورة الافتراضية لـ {{roomName}}.",
+            "roomPictureUpdated": "لقد قمت بتغيير صورة {{roomName}}.",
+            "roomTopicRemoved": "لقد قمت بإزالة موضوع {{roomName}}."
+        },
+        "member": {
+            "roomTopicChanged": "قام {{name}} بتغيير موضوع {{roomName}} في \"<i>{{topicName}}</i>\".",
+            "roomPictureDeleted": "قام {{name}} باستعادة الصورة الافتراضية لـ {{roomName}}.",
+            "roomNameChanged": "قام {{name}} بتغيير عنوان هذه المجموعة في \"<i>{{roomName}}</i>\".",
+            "roomPictureUpdated": "{{name}} قام بتغيير صورة {{room Name}}.",
+            "roomTopicRemoved": "قام {{name}} بإزالة موضوع {{roomName}}."
+        }
+    },
+    "readOnly": {
+        "toBeMigrate": {
+            "title": "تكرار إلى وحدة الدردشات الجديدة",
+            "callToAction": "نسخ المجموعة",
+            "description": "يؤدي هذا الإجراء إلى إنشاء نسخة من المجموعة، بما في ذلك عنوانها وأعضائها ودور المشرف."
+        },
+        "modal": {
+            "subtitle": "أنت على وشك إنشاء نسخة من المجموعة في وحدة الدردشات الجديدة.",
+            "callToAction": "أكمل",
+            "caption": "بمجرد اكتمال النسخة، سيتم إعادة توجيهك تلقائيًا إلى الوحدة الجديدة.",
+            "title": "إنشاء نسخة من المجموعة \"{{roomName}}\"",
+            "warning": "هام: أنت تقوم بنسخ المجموعة ومعها العنوان والأعضاء ودور المشرف. <strong>لا يؤدي</strong> هذا الإجراء إلى إنشاء نسخة من <strong>سجل المحادثة.</strong>"
+        },
+        "alreadyMigrate": {
+            "title": "هذه المجموعة مكررة بالفعل",
+            "callToAction": "عرض في وحدة الدردشات الجديدة",
+            "description": "انقر فوق الزر لإعادة توجيهك إلى الوحدة الجديدة واستخدام النسخة المكررة من هذه المجموعة."
+        },
+        "feedback": {
+            "error": "حدث خطأ ما، يرجى المحاولة مرة أخرى أو إعادة تحميل الصفحة."
+        },
+        "room": {
+            "toBeMigrate": {
+                "description": "يؤدي هذا الإجراء إلى تحويل هذا العنصر إلى مجموعة، ونسخ عنوانه، وموضوعه، وأعضائه، ودور المشرف.",
+                "title": "تحويل إلى مجموعة في الوحدة الجديدة",
+                "callToAction": "تحويل إلى المجموعة",
+                "tooltip": "يجب أن يكون هناك عضوين على الأقل معك.",
+                "moreMembersNeeded": "لتحويل هذا العنصر إلى مجموعة، يجب أن يتضمن عضوين آخرين على الأقل بالإضافة إليك."
+            },
+            "modal": {
+                "warning": "هام: أنت تقوم بإنشاء مجموعة جديدة سيكون لها نفس العنوان والموضوع والأعضاء ودور المشرف مثل العنصر الأصلي. ومع ذلك، فإن هذا الإجراء <strong>لا ينشئ</strong> نسخةمن <strong>سجل المحادثة.</strong>",
+                "caption": "بمجرد اكتمال التحويل، سيتم إعادة توجيهك تلقائيًا إلى الوحدة الجديدة.",
+                "title": "تحويل \"{{roomName}}\" إلى مجموعة.",
+                "subtitle": "أنت على وشك تحويل هذا العنصر إلى مجموعة في وحدة الدردشات الجديدة."
+            },
+            "alreadyMigrate": {
+                "description": "انقر فوق الزر لإعادة توجيهك إلى الوحدة الجديدة واستخدم النسخة المكررة من هذا العنصر.",
+                "title": "لقد تم تحويل هذا العنصر مسبقاً"
+            }
+        }
+    },
+    "readBy": {
+        "title": "تمت رؤيته من:"
+    },
+    "welcomePage": {
+        "loginButton": "انتقل إلى صفحة تسجيل الدخول",
+        "blob": "مرحباً!",
+        "loginDescription": "اختر ما إذا كنت تريد الذهاب إلى صفحة تسجيل الدخول للدخول أو مجرد الوصول إلى الاجتماع باستخدام اسمك.",
+        "loginTitle": "هل لديك حساب؟",
+        "description": "كيف تحب أن تقدم نفسك؟",
+        "nameInput": "اكتب هنا اسمك",
+        "joinButton": "انضم إلى الاجتماع",
+        "journeyDescription": "سيتم إعادة توجيهك إلى غرفة الانتظار لحين موافقة المشرف على دخولك."
+    },
+    "browserNotification": {
+        "reaction": {
+            "group": "رد {{userName}} على رسالتك بـ:",
+            "chat": "رد على رسالتك بـ:"
+        }
+    },
+    "modal": {
+        "muteForAllDescription": "من خلال كتم صوت المستخدم، لن يتمكن جميع المشاركين من سماعه. فقط المستخدم الذي تم كتم صوته يمكنه إلغاء كتم صوته. هل تريد المتابعة؟",
+        "clearHistoryDescription": "أنت تقوم بتنظيف سجل الدردشة الخاص بك، يرجى ملاحظة أن هذا الإجراء لا رجعة فيه. سيتم حذف السجل بالنسبة لك وليس بالنسبة للأعضاء الآخرين.",
+        "creation": {
+            "contactList": "حدد أكثر من عنوان لإنشاء مجموعة",
+            "description": "الدردشات عبارة عن محادثات فردية تساعدك على البقاء على اتصال بجهات الاتصال لديك. يمكنك إنشاء مجموعة من خلال تضمين أكثر من عنوانين",
+            "addUserLimit": {
+                "limitReached": "لقد قمت بتحديد الحد الأقصى لعدد الأعضاء للمجموعة",
+                "users_zero": "يمكنك إضافة عضو أخير",
+                "users_one": "يمكنك إضافة عضو 1 أخير",
+                "users_two": "يمكنك إضافة عضوين 2 أخيرين",
+                "users_few": "يمكنك إضافة {{count}} أعضاء أخيرين",
+                "users_many": "يمكنك إضافة {{count}} عضو أخر",
+                "users_other": "يمكنك إضافة {{count}} عضو أخر"
+            },
+            "inputPlaceholder": "ابدأ الكتابة أو اختر عنوانًا",
+            "newChat": "دردشة جديدة",
+            "newGroup": "مجموعة جديدة"
+        },
+        "deleteMessageTitleDescription": "أنت تقوم بحذف الرسالة، ولن تكون متاحة بعد الآن",
+        "deleteRoom": "حذف الغرفة",
+        "forward": {
+            "description": "اختر دردشة مستهدفة لإعادة توجيه الرسالة",
+            "inputPlaceholder": "ابدأ الكتابة أو اختر دردشة",
+            "chooseAtLeastOneChat": "اختر دردشة واحدة على الأقل",
+            "title": "إعادة توجيه الرسالة من {{chatName}}"
+        },
+        "leaveAndDelete": "مغادرة المجموعة وحذفها",
+        "leaveGroup": "مغادرة المجموعة",
+        "leaveRoom": "غادر الغرفة",
+        "deleteGroupLabel": "سيؤثر هذا الإجراء على جميع أعضاء المجموعة ولا يمكن التراجع عنه. هل أنت متأكد من أنك تريد حذف هذه المجموعة؟",
+        "deleteGroupMeetingOngoingLabel": "يوجد اجتماع نشط حاليًا. سيؤدي حذف المجموعة إلى إنهاء الاجتماع دون أي تحذير.",
+        "deleteMessageTitle": "حذف الرسالة المحددة؟",
+        "deleteRoomLabel": "هل أنت متأكد من حذف هذه الغرفة؟",
+        "deleteUserDescription": "هل أنت متأكد أنك تريد إزالة هذا العضو؟",
+        "leaveGroupLabel": "هل أنت متأكد من أنك تريد مغادرة هذه المجموعة؟",
+        "leaveRoomLabel": "هل أنت متأكد من أنك تريد مغادرة هذه الغرفة؟",
+        "removeMember": "إزالة عضو",
+        "showPreviousConversationHistory": "إظهار سجل الدردشة السابقة",
+        "deleteGroup": "حذف المجموعة"
+    },
+    "participantsList": {
+        "searchMembers": "البحث عن الأعضاء",
+        "creationList": {
+            "title": "إنشاء دردشة جديدة مع:",
+            "searchFailure": "يبدو أن هناك مشكلة في بحثك، يرجى المحاولة مرة أخرى.",
+            "loadMore": "إظهار المزيد من المستخدمين"
+        },
+        "noMatch": {
+            "all": "لا يوجد مستخدمون يتطابقون مع هذا البحث في الدردشات الحالية لديك أو في شركتك.",
+            "chatList": "لا يوجد مستخدمين يطابقون هذا البحث في الدردشات الحالية لديك.",
+            "general": "لم يتم العثور على أي نتائج لبحثك، جرب كلمة رئيسية أخرى.",
+            "gal": "لا يوجد عناصر تطابق هذا البحث في شركتك."
+        },
+        "oneMemberAccordionTitle": "عضو واحد",
+        "searchParticipants": "البحث عن المشاركين",
+        "closeSearch": "إغلاق البحث",
+        "moreMembersAccordionTitle": "الأعضاء"
+    },
+    "interactions": {
+        "micDevice": "جهاز اللاقط الصوتي (ميكروفون)",
+        "camDevice": "جهاز آلة التصوير (الكاميرا)"
+    },
+    "snackbar": {
+        "mutedByModerator": "لقد تم كتم صوتك من قبل أحد المشرفين، قم بإلغاء كتم صوتك لتتمكن من التحدث"
+    },
+    "titlePlaceholder": "عنوان مجموعتك",
+    "meetings": {
+        "interactions": {
+            "yourCamIsDisabled": "آلة التصوير (الكاميرا) الخاصة بك مغلقة",
+            "yourMicIsDisabled": "لاقط الصوت (الميكروفون) الخاص بك مغلق"
+        }
+    }
+}

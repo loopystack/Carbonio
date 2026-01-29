@@ -1,0 +1,13 @@
+{
+	"name": "carbonio-auth-ui",
+	"js_entrypoint": "/static/iris/carbonio-auth-ui/8d31188a16d5f548af3a93fa54064eb41f8df495/app.69bcda9b9c0b7a3ffe78.js",
+	"description": "Auth web module",
+	"version": "1.4.5",
+	"commit": "8d31188a16d5f548af3a93fa54064eb41f8df495",
+	"priority": 10,
+	"type": "carbonio",
+	"attrKey": "",
+	"icon": "AuthOutline",
+	"display": "Auth",
+	"sentryDsn": ""
+}

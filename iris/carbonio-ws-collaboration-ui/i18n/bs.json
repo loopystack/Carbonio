@@ -1,0 +1,659 @@
+{
+    "action": {
+        "addAttachment": "Dodaj prilog",
+        "addMoreAttachments": "Dodaj {{counter}} priloga",
+        "addNewMembersTo": "Dodaj nove članove u {{roomName}}",
+        "clearHistory": "Obriši Istoriju",
+        "download": "Preuzmi",
+        "editDetails": "Uredi detalje",
+        "editRoom": "Uredi {{roomName}}",
+        "forwarded": "proslijeđeno",
+        "joinMeeting": "Pridruži se sastanku",
+        "newChat": "Novi Razgovor",
+        "removeUser": "Ukloni",
+        "cancel": "Odustani",
+        "deleteForAll": "Izbriši za sve",
+        "retry": "Pokušaj ponovo",
+        "newVirtual": "Nova Virtualna Soba",
+        "virtual": {
+            "editRoom": "Uredi Virtualnu Sobu",
+            "deleteRoom": "Izbriši Virtualnu Sobu",
+            "copyLink": "Kopirajte link za Virtualnu Sobu"
+        },
+        "addSingleAttachment": "Dodaj {{counter}} prilog",
+        "decline": "Odbij",
+        "declineAll": "Odbij sve",
+        "enter": "Ulaz",
+        "scrollToBottom": "Pomjeri se na dno",
+        "understood": "Razumijem",
+        "save": "Sačuvaj"
+    },
+    "affiliationMessages": {
+        "groupCreated": "{{roomName}} kreiran!",
+        "oneToOneCreated": "Kreiran Novi Razgovor!",
+        "member": {
+            "Added": "{{userName}} je dodan u {{roomName}}.",
+            "Removed": "{{userName}} više nije član {{roomName}}."
+        },
+        "user": {
+            "Added": "Dodani ste u Sobu {{roomName}}.",
+            "Removed": "Više niste član Sobe: {{roomName}}."
+        }
+    },
+    "date": {
+        "today": "Danas",
+        "yesterday": "Jučer"
+    },
+    "attachments": {
+        "dragAndDrop": "Drag&Drop način rada",
+        "dropHereDescription": "Prevuci ovdje dodatke da olakšate njihovo dodavanje u razgovor",
+        "integrations": {
+            "chooseFile": "Izaberi datoteku",
+            "shareLink": "Podijeli javni link"
+        },
+        "errorUploadingFile": "Došlo je do pogreške prilikom postavljanja {{file}}",
+        "uploadAborted": "Otpremanje je prekinuto",
+        "stopUpload": "Zaustavi otpremanje",
+        "upload": {
+            "tooLarge": "Odabrana slika je prevelika. Molimo vas da postavite datoteku manju od {{size}} MB.",
+            "genericError": "Došlo je do pogreške prilikom otpremanja slike. Molimo pokušajte ponovo."
+        }
+    },
+    "chat": "Razgovor",
+    "conversation": {
+        "emptyListTitle": "Ova lista je prazna",
+        "displayer": {
+            "title": "Odaberite razgovor da bi započeli slanje poruka",
+            "description": "Komunikujte, surađujte i dijelite informacije i priloge s kolegama."
+        },
+        "emptyList": {
+            "displayer": {
+                "description": "Prilikom kreiranja razgovora imate mogućnost izabrati više osoba i kreirati grupu.",
+                "title": "Stvorite novi razgovor pomoću opcije Kreiraj"
+            },
+            "list": {
+                "title": "Tamo nema ničega",
+                "description": "Ovdje će biti izlistani Razgovori i Grupe."
+            }
+        },
+        "emptyListDescription": "Ovdje će biti izlistani Razgovori i Grupe",
+        "mockCreateChatTitle": "Stvorite novi razgovor pomoću opcije Kreiraj",
+        "newMessage": "Nova poruka",
+        "newMessages": "Nove Poruke",
+        "selectionMode": {
+            "maxSelected": "Dostigli ste maksimalan broj poruka koje se mogu proslijediti istovremeno. Poništite odabir poruke da promijenite izbor.",
+            "multipleForward": "Proslijedi {{numberOfMessages}} poruke",
+            "exit": "Izađi iz režima odabira"
+        },
+        "longCaption": {
+            "modal": {
+                "title": "Poruka je preduga za opis",
+                "description": "Tekst je predugačak i ne može se koristiti kao opis priloženog dokumenta.",
+                "additionalDetails": "Ako nastavite s operacijom, višak će biti uklonjen iz originalnog teksta. Nastaviti?",
+                "action": "Priloži ipak"
+            }
+        },
+        "keepInTouchTitle": "Ostanimo u kontaktu!"
+    },
+    "conversationInfo": {
+        "messages": "Poruke",
+        "name": "Ime",
+        "status": "Status",
+        "topic": "Tema",
+        "title": "Naslov",
+        "actionAccordionTitle": "Akcije",
+        "email": "Email",
+        "info": "Informacije"
+    },
+    "editModal": {
+        "confirm": "Uredi detalje",
+        "nameTooLong": "Maksimalna dužina naslova je 128 znakova",
+        "topicTooLong": "Maksimalna dužina teme je 256 znakova",
+        "confirmDisabled": "Niste izvršili nikakve promjene",
+        "errorDisabled": "Provjerite unesene informacije",
+        "groupDescriptionDetails": "Opisuje predmet Grupe",
+        "nameTooShort": "Naslov je bitna informacija",
+        "groupNameDetails": "Obavezno je i identifikuje Grupu"
+    },
+    "feedback": {
+        "historyCleared": "Istorija je uspješno očišćena!",
+        "messageCopied": "Poruka kopirana",
+        "networkProblem": {
+            "wsc": "Došlo je do pogreške prilikom povezivanja s WSC-om",
+            "xmpp": "Došlo je do pogreške tokom povezivanja sa XMPP-om",
+            "websocket": "Došlo je do pogreške prilikom povezivanja na WEBSOCKET"
+        },
+        "networkProblems": "Došlo je do problema prilikom korištenja modula, molim vas pokušajte osvježite stranicu.",
+        "connectionReestabilished": "Ponovno je uspostavljena veza, sastanak može nastaviti bez prekida."
+    },
+    "meeting": {
+        "activeMeetingTooltip": "U toku je sastanak za ovaj Razgovor",
+        "continueActiveSession": "Nastavite sastanak u novom prozoru",
+        "expandChat": "Proširi razgovor",
+        "expandParticipantsListTooltip": "Proširi listu učesnika",
+        "extendChat": "Proširi razgovor",
+        "interactions": {
+            "cinemaView": "\"Cinema\" pogled",
+            "disableCamera": "Onemogući kameru",
+            "disableMicrophone": "Onemogući mikrofon",
+            "disableScreen": "Onemogući dijeljenje ekrana",
+            "enableCamera": "Omogući kameru",
+            "enableMicrophone": "Omogući mikrofon",
+            "leaveMeeting": "Napusti sastanak",
+            "microphoneDisabled": "Mikrofon onemogućen",
+            "microphoneEnabled": "Mikrofon omogućen",
+            "playMic": "Pokreni testiranje mikrofona",
+            "stopMic": "Zaustavi testiranje mikrofona",
+            "leaveConfirmation": "Napusti sastanak?",
+            "title": {
+                "devices": "Uređaji",
+                "videoEffect": "Video efekat"
+            },
+            "option": {
+                "applyBlur": "Primijeni efekt zamagljivanja",
+                "removeBlur": "Ukloni efekt zamagljenja"
+            },
+            "enableScreen": "Omogući dijeljenje ekrana",
+            "gridView": "\"Grid\" pogled",
+            "userHint": "Uključite kameru da bi odabrali video efekat",
+            "disabled": "Došlo je do problema sa povezivanjem, molim vas pokušajte kasnije.",
+            "enableFullScreen": "Omogući prikaz na cijelom ekranu",
+            "disableFullScreen": "Onemogući prikaz na cijelom ekranu",
+            "selectedDeviceTooltip": "Odabrani uređaj",
+            "browserPermission": "Dodijelite dozvolu pregledniku kako biste omogućili resurse",
+            "handUp": "Dignite ruku",
+            "handDown": "Spusti ruku",
+            "unknownDevice": "Nepoznati uređaj"
+        },
+        "virtual": {
+            "creationInput": "Naziv Virtualne sobe",
+            "emptyState": "Ovdje će se prikazati Virtualne Sobe koje ste kreirali.",
+            "deleteTooltip": "Izbriši Virtualnu Sobu",
+            "nameRequiredTooltip": "Naziv Virtualne Sobe je obavezan",
+            "createTooltip": "Kreiraj novu Virtualnu Sobu",
+            "copyLinkSnackbar": "Kopiran link Virtualne sobe",
+            "deleteSnackbar": "Virtualna Soba uspješno izbrisana",
+            "deleteModalTitle": "Izbriši Virtualnu Sobu {{roomName}}",
+            "participants": {
+                "onlyUser": "Vi ste jedini aktivan učesnik.",
+                "userWithOthers": "Vi i drugih {{numberOfParticipants}} aktivnih učesnika.",
+                "multipleActive": "Broj aktivnih učesnika {{numberOfParticipants}}.",
+                "widget": "Aktivni učesnici:",
+                "singleActive": "Jedan aktivan učešnik."
+            },
+            "startPrompt": "Pokreni sastanak u ovoj Virtualnoj Sobi.",
+            "moderators": {
+                "onlyUser": "Vi ste jedini moderator.",
+                "widget": "Moderatori Virtualne Sobe:",
+                "multipleAdditional": "i drugih <strong>{{numberOfModerators}} moderatora</strong>.",
+                "onlyModerator": "je jedini moderator.",
+                "singleAdditional": "i još jedan moderator."
+            },
+            "modal": {
+                "invalidNameCaption": "Ime koje unosite mora biti kraće.",
+                "moderator": {
+                    "input": "Moderator Virtualne Sobe",
+                    "description": "Vi ste moderator Sobe. Ostali moderatori će biti dodati kao saradnici sa istim privilegijama."
+                },
+                "description": "Dodijelite Virtualnoj Sobi prepoznatljivo ime kako bi učesnici znali o kojoj tematici se radi.",
+                "edit": {
+                    "tile": "Uredi \"{{roomName}}\" Virtualnu Sobu",
+                    "title": "Uredi \"{{roomName}}\" Virtualnu Sobu"
+                }
+            },
+            "newRoom": "Kreiraj novu Virtualnu Sobu",
+            "buttonLabel": "Vaše Virtualne Sobe",
+            "invalidNameTooltip": "Neispravano ime",
+            "deleteModalDescription": "Brišete Virtualnu Sobu, svi aktivni sastanci će biti zaustavljeni i niko više neće moći pristupiti sobi. Da li želite nastaviti?"
+        },
+        "sidebar": {
+            "waitingList": "Lista čekanja",
+            "tooltip": {
+                "waitingAccept": "Pusti korisnika da uđe",
+                "waitingReject": "Odbij korisnika",
+                "lowerUserHand": "Spusti {{memberName}}-ovu ruku"
+            },
+            "recording": {
+                "title": "Snimanje",
+                "moderatorInfo": "je započeo snimanje",
+                "action": {
+                    "start": "POČNI SNIMANJE",
+                    "stop": "PREKINI SNIMANJE"
+                },
+                "additionalDescription": "Ako dođe do greške, snimanje će biti spremljeno u prostoru Datoteke moderatora koji je pokrenuo snimanje.",
+                "description": "Snimka će biti sačuvana u prostoru Datoteka moderatora koji ga je zaustavio."
+            },
+            "waitingCaption": "Čeka se ulazak",
+            "lowerAllHands": "Spušti sve ruke koje su podignute",
+            "raiseHand": "{{numberOfHandRaised}} podigao ruke"
+        },
+        "browserNotification": {
+            "waitingMessage": "Novi korisnik čeka da uđe na sastanak"
+        },
+        "waitingRoom": {
+            "title": "Kako se želite pridružiti sastanku {{meetingName}}?",
+            "welcomeHint": "Kliknite na \"SPREMAN UČESTVOVATI\" da bi se pridružili sastanaku",
+            "hangUp": "Izađi",
+            "ready": "Spreman za učestovanje",
+            "nextStep": "Moderator će vas pustiti na sastanak što prije.",
+            "setInputs": "Postavite ulazne uređaje birajući ih iz padajućeg menija",
+            "readyHint": "Moći ćete ući na sastanak za nekoliko trenutaka",
+            "welcomeCaption": "Kada budete spremni, učinite se udobno.",
+            "readyCaption": "Sve je podešeno! Udobno se smjestite.",
+            "userIsReady": "Spreman sam!"
+        },
+        "infoPage": {
+            "title": {
+                "hangUp": "Napustili ste Sobu za čekanje!",
+                "meetingNotFound": "Sastanak koji tražite ne postoji",
+                "notAuthenticatedUser": "Niste autentificirani",
+                "invalidWaiting": "Nema moderatora na sastanku",
+                "generalError": "Ups! Napustili ste Sastanak.",
+                "rejected": "Vaš zahtjev za pristup je odbijen"
+            },
+            "slogan": {
+                "hangUp": "Možda sljedeći put",
+                "meetingNotFound": "Pokušajte kasnije",
+                "notAuthenticatedUser": "PRIJAVITE SE ZA PRISTUP SASTANKU",
+                "invalidWaiting": "Pokušajte ponovo kasnije",
+                "generalError": "MOILM VAS, POKUŠAJTE SE PONOVO PRIKLJUČITI",
+                "rejected": "Možda sljedeći put"
+            },
+            "description": {
+                "meetingNotFound": "Molim vas provjerite link za sastanak i pokušajte ponovo",
+                "invalidWaiting": "Za priključivanje sastanku morate dobiti odobrenje moderatora.",
+                "generalError": "Došlo je do greške.",
+                "notAuthenticatedUser": "Ne možete se pridružiti sastanku ako niste autentificirani sa svojim računom",
+                "rejected": "Moderatori su odlučili da vam zabrane pristup sastanku",
+                "hangUp": "Izgleda nam se da ćete učestvovati u budućim sastancima"
+            },
+            "feedback": {
+                "description": "Važno nam je vaše mišljenje!",
+                "caption": "Pomaže nam da nastavimo poboljšanje :)",
+                "title": "Recite nam šta mislite o svom iskustvu sa sastankom.",
+                "thankYou": "ZAHVALJUJEM SE NA VAŠEM KOMENTARU!"
+            }
+        },
+        "recordingHint": "Ovaj sastanak se snima",
+        "recordingStart": {
+            "failureSnackbar": "Nije moguće započeti registraciju, molimo kontaktirajte svog sistem administratora.",
+            "successSnackbar": {
+                "starter": "Započeli ste registraciju ovog sastanka",
+                "participants": "{{userName}} je započeo registraciju ove sjednice"
+            }
+        },
+        "recordingModal": {
+            "title": "Zaustavi snimanje",
+            "inputLabel": "Naziv snimka",
+            "confirmationAction": "ZAUSTAVI",
+            "caption": "Snimka će biti spremljena u mapu {{folderName}} u Datotekama. Za promjenu odredišne mape idite na Postavke > Razgovori > Snimanje.",
+            "description": "Snimanje će biti zaustavljeno. Možete započeti novo u bilo kojem trenutku.",
+            "requiredNameError": "Naziv zapisane datoteke je obavezan",
+            "exceededCharsError": "Ime zapisanog datoteke ne smije preći 128 znakova"
+        },
+        "durationTooltip": "Trajanje sastanka",
+        "visualEffects": {
+            "title": "Vizualni efekti",
+            "default": "Nijedan",
+            "blur": "Blur"
+        },
+        "startModal": {
+            "enterOneToOneMeetingTitle": "Pridružite se {{meetingTitle}} sastanku",
+            "audioAndVideoLoading": "Učitavanje",
+            "enterRoomMeetingTitle": "Učestvujte na {{meetingTitle}} sastanku"
+        },
+        "joinMeeting": "Pridružite se sastanku",
+        "joinMeetingDescription": "Kako želite da se pridružite sastanku?",
+        "minimizeChat": "Minimiziraj razgovore",
+        "newMeetingNotification": {
+            "sendAQuickMessage": "Pošalji brzu poruku",
+            "sendMessage": "Pošalji poruku",
+            "userIsInvitingYou": "<strong>{{name}}</strong> te poziva",
+            "writeAMessageToSendIt": "Napišite poruku da je pošaljete"
+        },
+        "noMoreActiveSession": "Mora biti više od jedne aktivne sesije na sastanu",
+        "noTwoActiveSession": "Na istom sastanku ne mogu biti dvije aktivne sesije",
+        "ongoingGroupMeetingTooltip": "Već ste učesnik na ovom sastanku",
+        "ongoingOneToOneMeetingTooltip": "Već imate aktivan sastanak sa {{name}}",
+        "openedInAnotherWindow": "Ovaj sastanak je već otvoren u drugom prozoru",
+        "presentActiveSession": "Postoji druga aktivna sesija",
+        "rejoinMeeting": "Ponovo se pridružite sastanku",
+        "setInputDescription": "Setujte ulazni uređaj odabirom iz padajućeg izbornika",
+        "startMeeting": "Započni sastanak",
+        "tooltip": {
+            "activeSessionTooltip": "Imate aktivnu sesiju na ovom sastanku"
+        },
+        "waitingParticipants": "Čeka se za pridruživanje učesnika…",
+        "snackbar": {
+            "waitingInfo": "Netko je u čekaonici {{roomName}}.",
+            "someoneRaisedHand": "Neko je digao ruku",
+            "handLoweredByModerator": "Moderator je spustio vašu ruku",
+            "autoHandDown": "Izgleda da kažete nešto, pa ćete spustiti ruku."
+        },
+        "collapseChat": "Sažmi razgovor",
+        "collapseParticipantsMeetingTooltip": "Sažmi listu učesnika",
+        "restartMeeting": "Ponovo pokreni sastanak",
+        "pip": {
+            "noTalking": "Niko trenutno ne razgovara.",
+            "close": "Onemogući PiP",
+            "trigger": "Omogući PiP",
+            "speaking": "{{userName}} govori."
+        },
+        "participantsList": {
+            "title_one": "[Učesnik sastanka {{count}}]",
+            "title_few": "[Učesnici sastanka {{count}}]",
+            "title_other": "[Učesnici sastanka {{count}}]"
+        },
+        "recordingStop": {
+            "successSnackbar": {
+                "stopper": "Ćete {{recordingName}} u {{folderName}} čim bude dostupan",
+                "participants": "{{userName}} zaustavio je registraciju ove sjednice"
+            },
+            "failureSnackbar": "Nije moguće zaustaviti registraciju, molimo kontaktirajte svog sistemskog administratora."
+        }
+    },
+    "meetings": {
+        "interactions": {
+            "yourCamIsDisabled": "Vaša kamera je isključena",
+            "yourMicIsDisabled": "Vaš mikrofon je isključen"
+        }
+    },
+    "modal": {
+        "creation": {
+            "addUserLimit": {
+                "limitReached": "Odabrali ste maksimalno dozvoljen broj članova za grupu",
+                "users_one": "Možete dodati {{count}} člana",
+                "users_few": "Možete dodati druge {{count}} članove",
+                "users_other": "Možete dodati druge {{count}} članove"
+            },
+            "contactList": "Odaberite više od jedne adrese da biste kreirali Grupu",
+            "inputPlaceholder": "Počni unos ili odaberi adresu",
+            "newChat": "Novi Razgovor",
+            "newGroup": "Nova Grupa",
+            "description": "Razgovori su jedan-na-jedan razgovori koji vam pomažu da ostanete u kontaktu sa vašim kontaktima. Možete kreirati grupu tako što ćete uključiti više od dvije adrese"
+        },
+        "deleteGroup": "Obriši Grupu",
+        "deleteMessageTitle": "Izbrišite odabranu poruku?",
+        "deleteRoom": "Obriši Sobu",
+        "deleteRoomLabel": "Da li ste sigurni da želite izbrisati Sobu?",
+        "deleteUserDescription": "Da li ste sigurni da želite ukloniti ovog člana?",
+        "forward": {
+            "chooseAtLeastOneChat": "Izaberi barem jedan razgovor",
+            "description": "Odaberite ciljni čat za proslijeđivanje poruke",
+            "inputPlaceholder": "Počnite unositi ili odaberite čavrljanje",
+            "title": "Proslijeđena poruka od {{chatName}}"
+        },
+        "clearHistoryDescription": "Čišćenje istorije čata, obratite pažnju da je ova radnja nenavrtna. Istorija će biti obrisana za vas, ali ne i za ostale članove.",
+        "deleteGroupLabel": "Ova radnja će uticati na sve članove grupe i ne može se poništiti. Jeste li sigurni da želite izbrisati ovu grupu?",
+        "deleteGroupMeetingOngoingLabel": "Trenutno je aktivno sjednice. Brisanje grupe će prekinuti sastanak bez upozorenja.",
+        "deleteMessageTitleDescription": "Brišete poruku, neće biti više dostupna",
+        "leaveAndDelete": "Napusti i obriši grupu",
+        "leaveGroup": "Napusti Grupu",
+        "leaveGroupLabel": "Jeste li sigurni da ćete napustiti ovu grupu?",
+        "leaveRoom": "Ostavi prostor",
+        "leaveRoomLabel": "Jeste li sigurni da želite napustiti ovu sobu?",
+        "removeMember": "Ukloni člana",
+        "muteForAllDescription": "Prilikom utišavanja korisnika, svi učesnici neće čuti korisnika. Samo utišani korisnik može ponovno omogućiti zvuk. Nastaviti?"
+    },
+    "tooltip": {
+        "messageRead": "Pročitano",
+        "messageReceived": "Primljeno",
+        "messageSent": "Poslano",
+        "muteForAll": "Isključi zvuk za sve",
+        "messageComposer": "Kompozitor poruke",
+        "promoteSomeoneElseToModerator": "Prije odlaska morate promovirati nekog drugog u moderatora",
+        "forwardedMessage": "Poruka preusmerena iz drugog čata",
+        "userAvatar": {
+            "resetAvatar": "Resetiraj avatar",
+            "updateAvatar": "Ažuriraj avatar",
+            "uploadAvatar": "Učitaj avatar"
+        },
+        "virtualActions": "Radnje virtuelne sobe",
+        "moreActions": "Dodatne radnje",
+        "bottomOfList": "Dno popisa",
+        "clear": "Čisto",
+        "collapseCarousel": "Sažmi",
+        "collapseSidebar": "Sakrij bočni panel",
+        "demoteModerator": "Razrijeđivanje moderatora",
+        "disableModalButton": "Odaberite barem jednu adresu",
+        "expandCarousel": "Proširi",
+        "expandSidebar": "Proširi bočni panel",
+        "iAmModerator": "Vi ste moderator",
+        "leaveAndDelete": "Napustite i obrišite čat",
+        "leaveConversation": "Napusti Grupu",
+        "memberIsModerator": "Ovaj član je moderator",
+        "messageActions": "Radnje poruke",
+        "participantMuted": "Ovaj učesnik je ugašen",
+        "pending": "Na čekanju",
+        "pinVideo": "Prikači video",
+        "promoteModerator": "Promovirajte u moderatora",
+        "removeToAddNewOne": "Uklonite nekoga kako biste dodali nove članove",
+        "room": {
+            "resetPicture": "Resetiraj sliku",
+            "updatePicture": "Ažurirajte sliku",
+            "uploadPicture": "Učitaj sliku"
+        },
+        "scrollDown": "Pomakni odozgo",
+        "scrollUp": "Pomakni gore",
+        "showConversationList": "Prikaži listu četova",
+        "topOfList": "Vrh liste",
+        "unpinVideo": "Otkači video",
+        "uploadAttachment": "Otpremanje priloga",
+        "uploading": "Otpremanje",
+        "writeToSend": "Napišite poruku da je pošaljete",
+        "youAreAlreadyMuted": "Ti si prigušen",
+        "reactions": "Reakcije",
+        "moreReactions": "Još reakcija"
+    },
+    "conversationFilter": {
+        "closeTooltip": "Zatvori filter",
+        "filterTooltip": "Lista filtera",
+        "label": "Unesi za filtriranje liste"
+    },
+    "keepInTouchWithColleagues": "Ostanite u kontaktu sa kolegama ili se pridružite sobama za sastanke vaših grupa",
+    "settings": {
+        "notifications": {
+            "toggleSounds": {
+                "desktop": "Omogući zvučna obavještenja na radnoj površini",
+                "waitingRoom": "Omogućite zvukove obavještenja"
+            },
+            "checkbox": {
+                "waitingRoom": "Omogući obavještenja",
+                "desktop": "Dopustite obavijesti na radnoj površini"
+            },
+            "subtitle": {
+                "general": "Općenito",
+                "waitingRoom": "Obavještaji o pristupu Čekaonici"
+            },
+            "title": "Obavijesti",
+            "description": "Postavi svoja podešavanja za obavještavanja o Čatovima."
+        },
+        "profile": {
+            "maximumDimension": "Maksimalna dimenzija: {{size}}kb",
+            "pictureSizeTooLarge": "Došlo je do greške, maksimalna dozvoljena veličina za avatar je{{size}}kb",
+            "statusLabel": "Ovdje će biti prikazan vaš status",
+            "updatedPictureCorrectly": "Novi avatar je uspješno postavljen",
+            "deletedUserImageCorrectly": "Avatar je uspješno resetovan na originalni",
+            "description": "Izaberite avatar koji će drugi korisnici vidjeti, slika će biti automatski poravnjana."
+        },
+        "room": {
+            "updatedPictureCorrectly": "Novi avatar je uspješno postavljen",
+            "pictureSizeTooLarge": "Došlo je do greške, maksimalna veličina za avatar Grupe je {{size}}kb",
+            "deletedImageCorrectly": "Grupni avatar je uspješno resetovan na originalni",
+            "deletedUserImageCorrectly": "Avatar je uspješno resetovan na originalni"
+        },
+        "title": "Postavke Razgovora",
+        "meetings": {
+            "title": "Sastanci",
+            "description": "Podesite audio i video postavke za ulazak na sastanke. Postavke možete prilagoditi prije ulaska na bilo koji sastanak."
+        },
+        "recording": {
+            "title": "Snimanje",
+            "description": "Postavi mapu gdje će se spremati snimci sastanaka koji se prekinu.",
+            "inputLabel": "Odredišna mapa",
+            "dialog": {
+                "title": "Odaberi mapu"
+            },
+            "browseAction": "PREGLEDAJTE",
+            "resetAction": "PONIŠTAVANJE",
+            "homeFolder": "Početna"
+        },
+        "save": "Izmjene su ispravno sačuvane",
+        "export": {
+            "subHead": "Izaberite jedan od svojih čatova da izvozite poruke u tekstualnu datoteku. Sjetite se da ste odgovorni za način na koji koristite izveze podatke.",
+            "emptySpace": {
+                "firstAccess": {
+                    "callToAction": "Idite u Chats i počnite sarađivati!",
+                    "description": "Vaše pojedinačne čatove i grupe će se ovdje prikazivati kao lista.",
+                    "title": "Tamo nema ničega."
+                },
+                "noMatch": {
+                    "title": "Pokušajte još jedan upit.",
+                    "description": "Nema podudaranja za ovu pretragu u vašim postojećim razgovorima."
+                }
+            },
+            "caption": "Izvoz čavova sa velikom količinom sadržaja može potrajati.",
+            "title": "Izvoz čata",
+            "description": "Tokom izvoza možete pregledavati Carbonio bez brige. Međutim, ako osvežite stranicu, izvoz će biti prekinut.",
+            "snackbar": {
+                "success": "Čat uspješno izvezen, provjerite svoje preuzimanja!"
+            },
+            "filterInput": "Lista filtera",
+            "action": "IZVEZI IZABRANI ČAT",
+            "tooltip": {
+                "noOneSelected": "Odaberite jedan od svojih razgovora za izvoz",
+                "ongoingExport": "Već izvozite čat, sačekajte da se izvoz završi."
+            }
+        }
+    },
+    "readOnly": {
+        "alreadyMigrate": {
+            "description": "Kliknite na dugme za preusmeravanje na novi modul i koristite duplikat ove grupe.",
+            "callToAction": "PRIKAŽI U NOVOM MODULU ČATOVE",
+            "title": "Ova grupa je već duplicirana"
+        },
+        "feedback": {
+            "error": "Došlo je do pogreške, pokušajte ponovo ili osvježite stranicu."
+        },
+        "room": {
+            "toBeMigrate": {
+                "description": "Ova akcija konvertuje stavku u grupu, kopirajući naslov, temu, članove i rolu moderatora.",
+                "tooltip": "Osim vas moraju biti barem još dva člana.",
+                "title": "Pretvori u Grupu u novom modulu",
+                "callToAction": "KONVERTIRAJ U GRUPU",
+                "moreMembersNeeded": "Da bi se ovaj predmet pretvorio u grupu, mora imati barem još dva člana pored vas."
+            },
+            "modal": {
+                "title": "Pretvori \"{{roomName}}\" u Grupu.",
+                "caption": "Nakon završetka konverzije, automatski ćete biti preusmjereni na novi modul.",
+                "warning": "Važno: Kreirate novu grupu koja će imati isti naslov, temu, članove i ulogu moderatora kao i originalni unos. Međutim, ova akcija <strong> neće kreirati </strong> kopiju <strong> istorije razgovora </strong>",
+                "subtitle": "Spreman ste da pretvorite ovu stavku u grupu u novom modulu Čatova."
+            },
+            "alreadyMigrate": {
+                "description": "Kliknite na dugme da biste bili preusmereni na novi modul i koristite duplikat ovog elementa.",
+                "title": "Ovaj stavka već je prevedena"
+            }
+        },
+        "toBeMigrate": {
+            "title": "Dupliraj u novi modul za čavrljanje",
+            "callToAction": "KOPIRAJ GRUPU",
+            "description": "Ova radnja kreira kopiju grupe, uključujući njenu titulu, članove i ulogu moderatora."
+        },
+        "modal": {
+            "caption": "Kada se kopiranje završi, automatski ćete biti preusmjereni na novi modul.",
+            "title": "Kreirajte kopiju grupe \"{{roomName}}\"",
+            "subtitle": "Upravo ćete kreirati kopiju grupe u novom Chats modulu.",
+            "warning": "Važno: Kopirate grupu i sa njom naslov, članove i ulogu moderatora. Ova radnja <strong>ne kreira</strong> kopiju <strong>historije razgovora.</strong>",
+            "callToAction": "NASTAVITI"
+        }
+    },
+    "browserNotification": {
+        "reaction": {
+            "chat": "Reagovao/la je na vašu poruku sa:",
+            "group": "{{userName}} je reagovao na vašu poruku sa:"
+        }
+    },
+    "readBy": {
+        "title": "Pregledao:"
+    },
+    "participantsList": {
+        "noMatch": {
+            "gal": "Nema stavki koje odgovaraju ovom pretrazi u vašoj kompaniji.",
+            "all": "Nema korisnika koji odgovaraju ovom pretrazi u vašim postojećim razgovorima ili u vašoj kompaniji.",
+            "chatList": "Nema korisnika koji odgovaraju ovom pretrazi u vašim postojećim razgovorima.",
+            "general": "Vaša pretraga nije dala nikakve rezultate, pokušajte s drugim ključnim riječima."
+        },
+        "searchParticipants": "Pretraživanje učesnika",
+        "closeSearch": "Zatvori pretragu",
+        "moreMembersAccordionTitle": "članovi",
+        "oneMemberAccordionTitle": "Jedan član",
+        "searchMembers": "Pretraga članova",
+        "creationList": {
+            "title": "Kreirajte novi čat sa:",
+            "searchFailure": "Čini se da postoji problema s važnim pretraživanjem, pokušajte ponovo.",
+            "loadMore": "Prikaži više korisnika"
+        }
+    },
+    "appointment": {
+        "input": {
+            "label": "Virtualna Soba",
+            "limitedOption": "Ograničen pristup",
+            "defaultValue": "Nije odabrana Virtualna soba."
+        },
+        "placeholder": {
+            "title": "Možete otići na Chatove i kreirati virtuelnu sobu za domaćinstvo vašeg sastanka.",
+            "description": "Ovdje ćete naći svoje Virtualne sobe kada se vratite."
+        },
+        "virtual": {
+            "managementHint": "Moguće je uređivanje ili brisanje Vaših virtualnih soba u modulu Chat."
+        }
+    },
+    "status": {
+        "goToPrivateChat": "Idite u privatni čat da biste poslali ličnu poruku",
+        "areTyping": "kucaju…",
+        "isTyping": "kuca…",
+        "you": "Ti",
+        "nameAndNumberOfPeopleAreTyping": "{{userName}} i {{numberOfUsers}} drugi korisnici pišu…",
+        "numberOfPeopleAreTyping": "{{numberOfUsers}} osoba kuca…",
+        "Anonymous": "Anonimni korisnik"
+    },
+    "configurationMessages": {
+        "user": {
+            "roomPictureDeleted": "Vratili ste podrazumjevanu sliku {{roomName}}.",
+            "roomNameChanged": "Promijenio/la si naziv ove Grupe u \"<i>{{roomName}}</i>\".",
+            "roomPictureUpdated": "Promijenio/la si {{roomName}} sliku.",
+            "roomTopicChanged": "Promijenio sam temu {{roomName}} u \"<i>{{topicName}}</i>\".",
+            "roomTopicRemoved": "Uklonili ste {{roomName}} temu."
+        },
+        "member": {
+            "roomPictureDeleted": "{{name}} je vratio zadanu sliku {{roomName}}.",
+            "roomNameChanged": "{{name}} je promjenio naziv ove grupe u \"<i>{{roomName}}</i>\".",
+            "roomPictureUpdated": "{{name}} je promijenio {{roomName}}ovu sliku.",
+            "roomTopicChanged": "{{name}} je promijenio temu {{roomName}} u \"<i>{{topicName}}</i>\".",
+            "roomTopicRemoved": "{{name}} uklonio {{roomName}}-ovu temu."
+        }
+    },
+    "message": {
+        "draft": "nacrt",
+        "forwardedMultipleTimes": "Proslijeđeno više puta",
+        "originallySentBy": "<strong>Originalno poslao:</strong> {{forwardUsername}} ({{messageDate}} - {{messageTime}})"
+    },
+    "snackbar": {
+        "mutedByModerator": "Utišani ste od strane moderatora, za razgovor morate uključiti svoj mikrofon"
+    },
+    "titlePlaceholder": "Naziv Vaše grupe",
+    "interactions": {
+        "micDevice": "Uređaj mikrofon",
+        "camDevice": "Uređaj kamere"
+    },
+    "welcomePage": {
+        "description": "Kako biste se željeli predstaviti?",
+        "nameInput": "Upišite ovdje vaše ime",
+        "blob": "Zdravo stranac!",
+        "joinButton": "Prisustvuj sastanku",
+        "journeyDescription": "Bit ćete preusmjereni u Čekaonicu gdje će moderator odobriti vaš pristup.",
+        "loginButton": "IDI NA VAŠU STRANICU ZA PRIJAVU",
+        "loginTitle": "Imate li račun?",
+        "loginDescription": "Izaberite slobodno da li želite otići na stranicu za prijavu ili jednostavno pristupiti sastanku sa vašim imenom."
+    }
+}

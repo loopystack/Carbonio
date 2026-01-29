@@ -1,0 +1,1182 @@
+{
+    "displayer": {
+        "details": {
+            "description": "Opis",
+            "collaborators": "Sodelavci",
+            "collaboratorsTooltip": "Poglej seznam sodelavcev",
+            "content": "Vsebina",
+            "createdBy": "Ustvaril",
+            "editDescription": {
+                "closeIconTooltip": "Zapri brez shranjevanja",
+                "editIconTooltip": "Uredi opis",
+                "input": {
+                    "label": "Največja dovoljena dolžina je 4096 znakov"
+                },
+                "saveIconTooltip": "Shranite spremembe"
+            },
+            "copyShortcut": "kopiraj bližnjico do elementa",
+            "lastEdit": "Zadnja sprememba",
+            "missingDescription": "Kliknite gumb za urejanje za dodajanje opisa",
+            "owner": "Lastnik",
+            "position": "Položaj",
+            "sendMailTo": "Pošlji e-pošto na: {{email}}",
+            "showPath": "Pokaži pot",
+            "size": "Velikost"
+        },
+        "filter": {
+            "flagged_empty": [
+                {
+                    "message": "Tukaj ga boste našli, kadar ga boste potrebovali.",
+                    "title": "Kliknite zastavico, da označite element."
+                },
+                {
+                    "message": "Tukaj bodo prikazani.",
+                    "title": "Označite najpomembnejše elemente s klikom na zastavico."
+                }
+            ],
+            "flagged_full": [
+                {
+                    "message": "Tukaj ga boste našli, kadar ga boste potrebovali.",
+                    "title": "Kliknite zastavico, da označite element."
+                },
+                {
+                    "message": "Tukaj bodo prikazani.",
+                    "title": "Označite najpomembnejše elemente s klikom na zastavico."
+                }
+            ],
+            "recents_empty": [
+                {
+                    "message": "Tukaj boste videli najnovejše elemente.",
+                    "title": "Odprite, preberite, uredite svoje elemente."
+                }
+            ],
+            "recents_full": [
+                {
+                    "title": "Poglejte podrobnosti zadnje posodobljenih elementov.",
+                    "message": "Kliknite element, da ga izberete."
+                },
+                {
+                    "message": "Izberite element za nadaljevanje.",
+                    "title": "Preglejte in uredite najnovejše posodobljene elemente."
+                },
+                {
+                    "message": "Kliknite element, da ga izberete.",
+                    "title": "Hitro preglejte zadnje posodobljene elemente."
+                },
+                {
+                    "message": "Kliknite element, da ga izberete.",
+                    "title": "Ostanite na tekočem z najnovejšimi posodobljenimi elementi."
+                }
+            ],
+            "sharedByMe_empty": [
+                {
+                    "message": "Izberite element za nadaljevanje.",
+                    "title": "Preglejte in uredite elemente, ki ste jih delili s svojimi stiki."
+                },
+                {
+                    "message": "Kliknite element, da ga izberete.",
+                    "title": "Oglejte si podrobnosti map, ki ste jih delili."
+                },
+                {
+                    "message": "Kliknite element, da ga izberete.",
+                    "title": "Tukaj najdite vse elemente, ki ste jih delili s svojimi stiki."
+                }
+            ],
+            "sharedByMe_full": [
+                {
+                    "message": "Izberite element za nadaljevanje.",
+                    "title": "Preglejte in uredite elemente, ki ste jih delili s svojimi stiki."
+                },
+                {
+                    "message": "Kliknite element, da ga izberete.",
+                    "title": "Oglejte si podrobnosti map, ki ste jih delili."
+                }
+            ],
+            "sharedWithMe_empty": [
+                {
+                    "title": "Zaenkrat ni elementov, ki bi bili deljeni z vami.",
+                    "message": "Kliknite gumb \"NOVO\" za ustvarjanje novega elementa in deljenje s svojimi stiki."
+                },
+                {
+                    "message": "Obvestite druge uporabnike, da ste pripravljeni na sodelovanje z njimi.",
+                    "title": "Kliknite gumb \"NOVO\" in ustvarite novo e-pošto."
+                }
+            ],
+            "sharedWithMe_full": [
+                {
+                    "message": "Kliknite element, da ga izberete.",
+                    "title": "Začnite urejati in deliti svoje elemente."
+                },
+                {
+                    "message": "Kliknite element, da ga izberete.",
+                    "title": "Oglejte si podrobnosti svojih map in jih delite s svojimi stiki."
+                },
+                {
+                    "title": "Izberite element in začnite z delom z drugimi uporabniki."
+                }
+            ],
+            "trash_empty": [
+                {
+                    "message": "Kliknite ikono koša, da izbrišete element.",
+                    "title": "Premaknite v koš vse, česar ne potrebujete."
+                },
+                {
+                    "message": "Kliknite ikono koša, da izbrišete element.",
+                    "title": "Koš je prazen."
+                },
+                {
+                    "title": "Ohranite svoj delovni prostor urejen: izbrišite vse elemente, ki jih ne potrebujete več."
+                }
+            ],
+            "trash_full": [
+                {
+                    "title": "Izberite in obnovite elemente, ki so trenutno v košu."
+                },
+                {
+                    "message": "Izberite element za obnovitev ali trajno brisanje.",
+                    "title": "Nič ni izgubljeno!"
+                },
+                {
+                    "message": "Če je mogoče, ga izberite in obnovite v izvorno mapo.",
+                    "title": "Izberite element za trajno brisanje."
+                }
+            ]
+        },
+        "folder_empty": [
+            {
+                "title": "Kliknite gumb \"NOVO\", da ustvarite nov element in ga delite s svojimi stiki."
+            },
+            {
+                "message": "Ustvarite element s klikom na gumb \"NOVO\".",
+                "title": "Začnite urejati in deliti svoja dela."
+            },
+            {
+                "message": "Lahko ga boste urejali, označili in delili.",
+                "title": "Kliknite gumb \"NOVO\", da ustvarite nov element."
+            }
+        ],
+        "folder_full": [
+            {
+                "message": "Kliknite element, da ga izberete.",
+                "title": "Začnite urejati in deliti svoje elemente."
+            },
+            {
+                "message": "Kliknite element, da ga izberete.",
+                "title": "Oglejte si podrobnosti svojih map in jih delite s svojimi stiki."
+            },
+            {
+                "title": "Izberite mapo za urejanje ali preimenovanje."
+            },
+            {
+                "message": "Izberite element in nato pojdite na zavihek \"Deljenje\".",
+                "title": "Dajte svojim stikom pravice za urejanje, da bodo lahko urejali element."
+            },
+            {
+                "title": "Izberite element za deljenje ali premik v drugo mapo."
+            }
+        ],
+        "generic": {
+            "message": "Kliknite element, da ga izberete.",
+            "title": "Oglejte si podrobnosti svojih map in jih delite s svojimi stiki."
+        },
+        "list": {
+            "you": "Vi"
+        },
+        "search": {
+            "title": "Vnesite nekaj ključnih besed za začetek iskanja."
+        },
+        "search_empty": [
+            {
+                "message": "Ali izberite \"Napredni filtri\" za natančnejše iskanje.",
+                "title": "Začnite novo iskanje."
+            },
+            {
+                "message": "Ne obupajte, nadaljujte z iskanjem!",
+                "title": "Ni rezultatov."
+            },
+            {
+                "message": "Poskusite začeti novo iskanje.",
+                "title": "Oprostite, vendar ni rezultatov za vaše iskanje."
+            },
+            {
+                "message": "Preverite črkovanje in nastavitve filtrov ali poskusite z drugo ključno besedo.",
+                "title": "Za vaše iskanje ni rezultatov."
+            }
+        ],
+        "share": {
+            "addShare": {
+                "button": "Deli",
+                "checkbox": {
+                    "label": "Dodaj prilagojeno sporočilo v obvestilo po e-pošti"
+                },
+                "input": {
+                    "label": "Dodaj prilagojeno sporočilo k temu obvestilu",
+                    "placeholder": "Dodaj nove osebe ali skupine"
+                },
+                "note": "Opomba:",
+                "noteDescription": "Standardno sporočilo vsebuje vaše ime, ime deljenega elementa, podeljena dovoljenja prejemnikom in informacije za prijavo."
+            },
+            "chip": {
+                "owner": "Lastnik",
+                "popover": {
+                    "role": {
+                        "editor": "Urejevalnik",
+                        "editorDescription": "Lahko bo ogledal in urejal element",
+                        "viewer": "Ogledovalec",
+                        "viewerDescription": "Lahko bo samo ogledal ali prenesel element"
+                    },
+                    "save": "Shrani",
+                    "sharingAllowed": "Deljenje omogočeno",
+                    "sharingAllowedDescription": "Lahko bo upravljal deljenje tega elementa"
+                },
+                "tooltip": {
+                    "edit": {
+                        "collaborator": "Uredi sodelovanje",
+                        "you": "Uredi svoje sodelovanje"
+                    },
+                    "remove": {
+                        "collaborator": "Odstrani sodelovanje",
+                        "yourself": "Odstrani svoje sodelovanje"
+                    }
+                },
+                "you": "Vi"
+            },
+            "noSharePermissionHeader": "Nimate dovoljenja za deljenje tega elementa.",
+            "tooltip": {
+                "no_edit_permission": "Nimate ustreznih pravic za urejanje sodelovanja",
+                "no_remove_permission": "Nimate ustreznih pravic za odstranitev sodelovanja"
+            },
+            "editor": {
+                "tooltip": "Nimate nimate potrebne dovoljenje za dodelitev pravic urednika"
+            }
+        },
+        "tabs": {
+            "activities": "Dejavnosti",
+            "sharing": "Deljenje",
+            "details": "Podrobnosti",
+            "versioning": "Različice"
+        },
+        "uploads": {
+            "title": "Predlogi za nalaganje",
+            "message": "Tukaj lahko najdete vse elemente, ki se trenutno nalagajo, in jih tukaj tudi upravljate."
+        },
+        "version": {
+            "actions": {
+                "downloadVersion": "Prenesi različico",
+                "keepVersion": "Ohrani to različico za vedno",
+                "openDocumentVersion": "Odpri različico dokumenta",
+                "removeKeepVersion": "Odstrani ohranjanje za vedno",
+                "tooltip": {
+                    "disabledByDeleteCurrent": "Trenutne različice ni mogoče izbrisati",
+                    "disabledByMaxKeepVersion": "Dosegli ste največje število različic za trajno hrambo",
+                    "disabledByMaxVersion": "Dosegli ste največje število različic",
+                    "disabledByPermission": "Nimate ustreznih dovoljenj",
+                    "disabledByVersionKeepForever": "Različic, označenih za trajno hrambo, ni mogoče izbrisati",
+                    "disabledByDocs": "Te različice ni mogoče odpreti v spletnem urejevalniku"
+                },
+                "deleteVersion": "Izbriši različico",
+                "cloneAsCurrent": "Kloniraj kot trenutno"
+            },
+            "button": {
+                "purgeAllVersions": "Počisti vse različice",
+                "upload": "Naloži različico"
+            },
+            "row": {
+                "clonedIcon": {
+                    "tooltip1": "Klonirano iz različice {{versionNumber}} ({{cloneDate}})",
+                    "tooltip2": "Klonirano iz različice {{versionNumber}} (različica izbrisana)"
+                },
+                "versionNumber": "Različica {{versionNumber}}"
+            },
+            "rowHeaders": {
+                "currentVersion": "Trenutna različica",
+                "olderVersions": "Starejše različice",
+                "lastWeek": "Zadnjih 7 dni"
+            },
+            "mainHint": "Datoteke shranjujejo zadnjih {{maxVersions}} različic vaših elementov. Vsako različico lahko ročno izbrišete ali obnovite kot trenutno. Izberite eno ali več različic, ki jih želite ohraniti za vedno."
+        },
+        "search_full": [
+            {
+                "title": "Izberite enega ali več rezultatov za izvedbo dejanj ali prikaz podrobnosti."
+            }
+        ],
+        "upload": {
+            "error": {
+                "maxVersionReached": "Datoteke ni bilo mogoče naložiti, ker je doseženo največje število različic.",
+                "aborted": "Nalaganje je bilo prekinjeno ali blokirano. Poskusite znova ali preverite svojo povezavo.",
+                "fileSizeExceeded": "Datoteke ni bilo mogoče naložiti, ker presega dovoljeno velikost."
+            }
+        },
+        "uploadFailure": {
+            "title": "Predlogi za nalaganje",
+            "message": "Tukaj lahko najdete vse elemente, ki se trenutno nalagajo. Če nalaganje datoteke ni uspelo, kliknite nanjo za več podrobnosti."
+        }
+    },
+    "actions": {
+        "deletePermanently": "Trajno izbriši",
+        "copy": "Kopiraj",
+        "restore": "Obnovi",
+        "edit": "Uredi",
+        "flag": "Označi",
+        "manageShares": "Upravljaj skupno rabo",
+        "move": "Premakni",
+        "moveToTrash": "Izbriši",
+        "preview": "Predogled",
+        "removeUpload": "Odstrani nalaganje",
+        "goToFolder": "Pojdi v ciljno mapo",
+        "openWithDocs": "Odpri dokument",
+        "markForDeletion": "Označi za izbris",
+        "rename": "Preimenuj",
+        "retryUpload": "Ponovno naloži",
+        "sendViaMail": "Pošlji po e-pošti",
+        "unflag": "Odstrani oznako",
+        "transferOwnership": "Prenesite lastništvo"
+    },
+    "modal": {
+        "close": {
+            "tooltip": "Zapri"
+        },
+        "deletePermanently": {
+            "button": {
+                "confirm": "Trajno izbriši"
+            },
+            "header": "To dejanje je nepovratno",
+            "body": "Ta element/elementi bodo trajno izbrisani. Obnovitev ne bo mogoča. To dejanje je nepovratno."
+        },
+        "decreaseYourOwnSharePermissions": {
+            "button": {
+                "confirm": "Potrdi"
+            },
+            "header": "Zmanjšaj svoje trenutne pravice",
+            "body": "Ali ste prepričani, da želite zmanjšati svoje pravice za ta element? To dejanje je trajno in prejšnjih dovoljenj za skupno rabo ne boste mogli obnoviti sami. Vedno se lahko obrnete na lastnika elementa, če želite, da vam prejšnja dovoljenja znova omogoči."
+        },
+        "deleteShare": {
+            "body": "Ali ste prepričani, da želite odstraniti vsa dostopna dovoljenja, prej dodeljena uporabniku {{shareTarget}}?",
+            "button": {
+                "confirm": "Odstrani"
+            },
+            "header": "Odstrani skupno rabo",
+            "yourShare": {
+                "body": {
+                    "answer": "Ali ste prepričani, da se želite odstraniti iz te skupne rabe?",
+                    "permissionLost": "Izgubili boste vsa prej dodeljena dovoljenja za dostop."
+                }
+            }
+        },
+        "moreInfo": {
+            "title": "Dodatne informacije"
+        },
+        "nodeSelection": {
+            "button": {
+                "create": "Ustvari",
+                "newFolder": {
+                    "disabled": "Nimate ustreznih dovoljenj",
+                    "label": "Nova mapa"
+                }
+            },
+            "input": {
+                "newFolder": "Ime nove mape"
+            }
+        },
+        "nodesSelection": {
+            "selectedCount_one": "{{count}} izbran element",
+            "selectedCount_two": "{{count}} izbrana elementa",
+            "selectedCount_few": "{{count}} izbrani elemento",
+            "selectedCount_other": "{{count}} izbranih elementov"
+        },
+        "purgeAllVersions": {
+            "button": {
+                "confirm": "Počisti vse različice"
+            },
+            "header": "Počisti vse različice",
+            "body": "Vse različice, ki niso označene za trajno hrambo, razen trenutne, bodo izbrisane. Obnovitev ne bo mogoča."
+        },
+        "removeLink": {
+            "body": "Povezava je potekla in zato ni več dostopna. Lahko jo odstranite s seznama ali posodobite datum poteka in druge informacije za nadaljnjo uporabo.",
+            "button": {
+                "confirm": "Odstrani"
+            },
+            "header": "Odstrani {{nodeName}} {{linkName}}"
+        },
+        "revokeCollaborationLink": {
+            "body": "S preklicem te povezave onemogočite ustvarjanje novih skupnih rabe z njo. Uporabniki, ki so jo že uporabili, bodo še naprej imeli dostop.",
+            "button": {
+                "confirm": "Prekliči"
+            },
+            "header": "Prekliči povezavo za sodelovanje {{nodeName}}"
+        },
+        "revokeLink": {
+            "body": "Z ukinitvijo te povezave preprečite dostop do {{nodeName}} vsem, ki bi jo želeli uporabiti.",
+            "button": {
+                "confirm": "Prekliči"
+            },
+            "header": "Prekliči {{nodeName}} {{linkName}}"
+        },
+        "roots": {
+            "filesHome": "Domov",
+            "rootsList": "Datoteke",
+            "sharedWitMe": "Deljeno z mano",
+            "trash": {
+                "myElements": "Moji elementi",
+                "sharedWitMe": "Deljeni elementi",
+                "trash": "Smeti"
+            }
+        },
+        "unsaved_changes": {
+            "body": {
+                "line1": "Ali ste prepričani, da želite zapustiti stran brez shranjevanja?",
+                "line2": "Vse neshranjene spremembe bodo izgubljene."
+            },
+            "button": {
+                "leave_anyway": "Zapusti vseeno",
+                "save_and_leave": "Shrani in zapusti"
+            },
+            "title": {
+                "cannot_saved_changes": "Nekaterih sprememb ni mogoče shraniti",
+                "unsaved_changes": "Imate neshranjene spremembe"
+            }
+        },
+        "button": {
+            "cancel": "Prekliči",
+            "confirm": "Potrdi"
+        },
+        "cancel": {
+            "label": "Prekliči"
+        },
+        "transferOwnership": {
+            "title_one": "Prenesi lastništvo {{node.name}}",
+            "title_two": "Prenesi lastništvo {{count}} predmetov",
+            "title_few": "Prenesi lastništvo {{count}} predmetov",
+            "title_other": "Prenesi lastništvo {{count}} predmetov"
+        }
+    },
+    "size": {
+        "unitMeasure_ZB": "ZB",
+        "unitMeasure_MB": "MB",
+        "unitMeasure_B": "B",
+        "unitMeasure_KB": "KB",
+        "unitMeasure_GB": "GB",
+        "unitMeasure_TB": "TB",
+        "unitMeasure_PB": "PB",
+        "unitMeasure_EB": "EB",
+        "unitMeasure_YB": "YB"
+    },
+    "preview": {
+        "actions": {
+            "tooltip": {
+                "download": "Prenesi",
+                "edit": "Uredi",
+                "manageShares": "Upravljaj z deljenji"
+            }
+        },
+        "close": {
+            "tooltip": "Zapri"
+        },
+        "button": {
+            "refresh": "Osveži predogled"
+        },
+        "loading": {
+            "error": "Pri nalaganju predogleda je prišlo do napake. Poskusite znova.",
+            "file": "Nalagam predogled elementa, prosimo počakajte…",
+            "retrying": "Poskušam znova naložiti predogled…"
+        },
+        "video": {
+            "errorLabel": "Videoposnetka ni mogoče predvajati. Poskusite ga ponovno predvajati v drugem brskalniku"
+        },
+        "document": {
+            "loadingLabel": "Nalaganje predogleda dokumenta…",
+            "errorLabel": "Predogleda dokumenta ni bilo mogoče naložiti."
+        },
+        "print": {
+            "tooltip": "Tiskanje"
+        },
+        "fileSizeExceeded": {
+            "download": "PRENESI DATOTEKO",
+            "title": "Tega elementa ni mogoče prikazati",
+            "content": "Velikost datoteke presega dovoljeno velikost in je ni mogoče prikazati",
+            "openTab": "ODPRI V LOČENEM ZAVIHKU",
+            "note": "Prosimo, prenesite datoteko ali jo odprite v ločenem zavihku."
+        },
+        "page": {
+            "label": "Stran"
+        },
+        "previous": {
+            "tooltip": "Predhodni"
+        },
+        "next": {
+            "tooltip": "Naslednji"
+        },
+        "fitWidth": {
+            "label": "Prilagodi širini"
+        },
+        "minimumZoomReached": {
+            "tooltip": "Dosežena je najmanjša raven povečave"
+        },
+        "resetZoom": {
+            "tooltip": "Ponastavi povečavo"
+        },
+        "maximumZoomReached": {
+            "tooltip": "Dosežena je največja raven povečave"
+        },
+        "zoomIn": {
+            "tooltip": "Povečaj"
+        },
+        "zoomOut": {
+            "tooltip": "Pomanjšaj"
+        }
+    },
+    "breadcrumb": {
+        "expander": {
+            "hide": "Skrij pot do mape",
+            "show": "Pokaži pot do mape"
+        }
+    },
+    "carbonio-public-folder-ui": {
+        "emptyFolder": "Ta mapa je prazna.",
+        "invalidLink": {
+            "description": {
+                "line1": "Ta povezava je bila odstranjena ali ni več veljavna.",
+                "line2": "Za več informacij kontaktirajte osebo, ki vam je povezavo delila."
+            },
+            "title": "Povezava za javni dostop ni na voljo."
+        },
+        "listHeader": {
+            "extension": "Končnica",
+            "lastModified": "Zadnja sprememba",
+            "size": "Velikost",
+            "name": "Ime"
+        },
+        "accessCode": {
+            "modal": {
+                "description": "Vnesi dostopno kodo za nadaljevanje",
+                "wrongAccessCode": "Napačna dostopna koda, poskusite znova",
+                "title": "Povezava je zaščitena z dostopno kodo",
+                "button": {
+                    "confirm": "Končano"
+                }
+            }
+        },
+        "fileDownload": {
+            "modal": {
+                "confirmLabel2": "Prenesi znova",
+                "description": "Dostopna koda je pravilna. Zdaj lahko prenesete datoteko.",
+                "confirmLabel1": "Prenesi"
+            }
+        }
+    },
+    "collaborationLinks": {
+        "link": {
+            "urlChip": {
+                "tooltip": {
+                    "copy": "Kopiraj povezavo za sodelovanje"
+                }
+            }
+        },
+        "row": {
+            "placeholder": "Ustvarite povezavo za deljenje elementa",
+            "title": {
+                "writeAndShare": "Pisanje in deljenje",
+                "ReadAndShare": "Branje in deljenje"
+            }
+        },
+        "title": "Povezave za sodelovanje",
+        "button": {
+            "generateLink": "Ustvari povezavo",
+            "revoke": "Prekliči",
+            "choosePermission": "Izberite dovoljenja za generiranje povezave"
+        },
+        "description": "Notranji uporabniki bodo prejeli dovoljenja ob odprtju povezave. Dodeljena dovoljenja lahko vedno spremenite.",
+        "permission": {
+            "readOnly": "Ogled",
+            "optionDisabled": {
+                "tooltip": "Ta vrsta povezave je že bila ustvarjena"
+            },
+            "readWriteAndShare": "Uredi in upravljaj deljenje",
+            "readAndShare": "Poglej in upravljaj deljenje",
+            "readAndWrite": "Uredi",
+            "cannotWrite": {
+                "tooltip": "Nimate dovoljenja za ustvarjanje te povezave za sodelovanje, ker nimate dovoljenja za urejanje."
+            }
+        },
+        "maximumLinks": {
+            "tooltip": "Dosegli ste največje število povezav. Prekliči eno, da ustvarite novo."
+        }
+    },
+    "create": {
+        "options": {
+            "new": {
+                "document": "Nov dokument",
+                "folder": "Nova mapa",
+                "msDocument": "Microsoft {{ext}}",
+                "msDocument_docx": "Microsoft Word {{ext}}",
+                "msDocument_xlsx": "Microsoft Excel {{ext}}",
+                "upload": "Naloži",
+                "libreDocument": "OpenDocument {{ext}}",
+                "presentation": "Nova predstavitev",
+                "spreadsheet": "Nova preglednica",
+                "msDocument_pptx": "Microsoft PowerPoint {{ext}}"
+            }
+        }
+    },
+    "docs": {
+        "create": {
+            "modal": {
+                "input": {
+                    "label": {
+                        "name": {
+                            "document": "Ime dokumenta",
+                            "presentation": "Ime predstavitve",
+                            "spreadsheet": "Ime preglednice"
+                        }
+                    }
+                },
+                "title": {
+                    "document": "Ustvari nov dokument",
+                    "presentation": "Ustvari novo predstavitev",
+                    "spreadsheet": "Ustvari novo preglednico"
+                }
+            }
+        }
+    },
+    "dropzone": {
+        "move": {
+            "message": {
+                "enabled": "Spustite elemente tukaj,\n da jih hitro premaknete v to mapo.",
+                "disabled": "Elementov ni mogoče spustiti na to območje."
+            },
+            "title": {
+                "disabled": "Način povleci in spusti.",
+                "enabled": "Način povleci in spusti."
+            }
+        }
+    },
+    "empty": {
+        "filter": {
+            "flagged": "Ni označenih elementov.",
+            "hint": "Zdi se, da tukaj ni ničesar.",
+            "sharedByMe": "Sodelavcem še niste delili nobenega elementa.",
+            "sharedWithMe": "Ni elementov, ki bi bili deljeni z vami.",
+            "recents": "Zdi se, da še ni nedavnih elementov.",
+            "trash": "Koš je prazen."
+        },
+        "folder": {
+            "displayerContent": "Ta mapa je prazna.",
+            "hint": "Zdi se, da je ta mapa prazna.",
+            "state": "Povlecite datoteko ali ustvarite novo s klikom na \"NOVO\"."
+        },
+        "search": {
+            "hint": "Vaše iskanje se ni ujemalo z nobeno datoteko ali mapo.",
+            "noResults": [
+                "Ni rezultatov. Nadaljujte z iskanjem!",
+                "Noben element se ne ujema z vašim iskanjem."
+            ],
+            "notRun": "Iskanje še ni bilo izvedeno."
+        }
+    },
+    "publicLink": {
+        "link": {
+            "edit": "Uredi",
+            "remove": "Odstrani",
+            "revoke": "Prekliči",
+            "undo": "Razveljavi",
+            "expireOn": "Poteče:",
+            "expiredOn": "Povezava je potekla dne:",
+            "noExpirationDate": "Brez datuma poteka",
+            "editLink": "Uredi povezavo",
+            "urlChip": {
+                "tooltip": {
+                    "copy": "Kopiraj {{linkName}}",
+                    "expired": "Ta povezava je potekla"
+                }
+            }
+        },
+        "addLink": {
+            "addLink": "Dodaj povezavo",
+            "description": "Notranji in zunanji uporabniki, ki imajo dostop do povezave, lahko prenesejo element.",
+            "generateLink": "Ustvari povezavo",
+            "limitReached": "Doseženo je bilo največje število javnih povezav",
+            "undo": "Razveljavi"
+        },
+        "datePickerInput": {
+            "description": "Povezava poteče ob koncu izbranega dne"
+        },
+        "fileLink": {
+            "title_one": "Javna povezava za prenos",
+            "title_two": "Javni povezavi za prenos",
+            "title_few": "Javne povezave za prenos",
+            "title_other": "Javnih povezav za prenos",
+            "addLink": {
+                "description": "Notranji in zunanji uporabniki, ki imajo dostop do povezave, lahko prenesejo element."
+            }
+        },
+        "folderLink": {
+            "addLink": {
+                "description": "Vsakdo s to povezavo si lahko ogleda in prenese vsebino te mape."
+            },
+            "title_one": "Javno dostopna povezava",
+            "title_two": "Javno dostopni povezava",
+            "title_few": "Javno dostopne povezave",
+            "title_other": "Javno dostopnih povezav"
+        },
+        "input": {
+            "description": {
+                "error": {
+                    "maxLengthAllowed": "Največje dovoljeno število znakov je 300"
+                }
+            },
+            "label": "Opis povezave"
+        },
+        "accessCode": {
+            "chip": {
+                "tooltip": "Kopirajte dostopno kodo",
+                "label": "Dostopna koda"
+            },
+            "switch": {
+                "label": "Omogoči dostopno kodo"
+            },
+            "input": {
+                "label": "Dostopna koda"
+            },
+            "buttons": {
+                "copy": {
+                    "tooltip": "Kopiraj dostopno kodo"
+                },
+                "regenerate": {
+                    "tooltip": "Ustvari novo dostopno kodo"
+                }
+            }
+        },
+        "dateTimePicker": {
+            "label": "Datum poteka"
+        }
+    },
+    "quota": {
+        "limitedSpace": "{{used}} od {{limit}} uporabljenih",
+        "unlimitedSpace": "{{used}} od neomejenega prostora",
+        "overQuota": {
+            "tooltip": {
+                "label": "Dosegli ste največjo razpoložljivo kvoto."
+            }
+        },
+        "refresh": {
+            "tooltip": {
+                "label": "Osveži"
+            }
+        }
+    },
+    "search": {
+        "advancedSearch": {
+            "modal": {
+                "button": {
+                    "confirm": "Iskanje",
+                    "reset": "Ponastavi filtre"
+                },
+                "folder": {
+                    "modal": {
+                        "cancel": "Nazaj",
+                        "cascade": "išči tudi v podmapah",
+                        "subtitle": "Rezultati bodo iskani samo znotraj izbrane mape",
+                        "confirm": "Izberite mapo",
+                        "title": "Izberite mapo"
+                    },
+                    "label": "Izberite mapo"
+                },
+                "flagged": {
+                    "label": "Označeno",
+                    "description": "Filtrirajte rezultate po elementih, ki ste jih označili"
+                },
+                "itemType": {
+                    "dropdownOption": {
+                        "audio": "Avdio",
+                        "spreadsheet": "Preglednica",
+                        "document": "Dokument",
+                        "folder": "Mapa",
+                        "image": "Slika",
+                        "presentation": "Predstavitev",
+                        "video": "Video"
+                    },
+                    "label": "Vrsta elementa"
+                },
+                "shared": {
+                    "description": "Filtriraj rezultate po elementih z vsaj enim sodelujočim (poleg vas)",
+                    "label": "Deljeno"
+                },
+                "title": "Napredni filtri",
+                "keywords": {
+                    "label": "Ključne besede"
+                },
+                "owner": {
+                    "label": "Lastnik"
+                }
+            },
+            "button": {
+                "filters_one": "{{count}} napreden filter",
+                "filters_two": "{{count}} napredna filtra",
+                "filters_few": "{{count}} napredni filtri",
+                "filters_other": "{{count}} naprednih filtrov"
+            }
+        },
+        "clear": {
+            "tooltip": {
+                "empty": "Iskalno polje je že prazno",
+                "clear": "Počisti iskalni vnos"
+            }
+        },
+        "header": {
+            "close": "Prenehaјte z iskanjem",
+            "result": "Rezultati, ki vsebujejo vse ključne besede:",
+            "search": "Iskanje",
+            "start": "Začnite iskanje"
+        },
+        "resultsFor": "Rezultati za:",
+        "search": {
+            "tooltip": {
+                "edit": "Uredite iskanje za začetek novega",
+                "empty": "Vnesite ključne besede za začetek iskanja",
+                "search": "Iskanje"
+            }
+        },
+        "searchBar": {
+            "label": {
+                "default": "Vnesite iskalni niz",
+                "active": "Ločite ključne besede z vejico, podpičjem ali pritiskom na tipko TAB"
+            }
+        }
+    },
+    "node": {
+        "alias": {
+            "name_LOCAL_ROOT": "Domov",
+            "name_SHARED_WITH_ME_ROOT": "Deljeno z mano",
+            "name_TRASH_ROOT": "Smeti"
+        },
+        "copy": {
+            "modal": {
+                "button": {
+                    "confirm": "Kopiraj",
+                    "tooltip": {
+                        "confirm": "Tega dejanja tukaj ni mogoče izvesti"
+                    }
+                },
+                "title_one": "Kopiraj {{node.name}}",
+                "title_two": "Kopiraj {{node.name}}",
+                "title_few": "Kopiraj {{node.name}}",
+                "title_other": "Kopiraj {{node.name}}"
+            }
+        },
+        "move": {
+            "error": {
+                "not": {
+                    "allowed": "Ni mogoče premakniti več elementov iz filtra ali iskanja"
+                }
+            },
+            "modal": {
+                "button": {
+                    "confirm": "Premakni",
+                    "tooltip": {
+                        "confirm": "Tega dejanja tukaj ni mogoče izvesti"
+                    }
+                },
+                "input": {
+                    "filter": "Filtriraj mape"
+                },
+                "subtitle": "Izberite ciljno mapo:",
+                "title_one": "Premakni {{node.name}}",
+                "title_two": "Premakni elementa",
+                "title_few": "Premakni elemente",
+                "title_other": "Premakni elemente"
+            }
+        },
+        "rename": {
+            "modal": {
+                "button": {
+                    "confirm": "Preimenuj"
+                },
+                "input": {
+                    "label": {
+                        "name": "Ime elementa"
+                    }
+                },
+                "title": "Preimenuj element"
+            }
+        },
+        "type": {
+            "folder": "Mapa"
+        },
+        "preview": {
+            "failed": "Nalaganje slike neuspešno"
+        }
+    },
+    "secondaryBar": {
+        "filesHome": "Domov",
+        "filters": "Filtri",
+        "filtersList": {
+            "flagged": "Označeno",
+            "myElements": "Moji elementi",
+            "recents": "Nedavni",
+            "sharedByMe": "Deljeno z moje strani",
+            "sharedElements": "Deljeni elementi",
+            "sharedWithMe": "Deljeno z menoj",
+            "trash": "Smeti"
+        },
+        "uploads": "Naložene datoteke"
+    },
+    "errorCode": {
+        "code_ACCOUNT_NOT_FOUND": "Zdi se, da ta e-poštni naslov ni povezan z nobenim uporabnikom",
+        "code_FILE_VERSION_NOT_FOUND": "Oprostite, te različice elementa ni mogoče najti",
+        "code_LINK_NOT_FOUND": "Dejanje ni uspelo. Ta povezava ne obstaja več",
+        "code": "Nekaj je šlo narobe",
+        "code_Generic": "Nekaj je šlo narobe",
+        "code_NODE_COPY_ERROR": "Oprostite, kopiranje elementa ni uspelo. Poskusite znova",
+        "code_NODE_DUPLICATED": "V tej mapi že obstaja element z enakim imenom",
+        "code_NODE_NOT_FOUND": "Zdi se, da ta element ne obstaja ali pa nimate dovoljenja za dostop do njega",
+        "code_SHARE_CREATION_ERROR": "Opravičujemo se, vendar tega elementa ni mogoče deliti s tem uporabnikom",
+        "code_SHARE_NOT_FOUND": "Opravičujemo se, vendar tega deljenja ni mogoče najti",
+        "code_VERSIONS_LIMIT_REACHED": "Dejanja ni mogoče dokončati. Dosegli ste največjo dovoljeno mejo.",
+        "code_OVER_QUOTA_REACHED": "Dosegli ste omejitev shrambe. Izbrišite nekaj elementov, da sprostite prostor, in poskusite znova",
+        "operation_copyNodes": "Kopiranje ni uspelo.",
+        "operation_cloneVersion": "Kloniranje ni uspelo.",
+        "code_MISSING_FIELD": "Prišlo je do notranje napake, zato ni bilo mogoče obnoviti vseh podatkov o tem elementu",
+        "code_NODE_WRITE_ERROR": "Zdi se, da tega elementa ni mogoče urejati ali pa nimate dovoljenja za njegovo urejanje"
+    },
+    "folder": {
+        "create": {
+            "modal": {
+                "title": "Ustvari novo mapo",
+                "button": {
+                    "confirm": "Ustvari"
+                },
+                "input": {
+                    "label": {
+                        "name": "Ime mape"
+                    }
+                }
+            }
+        }
+    },
+    "label": {
+        "app_name": "Datoteke"
+    },
+    "selectionMode": {
+        "header": {
+            "exit": "Izhod iz načina izbire",
+            "unselectAll": "Počisti izbor",
+            "selectAll": "Izberite vse"
+        },
+        "node": {
+            "tooltip": "Aktiviraj način izbire"
+        }
+    },
+    "snackbar": {
+        "clipboard": {
+            "email": "E-poštni naslov kopiran",
+            "itemShortcutCopied": "Bližnjica do elementa kopirana",
+            "accessCodeCopied": "Dostopna koda kopirana"
+        },
+        "collaborationLink": {
+            "actionLabel": {
+                "copyLink": "Kopiraj povezavo"
+            },
+            "copyCollaborationLink": "Povezava za sodelovanje kopirana",
+            "newCollaborationLinkGenerated": {
+                "label": "Nova povezava za sodelovanje ustvarjena"
+            }
+        },
+        "copyNodes": {
+            "action": "Pojdi v mapo",
+            "error": "Nekaj je šlo narobe, poskusite znova",
+            "success": "Element kopiran"
+        },
+        "decreaseYourOwnShare": {
+            "success": "Pravice uspešno posodobljene"
+        },
+        "deletePermanently": {
+            "error": "Napaka",
+            "success": "Uspešno"
+        },
+        "deleteShare": {
+            "error": "Napaka",
+            "success": "Uspešno"
+        },
+        "download": {
+            "start": "Prenos se bo kmalu začel",
+            "error": "Velikost prenosa presega {{limit}} omejitve. Zmanjšajte velikost elementov za prenos"
+        },
+        "markForDeletion": {
+            "error": "Nekaj je šlo narobe, poskusite znova",
+            "showTrash": "Odpri mapo Smeti",
+            "success": "Element premaknjen v smeti"
+        },
+        "moveNodes": {
+            "action": "Pojdi v mapo",
+            "success": "Element premaknjen",
+            "error": "Nekaj je šlo narobe, poskusite znova"
+        },
+        "publicLink": {
+            "actionLabel": {
+                "copyLink": "Kopiraj povezavo"
+            },
+            "copyLink": "{{linkName}} kopirana",
+            "linkUpdated": {
+                "label": "{{linkName}} posodobljena"
+            },
+            "newPublicLinkGenerated": {
+                "label": "Nova {{linkName}} ustvarjena"
+            }
+        },
+        "restore": {
+            "showInFolder": "Prikaži v mapi",
+            "success": "Uspešno",
+            "error": "Nekaj je šlo narobe, poskusite znova"
+        },
+        "unflag": {
+            "success": "Zastavica uspešno odstranjena"
+        },
+        "upload": {
+            "foldersNotAllowed": "Map ni mogoče naložiti",
+            "goToFolder": "Pojdi v mapo",
+            "moreInfo": "Več informacij",
+            "nodesNotAllowed": "Nekaterih elementov ni bilo mogoče naložiti",
+            "success": "Nalaganje uspešno v {{destination}}"
+        },
+        "version": {
+            "clone": "Različica klonirana kot trenutna",
+            "keepForeverRemoved": "Oznaka \"trajno shrani\" odstranjena",
+            "keepForeverAdded": "Različica označena za trajno shranjevanje"
+        },
+        "createDocument": {
+            "error": {
+                "overQuota": {
+                    "presentation": "Ustvarjanje nove predstavitve ni uspelo. Dosegli ste omejitev prostora. Izbrišite nekaj elementov in poskusite znova",
+                    "actionLabel": "V redu",
+                    "document": "Ustvarjanje novega dokumenta ni uspelo. Dosegli ste omejitev prostora. Izbrišite nekaj elementov in poskusite znova",
+                    "spreadsheet": "Ustvarjanje nove preglednice ni uspelo. Dosegli ste omejitev prostora. Izbrišite nekaj elementov in poskusite znova"
+                }
+            }
+        },
+        "error": {
+            "overQuota": {
+                "actionLabel": "V redu"
+            }
+        },
+        "accessCode": {
+            "regenerate": "Nova dostopna koda ustvarjena"
+        },
+        "openWithDocs": {
+            "error": {
+                "pleaseDownload": "Za ogled elementa ga prenesite na svojo napravo",
+                "exceedSizeLimit": "Element presega dovoljeno velikost in ga ni mogoče odpreti."
+            }
+        },
+        "transferOwnership": {
+            "success1": "Lastništvo je bilo uspešno preneseno.",
+            "success2": "Predmeti so sedaj v vaši mapi \"Deli z menoj\".",
+            "error": {
+                "overQuota": "Prenos lastništva ni uspel.",
+                "overQuota2": "Novi lastnik nima na voljo dovolj prostora za shranjevanje."
+            },
+            "actionLabel": "V redu"
+        }
+    },
+    "sortingDropdown": {
+        "ascendingOrder": "Naraščajoče",
+        "descendingOrder": "Padajoče",
+        "icon": {
+            "tooltip": {
+                "OrderLastUpdateDescending": "Padajoče po zadnji posodobitvi",
+                "OrderNameAscending": "Naraščajoče po imenu",
+                "OrderNameDescending": "Padajoče po imenu",
+                "OrderSizeAscending": "Naraščajoče po velikosti",
+                "OrderSizeDescending": "Padajoče po velikosti",
+                "OrderLastUpdateAscending": "Naraščajoče po zadnji posodobitvi"
+            }
+        },
+        "lastUpdate": "Zadnja posodobitev",
+        "name": "Ime",
+        "size": "Velikost"
+    },
+    "uploadItem": {
+        "queued": "V čakalni vrsti"
+    },
+    "uploads": {
+        "banner": {
+            "overQuota": {
+                "title": "Presežena kvota",
+                "description": "Nalaganje nekaterih elementov ni uspelo, ker ste dosegli omejitev prostora za shranjevanje. Izbrišite nekaj elementov, da sprostite prostor, in poskusite znova."
+            }
+        },
+        "clean": {
+            "completed": "Počisti zaključena nalaganja"
+        },
+        "destination": {
+            "home": "Nalaganje je bilo izvedeno v domačo mapo"
+        },
+        "dropzone": {
+            "message": {
+                "disabled": "Priloge ni mogoče spustiti na tem območju",
+                "folderView": {
+                    "disabled": "Priloge ni mogoče spustiti na tem območju",
+                    "enabled": "Spustite priloge tukaj,\nda jih hitro dodate tej mapi"
+                },
+                "otherView": {
+                    "enabled": "Spustite priloge tukaj,\nda jih hitro dodate v svojo domačo mapo"
+                }
+            },
+            "title": {
+                "disabled": "Način povleci in spusti.",
+                "enabled": "Način povleci in spusti."
+            }
+        },
+        "error": {
+            "moreInfo": {
+                "foldersNotAllowed": "Map ni mogoče naložiti. Če poskušate naložiti datoteko, je sistem morda ni prepoznal. Poskusite znova z gumbom \"NALOŽI\"."
+            }
+        }
+    },
+    "header": {
+        "iconTooltip": {
+            "ListLayout": "Postavitev seznam",
+            "GridLayout": "Postavitev mreža"
+        }
+    },
+    "notifications": {
+        "newShare": {
+            "message": "<bold>{{email}}</bold> je z vami delil <bold>{{node}}</bold>"
+        },
+        "empty": {
+            "title": "Ni obvestil",
+            "message": "Trenutno nimate nobenih obvestil"
+        },
+        "addedNode": {
+            "message": "<bold>{{email}}</bold> je dodal <bold>{{node}}</bold> v <bold>{{folder}}</bold>"
+        },
+        "removedNode": {
+            "message": "<bold>{{email}}</bold> je odstranil <bold>{{node}}</bold> iz <bold>{{folder}}</bold>"
+        },
+        "title": "Obvestila",
+        "refresh": "Preveri za posodobitve",
+        "transferredOwnership": {
+            "message": "<bold>{{email}}</bold> je prenesel lastništvo predmetov na vas. Najdete jih v mapi <bold>{{folder}}</bold>"
+        }
+    },
+    "transferOwnership": {
+        "modal": {
+            "note": "Po prenosu:",
+            "note1": "Ostali boste <bold>sodelavec z možnostmi urejanja in deljenja.</bold>",
+            "description": "Izberite novega lastnika za izbrane elemente.",
+            "note2": "Vse nastavitve deljenja bodo ohranjena.",
+            "note3": "Novi lastnik <bold>bo obveščen.</bold>",
+            "note4": "Upoštevajte:",
+            "note5": "Če novi lastnik preseže svojo kvoto za shranjevanje, bo prenos neuspešen.",
+            "note6": "Ta dejanje je dokončno in ga ni mogoče razveljaviti.",
+            "placeholder": "Izberite novega lastnika",
+            "loadingTooltip": "Preverjanje kvote za shranjevanje novega lastnika...",
+            "available": "Novi lastnik ima na voljo dovolj prostora za shranjevanje.",
+            "unavailable": "Novi lastnik nima na voljo dovolj prostora za shranjevanje.",
+            "unavailableTooltip": "Novi lastnik nima na voljo dovolj prostora za shranjevanje.",
+            "button": {
+                "confirm": "Prenesi"
+            },
+            "loading": "Preverjanje kvote za shranjevanje novega lastnika..."
+        }
+    }
+}

@@ -1,0 +1,1 @@
+var globalTimer;self.onmessage=function(e){switch(e.data.type){case"start":self.postMessage("workerStarted");break;case"frameUpdateTimer":globalTimer&&clearInterval(globalTimer),globalTimer=setInterval((function(){self.postMessage("update")}),1e3/30);break;case"stop":clearInterval(globalTimer),globalTimer=null}};

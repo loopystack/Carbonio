@@ -1,0 +1,661 @@
+{
+    "action": {
+        "search": "بحث",
+        "share_folder": "مشاركة المجلد",
+        "delete_permanently": "احذفها نهائيا",
+        "contactGroup": {
+            "delete": "حذف"
+        },
+        "copy": "نسخ",
+        "delete": "حذف",
+        "edit_distribution_list": "تعديل",
+        "goto_folder": "انتقل إلى المجلد",
+        "mail": "ارسل بريد الكتروني",
+        "reset_filters": "إعادة تعيين عوامل التصفيه",
+        "send_msg": "ارسل بريد الكتروني",
+        "edit": "تعديل",
+        "add_shared_address_books": "إضافة مشاركات"
+    },
+    "displayer": {
+        "search_description1": "أو حدد \"فرز متقدم\" لتحسين بحثك.",
+        "search_description2": "حاول بدء بحث آخر.",
+        "search_title3": "لا توجد نتائج لبحثك.",
+        "search_title4": "حدد نتيجة واحدة أو أكثر لتنفيذ الإجراءات أو عرض التفاصيل.",
+        "search_list_title1": "يبدو أنه لا توجد نتائج. استمر في البحث!",
+        "search_list_title2": "لا يتطابق أي من العناصر الخاصة بك مع بحثك.",
+        "search_title1": "ابدأ بحثًا آخر",
+        "search_title2": "عذرا، ولكن لا توجد نتائج لبحثك",
+        "description5": "اكتشف جميع الطرق التي يمكنك من خلالها التواصل مع المستخدمين الآخرين.",
+        "description6": "استخدم وضع \"تحرير\" لإضافة أي ملاحظة شخصية إلى جهة اتصال.",
+        "description4": "قم بإنشاء واحدة جديدة بالنقر فوق الزر \"جديد\".",
+        "description2": "انقر فوق الزر \"جديد\" لبدء إنشاء واحدة جديدة.",
+        "description3": "انقر فوق الزر \"جديد\" لإنشاء مجموعة جديدة من جهات الاتصال.",
+        "list_title1": "يبدو أنه لا توجد جهات اتصال حتى الآن",
+        "search_description3": "تحقق من التدقيق الإملائي وخيارات عوامل التصفيه أو جرب استخدام كلمة رئيسية أخرى.",
+        "title6": "خصص جهة اتصال",
+        "distribution_list": {
+            "member_not_visible": "ليس لديك الصلاحيات لرؤية أعضاء قائمة التوزيع هذه. لمزيد من المعلومات، اسأل المسؤول.",
+            "label": {
+                "manager_total": "مجموع قائمة المدراء {{total}}",
+                "description": "الوصف",
+                "filter_hint": "يمكنك تصفية هذه القائمة من خلال البحث عن اسم عضو معين.",
+                "member_total": "مجموع قائمة الأعضاء {{total}}"
+            },
+            "no_details": "لا توجد تفاصيل إضافية لقائمة التوزيع هذه. لمزيد من المعلومات، اسأل المسؤول.",
+            "empty_displayer": "حدد قائمة توزيع أو اتصل بالمسؤول للحصول على واحدة.",
+            "no_details_owner": "لا توجد تفاصيل إضافية لقائمة التوزيع هذه. قم بتحرير قائمة التوزيع لإضافتها أو طلبها من المسؤول.",
+            "placeholder": {
+                "filter_member": "تصفية عنوان"
+            }
+        },
+        "description8": "حدد جهة اتصال أو مجموعة من جهات الاتصال لإرسال رسائل بريد إلكتروني مشتركة.",
+        "description7": "قم بإنشاء مجموعة من جهات الاتصال بالنقر فوق زر \"جديد\".",
+        "title5": "إختر جهة اتصال",
+        "title1": "قم بإنشاء جهة اتصال جديدة بالنقر فوق الزر \"جديد\".",
+        "title10": "تحديد جهات الاتصال واستعادتها من سلة المهملات",
+        "title2": "شارك جميع أعمالك مع جهات الاتصال الخاصة بك.",
+        "title3": "ابق على اتصال مع زملائك.",
+        "title4": "تخصيص جهات الاتصال الخاصة بك عن طريق إضافة ملاحظات شخصية",
+        "title7": "ابق على اتصال مع زملائك",
+        "title8": "إرسال بريد إلكتروني مشترك",
+        "title9": "انقر على رمز سلة المهملات لحذف جهة اتصال.",
+        "list_title2": "سلة المهملات فارغة"
+    },
+    "label": {
+        "activate_selection_mode": "تفعيل وضع الاختيار",
+        "cancel": "إلغاء",
+        "delete_tag_name": "حذف علامةبإسم {{name}}",
+        "discard_changes": "تجاهل التغييرات",
+        "folder_name": "اسم المجلد",
+        "delete": "حذف",
+        "create": "انشئ",
+        "create_tag": "انشئ علامة",
+        "delete_tag": "حذف العلامة",
+        "filter_folders": "فرز المجلدات",
+        "empty": "فارغ",
+        "error_try_again": "حدث خطأ ما، يرجى المحاولة مرة أخرى",
+        "no_special_char_allowed": "يجب ألا يحتوي الاسم على أي حرف خاص",
+        "new_folder": "مجلد جديد",
+        "edit": "‬عدل",
+        "edit_tag": "عدل العلامة",
+        "errors": {
+            "upload_failed_generic": "فشل تحميل الملف \"{{filename}}\""
+        },
+        "move": "نقل",
+        "edit_access": "عدل صلاحيات الوصول",
+        "edit_tag_name": "عدل العلامة \"{{name}}\"",
+        "of": "من",
+        "select_color": "حدد اللون",
+        "resend": "إعادة إرسال",
+        "restore": "إستعادة",
+        "revoke": "الغاء",
+        "save": "حفظ",
+        "search_activate_selection_mode": "وضع الاختيار غير متاح حالياً في نتائج البحث",
+        "share_with": "شارك مع",
+        "type": "النوع",
+        "tag_name": "اسم العلامة",
+        "tags": "علامات",
+        "share": "مشاركة",
+        "tag": "علامه",
+        "tag_max_length": "يسمح بحد أقصى 128 حرفا",
+        "undo": "تراجع",
+        "new_tag": "علامة جديدة",
+        "results_for": "نتائج عن:",
+        "root": "الرئيسي",
+        "newContactGroup": "مجموعة جهات اتصال جديدة",
+        "new_address_book": "دفتر عناوين جديد",
+        "new_contact": "جهة اتصال جديدة",
+        "new_contact_created": "تم إنشاء جهة اتصال جديدة",
+        "add_share": "إضافة مشاركة",
+        "destination_address_book": "دفتر عناوين الوجهة",
+        "address_book_restored": "تم استعادة دفتر العناوين",
+        "edit_access_name": "تعديل خصائص الوصول لـ {{name}}",
+        "edit_contacts": "تعديل جهات الاتصال",
+        "edit_email": "تحرير البريد الإلكتروني",
+        "email": "بريد إلكتروني",
+        "groups_app_name": "مجموعات الاتصال وقوائم التوزيع",
+        "import_address_book": "استيراد ملف CSV",
+        "include_shared_folders": "تضمين دفاتر العناوين المشتركة",
+        "shares_folder_edit": "مشاركة دفتر العناوين هذا",
+        "contacts": "جهات الاتصال",
+        "notes": "ملحوظات",
+        "discard": "إلغاء",
+        "edit_folder_properties": "تعديل إعدادات {{name}}",
+        "edit_invalid_email": "البريد الإلكتروني غير صالح ، انقر لتعديله",
+        "export_address_book": "تصديره كملف CSV",
+        "autocomplete": "الإكمال التلقائي",
+        "cannot_move": "لا يمكن الانتقال إلى نفس المجلد",
+        "advanced_filter_zero": "{{count}} مرشح متقدم",
+        "advanced_filter_one": "مرشح {{count}} متقدم",
+        "advanced_filter_two": "مرشحات {{count}} متقدمان",
+        "advanced_filter_few": "{{count}} مرشحات متقدمه",
+        "advanced_filter_many": "{{count}} مرشح متقدم",
+        "advanced_filter_other": "{{count}} مرشح متقدم",
+        "contact_created_in_folder": "سيتم إنشاء جهة الاتصال هذه في المجلد \"{{name}}\"",
+        "contact_setting": "إعدادات جهات الاتصال",
+        "no_data": "لا توجد بيانات",
+        "no_name": "لا اسم",
+        "note": "ملحوظة:",
+        "options": "خيارات",
+        "revoke_without_notification": "إلغاء الوصول دون إرسال إشعار",
+        "select_all_addresses_zero": "حدد {{count}} عنوان",
+        "select_all_addresses_one": "حدد {{count}} عنوان",
+        "select_all_addresses_two": "حدد عنوانان {{count}}",
+        "select_all_addresses_few": "حدد {{count}} عناوين",
+        "select_all_addresses_many": "حدد {{count}} عنوان",
+        "select_all_addresses_other": "حدد {{count}} عنوان",
+        "show_more": "تظهر المزيد",
+        "update": "تحديث",
+        "website_zero": "موقع",
+        "website_one": "موقع",
+        "website_two": "موقعان",
+        "website_few": "مواقع",
+        "website_many": "موقع",
+        "website_other": "موقع",
+        "app_name": "جهات الاتصال",
+        "revoke_share": "إلغاء مشاركة {{title}}",
+        "revoke_with_custom_msg": "إلغاء الوصول لإرسال إشعار مخصص",
+        "revoke_with_standard_msg": "إلغاء الوصول لإرسال إشعار قياسي",
+        "find_shares": "البحث عن المشاركات",
+        "find_share": "البحث عن مشاركة",
+        "export_contact": "تصدير معلومات الإتصال كملف vCard",
+        "keyword": "الكلمات الرئيسية",
+        "distribution_list_app_name": "قوائم التوزيع",
+        "filter_mode": "وضعية المرشح",
+        "invalid_query": "يتم تجاهل الأحرف الخاصة مثل :، \"، -، !، إلخ، في البحث. قد يؤدي هذا إلى نتائج غير متوقعة لما يلي:"
+    },
+    "folders": {
+        "trash": "سلة المهملات",
+        "root": "المجلد الرئيسي",
+        "contacts": "جهات الاتصال",
+        "auto_contacts": "جهات الاتصال المرسلة بالبريد الإلكتروني"
+    },
+    "messages": {
+        "snackbar": {
+            "conversation_move": "تم نقل المحادثة بنجاح",
+            "folder_moved": "تم نقل المجلد بنجاح",
+            "message_move": "تم نقل الرسالة بنجاح",
+            "tag_created": "تم إنشاء العلامة {{name}} بنجاح",
+            "tag_deleted": "تم حذف العلامة {{name}} بنجاح",
+            "tag_updated": "تم تحديث العلامة بنجاح",
+            "tag_not_updated": "حدث خطأ ما ، لم يتم تحديث العلامة. يرجى المحاولة مرة أخرى.",
+            "address_book_moved": "تم نقل دفتر العناوين إلى المجلد المراد نقله إليه",
+            "contact_deleted_permanently": "حذفت جهة الاتصال نهائياً",
+            "contact_moved": "تم نقل الاتصال",
+            "contact_moved_to_trash": "تم نقل الاتصال إلى المهملات",
+            "contact_restored": "تم استعادة جهة الاتصال"
+        },
+        "modal": {
+            "delete": {
+                "sure_delete_contact_zero": "هل أنت متأكد من حذف جهة الاتصال هذه بشكل دائم؟",
+                "sure_delete_contact_one": "هل أنت متأكد من حذف جهة الاتصال هذه بشكل دائم؟",
+                "sure_delete_contact_two": "هل أنت متأكد من حذف جهتا الاتصال هاتين بشكل دائم؟",
+                "sure_delete_contact_few": "هل أنت متأكد من حذف جهات الاتصال بشكل دائم؟",
+                "sure_delete_contact_many": "هل أنت متأكد من حذف جهات الاتصال بشكل دائم؟",
+                "sure_delete_contact_other": "هل أنت متأكد من حذف جهات الاتصال بشكل دائم؟",
+                "if_delete_lost_forever": "من خلال حذف هذا الاتصال بشكل دائم لن تتمكن من استعادته بعد الآن ، تابع؟"
+            }
+        }
+    },
+    "message": {
+        "delete_tag_message2": "بمجرد حذفه ، ستتم إزالته من كل عنصر المعلمه به.",
+        "delete_tag_message1": "هل أنت متأكد من حذف العلامة \"{{name}}\"؟",
+        "snackbar": {
+            "settings_saved": "تم حفظ التعديلات بشكل صحيح"
+        },
+        "new_contact": "سيتم إنشاء جهة الاتصال هذه في مجلد \"جهات الاتصال\"",
+        "require_field": "املأ واحدًا على الأقل من الحقول المطلوبه *"
+    },
+    "share": {
+        "recipients_address": "عناوين البريد الإلكتروني للمستلمين",
+        "share_note": "تعرض الرسالة العامه اسمك واسم العنصر المشترك والأذونات الممنوحة للمستلمين ومعلومات تسجيل الدخول.",
+        "options": {
+            "share_calendar_with": {
+                "public": "عام (للعرض فقط، لا يلزم وجود كلمة سر)",
+                "external_guests": "الضيوف الخارجيون (للعرض فقط)",
+                "internal_users_groups": "المستخدمون الداخليون أو المجموعات الداخلية"
+            }
+        },
+        "administer": "يدير",
+        "allowed_actions": "الإجراءات المسموح بها",
+        "manager": "مدير",
+        "read": "قرائة فقط",
+        "remove_from_this_list": "إزالة من هذه القائمة",
+        "add": "أضف",
+        "insert": "أدخل",
+        "admin": "مسؤول",
+        "contact_folder": "دفتر العناوين",
+        "filter_user": "‬ابحث عن المستخدمين",
+        "find_contact_shares": "ابحث عن المشاركات مع جهات الاتصال",
+        "find_shares": "البحث عن المشاركات",
+        "find_shares_label": "حدد دفتر العناوين الذي تريد رؤيته في شجرة جهات الاتصال",
+        "none": "لا أحد",
+        "owner": "مالك",
+        "role": "دور",
+        "share_info": "معلومات دفتر العناوين المشترك",
+        "share_removed_succesfully": "تمت إزالة المشاركة بنجاح",
+        "shared_folders": "دفاتر العناوين المشتركة",
+        "shared_item": "العنصر المشترك",
+        "shared_items": "دفاتر العناوين المشتركة لـ {{value}}",
+        "send_notification": "إرسال إشعار حول هذه المشاركة",
+        "share_added_succesfully": "تمت إضافة المشاركة بنجاح",
+        "standard_message": "إضافة ملاحظة إلى الرسالة العامة",
+        "viewer": "مُشاهد",
+        "workflow": "سير العمل",
+        "write": "كتابة",
+        "link_name": "{{shareName}} من {{ownerName}}",
+        "is_contained_in": "موجود في"
+    },
+    "snackbar": {
+        "tag_removed": "تم إزالة العلامة \"{{tag}}\"",
+        "email_copied_to_clipboard": "تم نسخ البريد الإلكتروني إلى الحافظة.",
+        "tag_applied": "تم تطبيق العلامه \"{{tag}}\"",
+        "share_resend": "إعادة إرسال الدعوة",
+        "share_revoke": "تم إلغاء حق الوصول إلى المشاركة",
+        "delete_contact_group": {
+            "confirm": {
+                "success": "تم حذف مجموعة الاتصال بنجاح"
+            }
+        },
+        "edit_distribution_list": {
+            "save": {
+                "success": "تم حفظ تعديلات قائمة التوزيع \"{{displayName}}\" بنجاح"
+            }
+        },
+        "folder_edited": "تم تحرير دفتر العناوين بنجاح",
+        "folder_shared": "تمت مشاركة دفتر العناوين",
+        "import_contacts_success_zero": "تم استيراد {{number}} جهة إتصال وإضافتها إلى دفتر العناوين المحدد",
+        "import_contacts_success_one": "تم استيراد {{number}} جهة إتصال وإضافتها إلى دفتر العناوين المحدد",
+        "import_contacts_success_two": "تم استيراد {{number}} جهتا إتصال وإضافتها إلى دفتر العناوين المحدد",
+        "import_contacts_success_few": "تم استيراد {{number}} جهات إتصال وإضافتها إلى دفتر العناوين المحدد",
+        "import_contacts_success_many": "تم استيراد {{number}} جهة إتصال وإضافتها إلى دفتر العناوين المحدد",
+        "import_contacts_success_other": "تم استيراد {{number}} جهة إتصال وإضافتها إلى دفتر العناوين المحدد",
+        "share_updated": "تم تحديث إعدادات الوصول"
+    },
+    "modal": {
+        "initializeError": {
+            "content": "يرجى تحديث الصفحة أو المحاولة مرة أخرى لاحقًا. قد تظل وحدات أخرى متاحة بوظائف محدودة.",
+            "buttonConfirm": "إعادة التحميل",
+            "title": "حدث خطأ ما"
+        },
+        "delete": {
+            "contactGroup": {
+                "header": "حذف {{contactGroupName}}",
+                "body1": "هل أنت متأكد من حذف مجموعة الاتصال المحددة؟",
+                "body2": "إذا قمت بحذفها سفقدها إلى الأبد."
+            },
+            "button": {
+                "confirm": "إحذف"
+            }
+        },
+        "destination": "مجلد الوجهة",
+        "edit_distribution_list": {
+            "title": "تعديل \"{{displayName}}\""
+        },
+        "cancel": "ألغِ",
+        "close": {
+            "tooltip": "أغلق"
+        },
+        "address_book_name": "اسم دفتر العناوين"
+    },
+    "tooltip": {
+        "folder_linked_status": "تمت مشاركتها معي",
+        "revoke": "تعطيل الوصول",
+        "list_trash": {
+            "deletePermanently": "حذف جهة الاتصال بشكل دائم"
+        },
+        "address_book_sharing_status_zero": "لم يتم مشاركتها مع أحد",
+        "address_book_sharing_status_one": "تمت المشاركة مع شخص {{count}}",
+        "address_book_sharing_status_two": "تمت المشاركة مع شخصان",
+        "address_book_sharing_status_few": "تمت المشاركة مع {{count}} أشخاص",
+        "address_book_sharing_status_many": "تمت المشاركة مع {{count}} شخصاً",
+        "address_book_sharing_status_other": "تمت المشاركة مع {{count}} شخصٍ",
+        "resend": "إرسال إشعار بالبريد الإلكتروني حول هذه المشاركة",
+        "folder_sharing_status_zero": "تمت مشاركته مع 0 أشخاص",
+        "folder_sharing_status_one": "تمت مشاركته مع شخص واحد",
+        "folder_sharing_status_two": "تمت مشاركته مع شخصين",
+        "folder_sharing_status_few": "تمت مشاركته {{count}} أشخاص",
+        "folder_sharing_status_many": "تمت مشاركته {{count}} شخص",
+        "folder_sharing_status_other": "تمت مشاركته {{count}} شخص"
+    },
+    "folder": {
+        "modal": {
+            "footer": {
+                "go_back": "عُد"
+            },
+            "new": {
+                "body": {
+                    "message1": "اسم دفتر عناوين جديد",
+                    "message2": "حدد دفتر العناوين الذي سيحتوي على دفتر العناوين الذي تم إنشاؤه حديثًا:"
+                },
+                "title2": "إنشاء مجلد جديد",
+                "create_footer": "إنشاء ونقل",
+                "input": {
+                    "name": "أضف اسم دفتر العناوين",
+                    "name_exist": "الاسم موجود بالفعل في هذا المسار"
+                },
+                "title": "إنشاء دفتر عناوين جديد"
+            },
+            "empty": {
+                "message2": "سيتم حذف جميع جهات الاتصال ذات الصلة نهائيًا ولن يكون من الممكن استعادتها.",
+                "body": {
+                    "message1": "هل تريد إفراغ دفتر العناوين المحدد؟",
+                    "message2": "إذا قمت بإفراغه، سيتم نقل كل المحتوى ذي الصلة إلى سلة المهملات."
+                },
+                "message1": "هل تريد إفراغ دفتر العناوين المحدد؟",
+                "message3": "هل تريد إفراغ سلة المهملات؟",
+                "message4": "سيتم حذف محتواه نهائيًا ولن يكون من الممكن استعادته.",
+                "title": "أفراغ {{addressBookName}}"
+            },
+            "edit": {
+                "body": {
+                    "item": {
+                        "empty": "لا يوجد مسار متاح"
+                    }
+                }
+            },
+            "move": {
+                "body": {
+                    "message1": "حدد دفتر العناوين الذي تريد نقل العنوان إليه:",
+                    "message3": "حدد المجلد الذي تريد نقل العنصر إليه:"
+                },
+                "input": {
+                    "filter": "تصفية دفتر العناوين"
+                },
+                "title": "أنقل {{addressBookName}}"
+            },
+            "delete": {
+                "body": {
+                    "message2": "هل تريد حذف دفتر العناوين المحدد بشكل دائم؟ إذا قمت بحذفه، فسيتم إزالة المحتوى المرتبط به بشكل دائم ولن يكون من الممكن استرداد دفتر العناوين بعد الآن.",
+                    "message1": "هل تريد حذف دفتر العناوين المحدد؟ إذا قمت بحذفه، فسيتم إزالة المحتوى المرتبط به بشكل دائم ولن يكون من الممكن استرداد دفتر العناوين بعد الآن."
+                },
+                "title": "حذف {{addressBookName}}"
+            },
+            "item": {
+                "empty": "لا يوجد عناصر متاحة"
+            },
+            "restore": {
+                "create_footer": "إنشاء واستعادة"
+            }
+        },
+        "snackbar": {
+            "folder_new": "تم إنشاء دفتر عناوين جديد",
+            "address_book_moved_to_trash": "تم نقل دفتر العناوين إلى سلة المهملات",
+            "address_book_permanently_deleted": "تم حذف دفتر العناوين بشكل دائم",
+            "trash_empty": "تم إفراغ مجلد سلة المهملات بنجاح",
+            "folder_empty": "تم إفراغ دفتر العناوين بنجاح"
+        },
+        "share_folder": "مشاركة دفتر العناوين",
+        "type": "مجلد جهات الاتصال",
+        "action": {
+            "delete": "حذف دفتر العناوين",
+            "deleteContactGroup": "حذف \"{{contactGroupTitle}}\"",
+            "delete_permanently": "حذف دفتر العناوين بشكل دائم",
+            "edit": "تعديل دفتر العناوين",
+            "empty": {
+                "folder": "دفتر العناوين فارغ",
+                "trash": "أفرغ سلة المهملات"
+            },
+            "move": "أنقل",
+            "moved": "تم نقل دفتر العناوين بنجاح"
+        }
+    },
+    "board": {
+        "label": {
+            "description": "الوصف"
+        },
+        "newContactGroup": {
+            "addresses": {
+                "label": "العناوين"
+            },
+            "name": "مجموعة جديدة",
+            "input": {
+                "contact_input": {
+                    "error": {
+                        "address_already_present_zero": "عنوان موجود بالفعل",
+                        "address_already_present_one": "عنوان موجود بالفعل",
+                        "address_already_present_two": "عنوانين موجودين بالفعل",
+                        "address_already_present_few": "عناوين موجوده بالفعل",
+                        "address_already_present_many": "عنوان موجود بالفعل",
+                        "address_already_present_other": "عنوان موجود بالفعل",
+                        "invalid_address_zero": "عنوان غير صالح",
+                        "invalid_address_one": "عنوان غير صالح",
+                        "invalid_address_two": "عنوانين غير صالحين",
+                        "invalid_address_few": "عناوين غير صالحه",
+                        "invalid_address_many": "عنوان غير صالح",
+                        "invalid_address_other": "عنوان غير صالح",
+                        "invalid_already_present_addresses": "العناوين غير الصالحة والموجودة بالفعل"
+                    },
+                    "placeholder": "اكتب عنوانا ، انقر فوق علامة \"+\" لإضافته إلى المجموعة",
+                    "title": "قائمة العناوين"
+                },
+                "name_input": {
+                    "error": {
+                        "max_length": "الحد الأقصى المسموح به هو 256 حرفا",
+                        "required": "اسم المجموعة مطلوب، أدخل اسماً للمتابعة"
+                    },
+                    "name": {
+                        "label": "اسم المجموعة*"
+                    }
+                }
+            },
+            "snackbar": {
+                "contact_group_created": "تم إنشاء مجموعة جهات الاتصال بنجاح"
+            },
+            "title": "مجموعة جديدة"
+        },
+        "editContactGroup": {
+            "snackbar": {
+                "contact_group_edited": "تم تحديث المجموعة بنجاح",
+                "error": "حدث خطأ ما في حفظ التعديلات ، حاول مرة أخرى"
+            }
+        }
+    },
+    "contactGroupDisplayer": {
+        "label": {
+            "members_total": "العناوين: {{count}}"
+        }
+    },
+    "contactGroupList": {
+        "addressCount_zero": "{{count}} عنوان",
+        "addressCount_one": "عنوان {{count}}",
+        "addressCount_two": "{{count}} عنوان",
+        "addressCount_few": "{{count}} عناوين",
+        "addressCount_many": "{{count}} عنوان",
+        "addressCount_other": "{{count}} عنوان",
+        "emptyList": "لم يتم إنشاء مجموعات اتصال حتى الآن"
+    },
+    "contact_restored": "تم استعادة الاتصال",
+    "secondaryBar": {
+        "contextualMenu": {
+            "new_contact_group_creation_action": "مجموعة جهات اتصال جديدة"
+        },
+        "distributionLists": "قوائم التوزيع",
+        "distributionListsManager": "المدير",
+        "distributionListsMember": "العضو",
+        "myContactGroups": "مجموعات الاتصال الخاصة بي",
+        "contactGroups": "مجموعات الاتصال"
+    },
+    "contacts": {
+        "importAction": {
+            "modalTitle": "استيراد جهات الاتصال",
+            "modalButton": "استورد"
+        }
+    },
+    "distribution_list": {
+        "tabs": {
+            "members": "قائمة الأعضاء",
+            "details": "التفاصيل",
+            "managers": "قائمة المدراء"
+        },
+        "label": {
+            "empty_message": "لا توجد قوائم توزيع حتى الآن."
+        }
+    },
+    "edit_dl_component": {
+        "error": {
+            "invalid_and_duplicated_addresses": "العناوين غير الصالحة والموجودة مسبقاً",
+            "duplicated_address_zero": "العنوان موجود مسبقاً",
+            "duplicated_address_one": "العنوان موجود مسبقاً",
+            "duplicated_address_two": "العنوانين موجودين مسبقاً",
+            "duplicated_address_few": "عناوين موجودة مسبقاً",
+            "duplicated_address_many": "عنوان موجود مسبقاً",
+            "duplicated_address_other": "عناوين موجودة مسبقاً",
+            "invalid_address_zero": "العنوان غير صالح",
+            "invalid_address_one": "العنوان غير صالح",
+            "invalid_address_two": "العنوانين غير صالحين",
+            "invalid_address_few": "عناوين غير صالحه",
+            "invalid_address_many": "عنوان غير صالح",
+            "invalid_address_other": "عنوان غير صالح"
+        },
+        "input": {
+            "description": {
+                "label": "الوصف"
+            },
+            "name": {
+                "error": {
+                    "max_length": "الحد الأقصى للطول المسموح به هو 256 حرفا"
+                },
+                "label": "اسم قائمة التوزيع"
+            }
+        },
+        "label": {
+            "dl_email": "قائمة التوزيع",
+            "hint": "يمكنك تصفية هذه القائمة من خلال البحث عن اسم عضو معين أو إضافة أعضاء جدد من خلال تعديل قائمة التوزيع.",
+            "members_total": "قائمة الأعضاء {{total}}"
+        },
+        "placeholder": {
+            "add_members": "اكتب عنوانًا، ثم انقر فوق \"+\" لإضافته إلى قائمة التوزيع",
+            "filter_member": "تصفية عنوان"
+        }
+    },
+    "import_contacts": {
+        "modal": {
+            "description": "سيتم استيراد جهات الاتصال الموجودة داخل الملف {{fileName}} المختار داخل مجلد دفتر العناوين المحدد \"{{folderName}}\".",
+            "confirm": "استيراد",
+            "title": "استيراد جهات الاتصال"
+        },
+        "snackbar": {
+            "import_contacts_success_zero": "لم يتم استيراد أي جهة الاتصال وإضافتها إلى دفتر العناوين المحدد",
+            "import_contacts_success_one": "تم استيراد جهة اتصال وإضافتها إلى دفتر العناوين المحدد",
+            "import_contacts_success_two": "تم استيراد جهتان الاتصال وإضافتها إلى دفتر العناوين المحدد",
+            "import_contacts_success_few": "تم استيراد {{count}} جهات اتصال وإضافتها إلى دفتر العناوين المحدد",
+            "import_contacts_success_many": "تم استيراد {{count}} جهة اتصال وإضافتها إلى دفتر العناوين المحدد",
+            "import_contacts_success_other": "تم استيراد {{count}} جهة اتصال وإضافتها إلى دفتر العناوين المحدد"
+        }
+    },
+    "job": {
+        "company": "الشركة",
+        "department": "القسم",
+        "title": "الوظيفه"
+    },
+    "emptyDisplayer": {
+        "contactGroup": {
+            "hint": "انقر فوق الزر \"جديد\" لإنشاء مجموعة جهات اتصال جديدة."
+        }
+    },
+    "expand_distribution_list": "توسيع قائمة العناوين",
+    "name": {
+        "first_name": "الاسم الأول",
+        "last_name": "اسم العائلة",
+        "middle_name": "إسم الأب (الاسم الاوسط)",
+        "nickName": "الكنية",
+        "suffix": "لقب ما بعد الاسم",
+        "prefix": "لقب ما قبل الاسم"
+    },
+    "search": {
+        "shared_folders_note": "تضمين دفاتر العناوين المشتركة في عمليات البحث."
+    },
+    "settings": {
+        "contacts": {
+            "checkbox": {
+                "srch_glbl_addrs_list": "ابحث في البداية في قائمة العناوين العالمية عند استخدام منتقي الاتصال",
+                "add_contact_to_emailed_contacts": "إضافة جهات الاتصال الجديدة إلى \"جهات اتصال المراسلة بالبريد الإلكتروني\"",
+                "autocomplete_on_comma": "حدد تطابق الإكمال التلقائي عند كتابة فاصلة",
+                "incl_addrs_in_glbl_addrs_list": "إضافة العناوين إلى قائمة العناوين العامة",
+                "include_add_in_shared_contact": "إضافة العناوين في جهات الاتصال المشتركة"
+            }
+        }
+    },
+    "members_list_item_component": {
+        "button": {
+            "remove": "أزل"
+        }
+    },
+    "section": {
+        "field": {
+            "country": "الدوله",
+            "city": "المدينه",
+            "number": "الرقم",
+            "postalCode": "الرمز البريدي",
+            "state": "الولاية",
+            "street": "الشارع",
+            "website": "الموقع الإلكتروني"
+        },
+        "title": {
+            "mail": "عنوان البريد الإلكتروني",
+            "address_zero": "عنوان",
+            "address_one": "عنوان",
+            "address_two": "عنوانين",
+            "address_few": "عناوين",
+            "address_many": "عنوان",
+            "address_other": "عنوان",
+            "phone_number": "رقم الإتصال"
+        }
+    },
+    "types": {
+        "mobile": "الهاتف المحمول",
+        "other": "آخر",
+        "work": "العمل",
+        "home": "المنزل"
+    },
+    "select": {
+        "default": "حدد النوع"
+    },
+    "contact": {
+        "modal": {
+            "move_single": {
+                "title": "انقل جهة اتصال {{contactDesc}}"
+            },
+            "move_multiple": {
+                "title": "نقل {{count}} جهات الاتصال"
+            },
+            "restore_single": {
+                "title": "استعادة جهة اتصال {{contactDesc}}"
+            },
+            "restore_multiple": {
+                "title": "استعادة {{count}} جهة/جهات إتصال"
+            }
+        }
+    },
+    "title": {
+        "advanced_filters": "مرشحات متقدمة"
+    },
+    "folder_panel": {
+        "option": {
+            "all_contacts": "الجميع",
+            "contacts": "جهات الاتصال",
+            "contact_group": "مجموعات الاتصال"
+        }
+    },
+    "colors": {
+        "black": "أسود",
+        "purple": "أرجواني",
+        "blue": "أزرق",
+        "cyan": "سماوي",
+        "green": "أخضر",
+        "pink": "وردي",
+        "yellow": "أصفر",
+        "red": "أحمر",
+        "orange": "برتقالي",
+        "gray": "رمادي"
+    },
+    "advancedFilters": {
+        "title": "المرشحات المتقدمة",
+        "phoneNumber": "رقم الهاتف",
+        "keywords": "الكلمات التعريفية",
+        "isContainedIn": {
+            "chooseFolder": "اختر المجلد"
+        }
+    }
+}

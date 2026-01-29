@@ -1,0 +1,13 @@
+{
+	"name": "carbonio-search-ui",
+	"js_entrypoint": "/static/iris/carbonio-search-ui/f01a079ee2f66cff59e72f7150445efc0f0a7588/app.0d75764ab47b6c8d348d.js",
+	"description": "Search module for Zextras Carbonio",
+	"version": "0.0.5",
+	"commit": "f01a079ee2f66cff59e72f7150445efc0f0a7588",
+	"priority": 1000,
+	"type": "carbonio",
+	"attrKey": "",
+	"icon": "SearchModOutline",
+	"display": "Search",
+	"sentryDsn": ""
+}

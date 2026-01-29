@@ -1,0 +1,121 @@
+{
+  "components": [
+    {
+      "name": "carbonio-contacts-ui",
+      "js_entrypoint": "/static/iris/carbonio-contacts-ui/3905aae8b82e00a78db2c56e5f4ca2b35257be2d/app.d14fc66d4f244a236d2f.js",
+      "description": "Contacts module",
+      "version": "1.17.0",
+      "commit": "3905aae8b82e00a78db2c56e5f4ca2b35257be2d",
+      "priority": 7,
+      "type": "carbonio",
+      "attrKey": "zimbraFeatureContactsEnabled",
+      "icon": "ContactsModOutline",
+      "display": "Contacts",
+      "sentryDsn": ""
+    },
+    {
+      "name": "carbonio-auth-ui",
+      "js_entrypoint": "/static/iris/carbonio-auth-ui/8d31188a16d5f548af3a93fa54064eb41f8df495/app.69bcda9b9c0b7a3ffe78.js",
+      "description": "Auth web module",
+      "version": "1.4.5",
+      "commit": "8d31188a16d5f548af3a93fa54064eb41f8df495",
+      "priority": 10,
+      "type": "carbonio",
+      "attrKey": "",
+      "icon": "AuthOutline",
+      "display": "Auth",
+      "sentryDsn": ""
+    },
+    {
+      "name": "carbonio-mails-ui",
+      "js_entrypoint": "/static/iris/carbonio-mails-ui/a5a5b1ac8ff8fa289b4731a87cc9e899f106d577/app.c5312b8438d11990c120.js",
+      "description": "Mails module",
+      "version": "1.27.0",
+      "commit": "a5a5b1ac8ff8fa289b4731a87cc9e899f106d577",
+      "priority": 5,
+      "type": "carbonio",
+      "attrKey": "zimbraFeatureMailEnabled",
+      "icon": "MailModOutline",
+      "display": "Mails",
+      "sentryDsn": ""
+    },
+    {
+      "name": "carbonio-ws-collaboration-ui",
+      "js_entrypoint": "/static/iris/carbonio-ws-collaboration-ui/cb658ffcc5147e6793746af3dfd63e159658b58f/app.efd5a0961c215a327d38.js",
+      "description": "Chats Module for Zextras Carbonio",
+      "version": "0.9.17",
+      "commit": "cb658ffcc5147e6793746af3dfd63e159658b58f",
+      "priority": 404,
+      "type": "carbonio",
+      "attrKey": "carbonioFeatureWscEnabled",
+      "icon": "CubeOutline",
+      "display": "Chats",
+      "sentryDsn": ""
+    },
+    {
+      "name": "carbonio-calendars-ui",
+      "js_entrypoint": "/static/iris/carbonio-calendars-ui/16848407921df6ed65eeaa6787a8bd0fe3f1ccf6/app.48a6ea7d1f6a603edf31.js",
+      "description": "Calendars module",
+      "version": "1.17.1",
+      "commit": "16848407921df6ed65eeaa6787a8bd0fe3f1ccf6",
+      "priority": 6,
+      "type": "carbonio",
+      "attrKey": "zimbraFeatureCalendarEnabled",
+      "icon": "CalendarModOutline",
+      "display": "Calendars",
+      "sentryDsn": ""
+    },
+    {
+      "name": "carbonio-files-ui",
+      "js_entrypoint": "/static/iris/carbonio-files-ui/b245ce9bf4d93540ac0e503b2dcc58c606f132ff/app.d2ab3c7e3d86af985f8f.js",
+      "description": "Files module",
+      "version": "2.13.2",
+      "commit": "b245ce9bf4d93540ac0e503b2dcc58c606f132ff",
+      "priority": 9,
+      "type": "carbonio",
+      "attrKey": "carbonioFeatureFilesEnabled",
+      "icon": "DriveOutline",
+      "display": "Files",
+      "sentryDsn": ""
+    },
+    {
+      "name": "carbonio-search-ui",
+      "js_entrypoint": "/static/iris/carbonio-search-ui/f01a079ee2f66cff59e72f7150445efc0f0a7588/app.0d75764ab47b6c8d348d.js",
+      "description": "Search module for Zextras Carbonio",
+      "version": "0.0.5",
+      "commit": "f01a079ee2f66cff59e72f7150445efc0f0a7588",
+      "priority": 1000,
+      "type": "carbonio",
+      "attrKey": "",
+      "icon": "SearchModOutline",
+      "display": "Search",
+      "sentryDsn": ""
+    },
+    {
+      "name": "carbonio-tasks-ui",
+      "js_entrypoint": "/static/iris/carbonio-tasks-ui/5d4e2eca8f40eba4396b974a84511ac8596a5075/app.7b4c8d257e7e8e94e130.js",
+      "description": "Tasks module",
+      "version": "0.0.17",
+      "commit": "5d4e2eca8f40eba4396b974a84511ac8596a5075",
+      "priority": 10,
+      "type": "carbonio",
+      "attrKey": "carbonioFeatureTasksEnabled",
+      "icon": "CheckmarkCircle2Outline",
+      "display": "Tasks",
+      "sentryDsn": ""
+    },
+    {
+      "name": "carbonio-shell-ui",
+      "js_entrypoint": "/static/iris/carbonio-shell-ui/d7c3b71f3eac4bc8a54eb5a88b8045bcbe7a73ae/index.e16e45ac.js",
+      "description": "The Zextras Carbonio web client",
+      "version": "12.0.0",
+      "commit": "d7c3b71f3eac4bc8a54eb5a88b8045bcbe7a73ae",
+      "priority": -1,
+      "type": "shell",
+      "attrKey": "",
+      "icon": "CubeOutline",
+      "display": "Shell",
+      "sentryDsn": ""
+    }
+  ]
+}

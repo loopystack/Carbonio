@@ -1,0 +1,13 @@
+{
+	"name": "carbonio-files-ui",
+	"js_entrypoint": "/static/iris/carbonio-files-ui/b245ce9bf4d93540ac0e503b2dcc58c606f132ff/app.d2ab3c7e3d86af985f8f.js",
+	"description": "Files module",
+	"version": "2.13.2",
+	"commit": "b245ce9bf4d93540ac0e503b2dcc58c606f132ff",
+	"priority": 9,
+	"type": "carbonio",
+	"attrKey": "carbonioFeatureFilesEnabled",
+	"icon": "DriveOutline",
+	"display": "Files",
+	"sentryDsn": ""
+}

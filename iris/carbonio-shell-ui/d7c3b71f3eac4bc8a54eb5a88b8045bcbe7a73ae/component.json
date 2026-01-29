@@ -1,0 +1,13 @@
+{
+	"name": "carbonio-shell-ui",
+	"js_entrypoint": "/static/iris/carbonio-shell-ui/d7c3b71f3eac4bc8a54eb5a88b8045bcbe7a73ae/index.e16e45ac.js",
+	"description": "The Zextras Carbonio web client",
+	"version": "12.0.0",
+	"commit": "d7c3b71f3eac4bc8a54eb5a88b8045bcbe7a73ae",
+	"priority": -1,
+	"type": "shell",
+	"attrKey": "",
+	"icon": "CubeOutline",
+	"display": "Shell",
+	"sentryDsn": ""
+}
